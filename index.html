@@ -103,11 +103,11 @@ aside.filters{border-right:1px solid var(--rule);overflow:auto;padding:16px 18px
 .count b{font-family:var(--f-head);font-weight:300;font-size:20px;color:var(--ink)}
 .stage{position:relative;min-width:0;min-height:0;overflow:hidden;background:var(--bg)}
 #graph{position:absolute;inset:0;z-index:0;isolation:isolate;overflow:hidden}
-.lbl{font-family:var(--f-body);font-size:12px;font-weight:400;color:var(--ink);white-space:nowrap;pointer-events:none;transform:translate(9px,-50%);text-shadow:0 0 2px var(--halo),0 0 3px var(--halo),0 0 5px var(--halo),0 0 8px var(--halo);letter-spacing:.1px;line-height:16px}
+.lbl{font-family:var(--f-body);font-size:12px;font-weight:400;color:var(--ink);white-space:nowrap;pointer-events:none;margin-left:9px;text-shadow:0 0 2px var(--halo),0 0 3px var(--halo),0 0 5px var(--halo),0 0 8px var(--halo);letter-spacing:.1px;line-height:16px}
 .lbl.hub{font-size:10.5px;font-weight:500;letter-spacing:1.4px;text-transform:uppercase}
 .lbl.hi{font-weight:500;font-size:13px}
-.lbl.tick{font-size:10.5px;letter-spacing:1.4px;color:var(--ink3);transform:translate(-50%,0)}
-.lbl.sector{font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink2);transform:translate(-50%,-50%)}
+.lbl.tick{font-size:10.5px;letter-spacing:1.4px;color:var(--ink3);margin-left:0}
+.lbl.sector{font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink2);margin-left:0}
 .tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--rule2);box-shadow:var(--shadow);padding:9px 11px;font-size:12.5px;max-width:340px;display:none;z-index:12;line-height:1.45}
 .tip .t{font-weight:400;font-size:13.5px}
 .tip .m{font-size:10.5px;letter-spacing:1.3px;text-transform:uppercase;color:var(--ink3);margin-top:3px}
@@ -383,7 +383,7 @@ function init(){
   makeGraph();
   recompute(true);
   setMode("nbody", true);
-  setTimeout(() => FG.zoomToFit(1200, 40), 2600);
+  setTimeout(() => fitCore(1200, 30), 2600);
   wireUI();
   $("#loading").remove();
   const h = decodeURIComponent(location.hash.slice(1)); if (h && NODE[h]) setTimeout(() => select(h, true, true), 1200);
@@ -395,7 +395,7 @@ function makeGraph(){
   labelRenderer = new CSS2DRenderer();
   FG = ForceGraph3D({ controlType:"orbit", extraRenderers:[labelRenderer], rendererConfig:{ antialias:true, powerPreference:"high-performance" } })($("#graph"));
   labelRenderer.domElement.style.pointerEvents = "none";
-  FG.backgroundColor(TH.bg).showNavInfo(false).nodeRelSize(1.6).nodeResolution(12).nodeOpacity(0.95)
+  FG.backgroundColor(TH.bg).showNavInfo(false).nodeRelSize(2.2).nodeResolution(12).nodeOpacity(0.95)
     .nodeId("id").nodeVal(n => n.val).nodeColor(nodeColor).nodeLabel(() => "")
     .nodeThreeObjectExtend(true).nodeThreeObject(nodeObject)
     .linkVisibility(linkVis).linkColor(linkColor).linkOpacity(dark() ? 0.55 : 0.6).linkWidth(linkWidth).linkLabel(() => "").linkHoverPrecision(3)
@@ -418,6 +418,13 @@ function makeGraph(){
   $("#graph").addEventListener("pointerleave", () => { overGraph = false; S.hoverLink = null; hideTip(); if (S.hover) { S.hover = null; refreshStyles(false); } });
 }
 window.__atlas = { screenOf: id => { const n = NODE[id]; return FG && n && n.x !== undefined ? FG.graph2ScreenCoords(n.x, n.y, n.z) : null; }, mode: m => setMode(m), select: id => select(id, true, true) };
+function fitCore(dur, pad){
+  if (!FG) return; const ns = FG.graphData().nodes.filter(n => n.x !== undefined && !isNaN(n.x)); if (!ns.length) return;
+  let cx = 0, cy = 0, cz = 0; for (const n of ns) { cx += n.x; cy += n.y; cz += n.z || 0; } cx /= ns.length; cy /= ns.length; cz /= ns.length;
+  const d = ns.map(n => Math.hypot(n.x - cx, n.y - cy, (n.z || 0) - cz)).sort((a, b) => a - b);
+  const lim = d[Math.floor(d.length * 0.82)] || Infinity;
+  FG.zoomToFit(dur, pad, n => Math.hypot(n.x - cx, n.y - cy, (n.z || 0) - cz) <= lim);
+}
 function sizeGraph(){ if (!FG) return; const r = $("#stage").getBoundingClientRect(); FG.width(r.width).height(r.height); }
 const idOf = x => typeof x === "object" ? x.id : x;
 function applyFog(){
@@ -427,9 +434,9 @@ function applyFog(){
 function nodeObject(n){
   const g = new THREE.Group();
   const div = document.createElement("div"); div.className = "lbl" + (n.kind === "h" ? " hub" : ""); div.textContent = n.label;
-  const lbl = new CSS2DObject(div); lbl.visible = LABELSET.has(n.id); n.__lbl = lbl; n.__lblEl = div; g.add(lbl);
+  const lbl = new CSS2DObject(div); if (lbl.center) lbl.center.set(0, 0.5); lbl.visible = LABELSET.has(n.id); n.__lbl = lbl; n.__lblEl = div; g.add(lbl);
   if (n.kind === "h") {
-    const r = Math.cbrt(n.val) * 1.6 * 1.5;
+    const r = Math.cbrt(n.val) * 2.2 * 1.5;
     const ring = new THREE.Mesh(new THREE.TorusGeometry(r, Math.max(0.35, r * 0.07), 8, 40), new THREE.MeshBasicMaterial({ color: hubColor(n), transparent:true, opacity:0.9 }));
     n.__ring = ring; g.add(ring);
   }
@@ -502,9 +509,9 @@ function updateLabels(){
   const { nodes } = FG.graphData(); const show = new Set();
   const topN = LABEL_TOP[S.label];
   if (topN) {
-    const ranked = nodes.filter(n => n.kind !== "e").sort((a, b) => (b.kind === "h") - (a.kind === "h") || b.size - a.size);
-    const hubsFirst = S.label >= 2 ? ranked : ranked.filter(n => n.kind === "g");
-    hubsFirst.slice(0, topN).forEach(n => show.add(n.id));
+    const groups = nodes.filter(n => n.kind === "g").sort((a, b) => b.size - a.size);
+    groups.slice(0, topN).forEach(n => show.add(n.id));
+    if (S.label >= 2) nodes.filter(n => n.kind === "h").sort((a, b) => b.size - a.size).slice(0, Math.round(topN / 3)).forEach(n => show.add(n.id));
   }
   if (S.hl && !FOCUS) nodes.filter(n => n.kind === "g" && hlMatch(n.id)).slice(0, 60).forEach(n => show.add(n.id));
   const c = S.sel || S.hover;
@@ -519,6 +526,16 @@ function updateLabels(){
 }
 // Greedy label placement: highest-priority labels first, skip any that would overlap one already placed.
 let lastCull = 0;
+const _mctx = document.createElement("canvas").getContext("2d"); let _fam = null;
+function labelW(n){
+  if (n.__w) return n.__w;
+  if (!_fam) { const probe = document.createElement("div"); probe.className = "lbl"; document.body.appendChild(probe); _fam = getComputedStyle(probe).fontFamily || "sans-serif"; probe.remove(); }
+  const hub = n.kind === "h", t = hub ? n.label.toUpperCase() : n.label;
+  _mctx.font = (hub ? "500 10.5px " : "400 12px ") + _fam;
+  n.__w = Math.ceil(_mctx.measureText(t).width + t.length * (hub ? 1.4 : 0.1)) + 6;
+  return n.__w;
+}
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { _fam = null; for (const n of NODES) n.__w = 0; if (FG) cullLabels(true); });
 function prio(n){ const c = S.sel || S.hover; if (n.id === S.sel) return 1e7; if (n.id === S.hover) return 1e6; if (c && FOCUS && FOCUS.has(n.id)) return 1e4 + n.size * 10 + (n.kind === "h" ? 50 : 0); return (n.kind === "h" ? 40 : 0) + n.size * 10; }
 const _v = { x:0, y:0, z:0 };
 function cullLabels(force){
@@ -533,8 +550,8 @@ function cullLabels(force){
     if (dx * dir.x + dy * dir.y + dz * dir.z <= 0) continue; // behind the camera
     const p = FG.graph2ScreenCoords(n.x, n.y, n.z || 0);
     if (p.x < 0 || p.y < 8 || p.x > st.width - 20 || p.y > st.height - 8) continue;
-    const w = n.label.length * (n.kind === "h" ? 7.6 : 6.6) + 14, h = 17;
-    const b = { x1: p.x + 7, y1: p.y - h / 2, x2: p.x + 7 + w, y2: p.y + h / 2 };
+    const w = labelW(n), h = 17;
+    const b = { x1: p.x + 6, y1: p.y - h / 2, x2: p.x + 9 + w, y2: p.y + h / 2 };
     let hit = false; for (const q of placed) if (!(b.x2 < q.x1 || b.x1 > q.x2 || b.y2 < q.y1 || b.y1 > q.y2)) { hit = true; break; }
     if (hit) continue; placed.push(b); on.add(n.id); if (placed.length > 140) break;
   }
@@ -565,7 +582,7 @@ function setMode(m, quiet){
     if (m === "nbody") for (const n of NODES) { if (typeof n.z !== "number" || isNaN(n.z)) n.z = (hash(n.id + "z") - 0.5) * 80; if (typeof n.vz !== "number" || isNaN(n.vz)) n.vz = 0; }
     FG.numDimensions(m === "flat" ? 2 : 3);
     if (m === "flat") for (const n of NODES) n.z = 0;
-    FG.d3ReheatSimulation(); if (!quiet || prev !== m) setTimeout(() => FG.zoomToFit(900, 60), m === "flat" ? 1600 : 900);
+    FG.d3ReheatSimulation(); if (!quiet || prev !== m) setTimeout(() => fitCore(900, 40), m === "flat" ? 1600 : 900);
     if (m === "flat") FG.cameraPosition({ x:0, y:0, z:1400 }, { x:0, y:0, z:0 }, 900);
     return;
   }
@@ -674,7 +691,7 @@ function drawSpacetime(){
   const tp = [];
   for (const [y, txt] of ticks) {
     const x = timeX(y); tp.push(x, -8, 0, x, 8, 0);
-    const d = document.createElement("div"); d.className = "lbl tick"; d.textContent = txt; const o = new CSS2DObject(d); o.position.set(x, -360, 0); sc.add(o); extras.push(o);
+    const d = document.createElement("div"); d.className = "lbl tick"; d.textContent = txt; const o = new CSS2DObject(d); if (o.center) o.center.set(0.5, 0); o.position.set(x, -360, 0); sc.add(o); extras.push(o);
   }
   const tg = new THREE.BufferGeometry(); tg.setAttribute("position", new THREE.Float32BufferAttribute(tp, 3)); const tl = new THREE.LineSegments(tg, axisMat); sc.add(tl); extras.push(tl);
   // family sector labels
