@@ -104,8 +104,8 @@ window.ATLAS_EXTRACT = function(){
       if (!j || !j.parse) { missing.push(t); return; }
       const ct = norm(j.parse.title); const gids = byTitle.get(t) || []; if (gids.length) canon.set(ct, (canon.get(ct) || []).concat(gids));
       const doc = new DOMParser().parseFromString(j.parse.text, "text/html");
-      doc.querySelectorAll(".navbox, .reflist, .references, .hatnote, .sidebar, .thumb, .mw-empty-elt, .metadata, .ambox, style, .noprint").forEach(n => n.remove());
-      const paras = [...doc.querySelectorAll(".mw-parser-output > p, .mw-parser-output > ul > li, .mw-parser-output > ol > li, .mw-parser-output > blockquote, table.infobox tr")];
+      doc.querySelectorAll(".navbox, .hatnote, .sidebar, .thumb, .mw-empty-elt, .metadata, .ambox, style").forEach(n => n.remove());
+      const paras = [...doc.querySelectorAll(".mw-parser-output > p, .mw-parser-output > ul > li, .mw-parser-output > ol > li, .mw-parser-output > blockquote, table.infobox tr")].filter(p => !p.closest(".references, .reflist, .refbegin, .navbox"));
       const refOf = id => parseRef(doc, doc.getElementById(id));
       let lead = true; const leadRefs = [];
       for (const el of doc.querySelectorAll(".mw-parser-output > *")) { if (/^H[2-4]$/.test(el.tagName) || el.classList.contains("mw-heading")) { lead = false; break; } if (el.tagName === "P") el.__lead = true; }
@@ -140,13 +140,13 @@ window.ATLAS_EXTRACT = function(){
       for (const g of gids) if (leadRefs.length) gref[g] = leadRefs.slice(0, 4);
     }
     // pool of 6
-    let qi = 0; await Promise.all(Array.from({ length:3 }, async () => { while (qi < titles.length) { const t = titles[qi++]; try { await one(t); } catch (e) { st.errors++; } await sleep(120); } }));
+    let qi = 0; await Promise.all(Array.from({ length:4 }, async () => { while (qi < titles.length) { const t = titles[qi++]; try { await one(t); } catch (e) { st.errors++; } await sleep(120); } }));
     st.status = "resolving link targets";
     // resolve link targets: redirects → canonical titles, and short descriptions (to tell people apart)
     const targets = [...new Set(linkUse.filter(x => x[3]).map(x => x[2]).concat(acts.flatMap(a => a[4].map(l => l[0]))))];
     const resolved = new Map(), desc = new Map();
     const batches = []; for (let i = 0; i < targets.length; i += 50) batches.push(i); let bi = 0, bdone = 0;
-    await Promise.all(Array.from({ length:3 }, async () => { while (bi < batches.length) { const i = batches[bi++];
+    await Promise.all(Array.from({ length:4 }, async () => { while (bi < batches.length) { const i = batches[bi++];
       await sleep(100); const j = await api({ action:"query", titles: targets.slice(i, i + 50).join("|"), redirects:"1", prop:"description" });
       if (!j || !j.query) { bdone++; continue; }
       const map = new Map(targets.slice(i, i + 50).map(t => [t, t]));
