@@ -140,13 +140,13 @@ window.ATLAS_EXTRACT = function(){
       for (const g of gids) if (leadRefs.length) gref[g] = leadRefs.slice(0, 4);
     }
     // pool of 6
-    let qi = 0; await Promise.all(Array.from({ length:6 }, async () => { while (qi < titles.length) { const t = titles[qi++]; try { await one(t); } catch (e) { st.errors++; } } }));
+    let qi = 0; await Promise.all(Array.from({ length:2 }, async () => { while (qi < titles.length) { const t = titles[qi++]; try { await one(t); } catch (e) { st.errors++; } await sleep(120); } }));
     st.status = "resolving link targets";
     // resolve link targets: redirects → canonical titles, and short descriptions (to tell people apart)
     const targets = [...new Set(linkUse.map(x => x[2]).concat(acts.flatMap(a => a[4].map(l => l[0]))))];
     const resolved = new Map(), desc = new Map();
     for (let i = 0; i < targets.length; i += 50) {
-      const j = await api({ action:"query", titles: targets.slice(i, i + 50).join("|"), redirects:"1", prop:"description" });
+      await sleep(150); const j = await api({ action:"query", titles: targets.slice(i, i + 50).join("|"), redirects:"1", prop:"description" });
       if (!j || !j.query) continue;
       const map = new Map(targets.slice(i, i + 50).map(t => [t, t]));
       for (const n of (j.query.normalized || [])) for (const [k, v] of map) if (v === n.from) map.set(k, n.to);
@@ -178,4 +178,16 @@ window.ATLAS_EXTRACT = function(){
   }
   run().catch(e => { st.status = "failed: " + e; });
   return st;
+};
+
+/* Pack the result (gzip + base64) and offer a button that copies it, so it can be pasted into a file. */
+window.ATLAS_PACK = async function(obj){
+  const bytes = new TextEncoder().encode(JSON.stringify(obj));
+  const cs = new Blob([bytes]).stream().pipeThrough(new CompressionStream("gzip"));
+  const buf = new Uint8Array(await new Response(cs).arrayBuffer());
+  let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
+  window.__packed = btoa(bin);
+  let b = document.getElementById("__copyout"); if (!b) { b = document.createElement("button"); b.id = "__copyout"; b.textContent = "Copy extraction output"; b.style.cssText = "position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:99999;padding:24px 40px;font-size:20px;background:#ff7a45;color:#000;border:0"; document.body.append(b);
+    b.onclick = async () => { try { await navigator.clipboard.writeText(window.__packed); b.textContent = "Copied " + window.__packed.length + " chars"; } catch (e) { b.textContent = "Copy failed: " + e; } }; }
+  return window.__packed.length;
 };
