@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Belief Systems Atlas — 3D network of cults, sects, orders and secret societies</title>
 <meta property="og:title" content="Belief Systems Atlas — Evan Small">
-<meta property="og:description" content="Explore 1,287 cults, sects, orders and secret societies from prehistory to 2026 in 3D, with sourced links to governments, wars, laws, markets, technology and intelligence agencies.">
-<meta name="description" content="An interactive 3D atlas of 1,287 belief systems and secret organizations from prehistory to 2026, with lineage and sourced links to governments, wars, laws, markets, technology, culture and intelligence agencies.">
-<meta name="claude:search" content="Interactive 3D network atlas of 1,287 cults, sects, religions, religious orders, secret societies, esoteric orders, psychical research labs, elite clubs, criminal and militant groups from prehistory to 2026, with lineage and sourced links to governments, wars, laws, markets, technology, culture and intelligence agencies; physics-based browse modes.">
+<meta property="og:description" content="Explore 1,300+ cults, sects, orders and secret societies from prehistory to 2026 in 3D, with sourced links to governments, wars, laws, markets, technology and intelligence agencies.">
+<meta name="description" content="An interactive 3D atlas of 1,300+ belief systems and secret organizations from prehistory to 2026, with lineage and sourced links to governments, wars, laws, markets, technology, culture and intelligence agencies.">
+<meta name="claude:search" content="Interactive 3D network atlas of 1,300+ cults, sects, religions, religious orders, secret societies, esoteric orders, psychical research labs, elite clubs, criminal and militant groups from prehistory to 2026, with lineage and sourced links to governments, wars, laws, markets, technology, culture and intelligence agencies; physics-based browse modes.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jost@5.0.17/300.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jost@5.0.17/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jost@5.0.17/500.css">
@@ -204,6 +204,58 @@ dialog h5{margin:20px 0 6px;font-weight:400;font-size:11px;letter-spacing:2px;te
   .modecard p{font-size:12px}
 }
 @media (prefers-reduced-motion:reduce){aside.panel,aside.filters{transition:none}}
+
+/* ---- engine & new views ---- */
+#graph{position:absolute;inset:0;isolation:isolate}
+#graph canvas{display:block}
+#labels{position:absolute;inset:0;pointer-events:none;z-index:2}
+.stage.connsmode #graph,.stage.connsmode .legend,.stage.connsmode .hud,.stage.connsmode .modecard{display:none}
+.conns{position:absolute;inset:0;overflow:auto;padding:22px 26px 60px;display:none;background:var(--bg)}
+.stage.connsmode .conns{display:block}
+.conns .head h2{margin:0;font-weight:300;font-size:28px}
+.conns .head p{margin:4px 0 10px;color:var(--ink2);font-size:13px}
+.sortline{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.insights{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;border:1px solid var(--rule);padding:16px;margin-bottom:16px}
+.insights h5{margin:0 0 8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:500}
+.insights p{margin:4px 0;font-size:13px}
+.bars{display:flex;flex-direction:column;gap:5px}
+.bar{display:grid;grid-template-columns:118px 1fr 34px;gap:8px;align-items:center;font-size:12px}
+.bar .bt{height:8px;background:var(--rule);border-radius:4px;overflow:hidden}
+.bar .bf{display:block;height:100%;background:var(--ink2);border-radius:4px}
+.bar .bn{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+ol.mini,ul.mini{margin:4px 0 0;padding-left:18px;font-size:12.5px;line-height:1.55}
+.inl{background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule2);text-underline-offset:2px;cursor:pointer;font:inherit;text-align:left}
+.inl:hover{text-decoration-color:currentColor}
+.ctable{border-top:1px solid var(--rule)}
+.crow{display:grid;grid-template-columns:90px minmax(150px,1.3fr) 150px minmax(200px,2fr) 90px 56px;gap:10px;padding:9px 6px;border-bottom:1px solid var(--rule);font-size:13px;cursor:pointer;align-items:center}
+.crow:hover{background:var(--hover,rgba(127,127,127,.08))}
+.crow.open{background:var(--hover,rgba(127,127,127,.08))}
+.crow .cy,.crow .cs{color:var(--ink2);font-variant-numeric:tabular-nums}
+.crow .ct{color:var(--ink2);font-size:12px}
+.crow .cg{display:flex;align-items:center;gap:7px;min-width:0}
+.crow .ce{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cdet{padding:6px 6px 16px 96px;border-bottom:1px solid var(--rule)}
+.cdet .conn{max-width:780px}
+@media (max-width:900px){.crow{grid-template-columns:70px 1fr 80px}.crow .ct,.crow .ce,.crow .cs{display:none}.cdet{padding-left:6px}}
+.conn .ctx{color:var(--ink);opacity:.92}
+.conn .ctx b{font-weight:500}
+.conn .also{font-size:12px;color:var(--ink2);margin:6px 0}
+.refs{display:flex;flex-direction:column;gap:4px;margin:8px 0 4px}
+.ref{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:baseline;font-size:12px;text-decoration:none;color:var(--ink);border:1px solid var(--rule);padding:5px 8px}
+.ref:hover{border-color:var(--ink2)}
+.ref .rk{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.ref .rt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ref .rd{color:var(--ink2);font-size:11px}
+.conn.person .path{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;font-size:12.5px;margin-top:6px}
+.conn.person .arr{color:var(--ink2)}
+.conn.person .here{font-weight:500}
+.summary{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink2);margin:10px 0 4px}
+.summary b{color:var(--ink);font-weight:500}
+.mgroup{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin:10px 0 4px}
+.mgroup:first-child{margin-top:0}
+.dyninfo{margin-top:10px;font-size:12.5px;line-height:1.5}
+.dyninfo .muted{font-size:12px}
+.legend .sw{display:inline-block;width:16px;height:2px;vertical-align:middle;margin-right:5px}
 </style>
 </head>
 <body>
@@ -216,6 +268,7 @@ dialog h5{margin:20px 0 6px;font-weight:400;font-size:11px;letter-spacing:2px;te
     </div>
     <nav class="seg" aria-label="View">
       <button data-view="graph" aria-pressed="true">3D graph</button>
+      <button data-view="conns" aria-pressed="false">Connections</button>
       <button data-view="list" aria-pressed="false">List</button>
     </nav>
     <div class="search">
@@ -237,7 +290,9 @@ dialog h5{margin:20px 0 6px;font-weight:400;font-size:11px;letter-spacing:2px;te
         <h3 style="margin-top:14px">Evidence</h3><div class="chips" id="fEv"></div></div>
       <div class="sec toggles"><h3><span class="num">06</span>Layers</h3>
         <label><input type="checkbox" id="lLin" checked> Lineage &amp; schisms <span class="hint" id="cLin"></span></label>
-        <label><input type="checkbox" id="lAuto"> Tradition (family) links <span class="hint" id="cAuto"></span></label>
+        <label><input type="checkbox" id="lAuto" checked> Tradition (family) links <span class="hint" id="cAuto"></span></label>
+        <label><input type="checkbox" id="lPeople" checked> People moving between groups <span class="hint" id="cPeople"></span></label>
+        <label><input type="checkbox" id="lXref" checked> Cross-references in records <span class="hint" id="cXref"></span></label>
         <label><input type="checkbox" id="lHub" checked> Context hubs <span class="hint" id="cHub"></span></label>
         <div class="chips" id="fHub" style="margin:4px 0 8px 25px"></div>
         <label><input type="checkbox" id="lEv"> Data points (sourced events) <span class="hint" id="cEv"></span></label>
@@ -248,6 +303,7 @@ dialog h5{margin:20px 0 6px;font-weight:400;font-size:11px;letter-spacing:2px;te
         <label><input type="radio" name="hl" value="bay"> Bay Area ties <span class="hint" id="cBay"></span></label>
         <label><input type="radio" name="hl" value="machine"> Machine cults (East Bay / Silicon Valley) <span class="hint" id="cMc"></span></label>
         <label><input type="radio" name="hl" value="intel"> Intelligence-agency links <span class="hint" id="cIntel"></span></label>
+        <label><input type="radio" name="hl" value="people"> Groups linked by people <span class="hint" id="cPp"></span></label>
       </div>
       <div class="sec toggles"><h3><span class="num">08</span>Readability</h3>
         <div class="range" style="margin-bottom:8px"><span>Labels</span><input type="range" id="lab" min="0" max="4" value="2" aria-label="Label density"><span id="labN"></span></div>
@@ -261,8 +317,8 @@ dialog h5{margin:20px 0 6px;font-weight:400;font-size:11px;letter-spacing:2px;te
         <p class="count" id="dlmsg" style="margin:8px 0 0"></p></div>
     </aside>
     <section class="stage" id="stage">
-      <div id="graph" aria-label="3D network of belief systems; use the List view for a table"></div>
-      <div class="loading" id="loading">Loading 1,900 data points…</div>
+      <div id="graph" aria-label="3D network of belief systems; use the List view for a table"><canvas id="labels" aria-hidden="true"></canvas></div>
+      <div class="loading" id="loading">Loading the atlas…</div>
       <div class="nogl" id="nogl">This view needs WebGL, which this browser has turned off. The List view and search still work.</div>
       <div class="modecard" id="modecard"></div>
       <div class="tip" id="tip"></div>
@@ -271,6 +327,11 @@ dialog h5{margin:20px 0 6px;font-weight:400;font-size:11px;letter-spacing:2px;te
         <button class="icon" id="zin" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 3v10M3 8h10"/></svg></button>
         <button class="icon" id="zout" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 8h10"/></svg></button>
         <button class="icon" id="zfit" aria-label="Fit everything in view" title="Fit everything in view"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></button>
+      </div>
+      <div class="conns" id="conns">
+        <div class="head"><h2 id="connsTitle">Connections</h2><p id="connsSub"></p>
+          <div class="sortline"><span class="muted">Sort</span><button class="chip" data-csort="year" aria-pressed="true">Year</button><button class="chip" data-csort="group" aria-pressed="false">Group</button><button class="chip" data-csort="type" aria-pressed="false">Kind</button><button class="chip" data-csort="sources" aria-pressed="false">Best sourced</button></div></div>
+        <div id="connsBody"></div>
       </div>
       <div class="list" id="list">
         <div class="head"><h2 id="listTitle">All groups</h2><p id="listSub"></p></div>
@@ -315,696 +376,8 @@ dialog h5{margin:20px 0 6px;font-weight:400;font-size:11px;letter-spacing:2px;te
     </ul>
   </div>
 </dialog>
-<script src="lib/atlas3d.min.js"></script>
-<script>
-(function(){
-"use strict";
-const $ = s => document.querySelector(s);
-const el = (tag, attrs, ...kids) => { const n = document.createElement(tag); if (attrs) for (const k in attrs) { if (k === "class") n.className = attrs[k]; else if (k === "text") n.textContent = attrs[k]; else if (k.startsWith("on")) n.addEventListener(k.slice(2), attrs[k]); else if (attrs[k] !== null && attrs[k] !== undefined && attrs[k] !== false) n.setAttribute(k, attrs[k]); } for (const c of kids) if (c !== null && c !== undefined) n.append(c.nodeType ? c : document.createTextNode(String(c))); return n; };
-const safeUrl = u => (typeof u === "string" && /^https:\/\//i.test(u)) ? u : null;
-const store = { get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch(e){} } };
-const root = document.documentElement;
-const dark = () => root.getAttribute("data-theme") === "dark";
-const FAMC = { tech:["#257de0","#338ced"], nrm:["#f47230","#e76624"], rel:["#00b894","#00a888"], anc:["#f2a600","#d28e05"], eso:["#ee7fac","#e24d8b"], fra:["#008a17","#0aac23"], pol:["#6a4ce2","#9887ef"], hate:["#ec4647","#eb6263"] };
-function T(){ return dark()
-  ? { mode:"dark", bg:"#000000", ink:"#f2f1ed", ink2:"#a9a7a0", dim:"#33322f", ev:"#6d6b65", theme:"#a9a7a0", agency:"#d9d7d0", lin:"#77756f", auto:"#3a3936", conn:"#4a4945", hi:"#f2f1ed", fogNear:500, fogFar:2600 }
-  : { mode:"light", bg:"#ffffff", ink:"#111110", ink2:"#6b6b67", dim:"#e2e0da", ev:"#b4b1a9", theme:"#6b6b67", agency:"#2b2a28", lin:"#8e8c86", auto:"#d9d7d1", conn:"#c9c7c0", hi:"#111110", fogNear:500, fogFar:2600 }; }
-let TH = T();
-const famColor = f => FAMC[f] ? FAMC[f][dark() ? 1 : 0] : TH.ink2;
-const TYPE_LABEL = { GOV:"Government / state", WAR:"War / conflict", LAW:"Policy / law", ECON:"Economy / investment", MKT:"Market swing / anomaly", TECH:"Technology / science", CULT:"Culture" };
-const TYPE_ORDER = ["GOV","WAR","LAW","ECON","MKT","TECH","CULT"];
-const EV_LABEL = { D:"Documented", R:"Reported", A:"Alleged" };
-const ST_LABEL = { A:"Active", D:"Defunct", R:"Revived", U:"Unclear" };
-const HUBK = { state:"States & regions", theme:"Themes", agency:"Intelligence agencies" };
-const ERAS = [["pre","Prehistoric","before 3000 BCE"],["anc","Ancient","3000 BCE–500"],["med","Medieval","500–1500"],["em","Early modern","1500–1800"],["mod","Modern","1800–1945"],["con","Contemporary","1945–now"],["und","Undated",""]];
-const eraOf = y => y === null || y === undefined ? "und" : y < -3000 ? "pre" : y < 500 ? "anc" : y < 1500 ? "med" : y < 1800 ? "em" : y < 1945 ? "mod" : "con";
-const fmtYear = y => y === null || y === undefined ? "—" : y < 0 ? (Math.abs(y).toLocaleString() + " BCE") : String(y);
-const MODES = [
-  { id:"nbody", gl:"∴", t:"N-body field", d:"Spring–electrical n-body physics: every node repels like an electric charge (Coulomb's law, Barnes–Hut approximation) and every link pulls like a spring (Hooke's law), inside a weak harmonic well that keeps unlinked nodes near the core. The network settles toward a low-energy state; Reheat raises the temperature, as in simulated annealing." },
-  { id:"orbits", gl:"◎", t:"Kepler orbits", d:"Each family is a star system. Its groups orbit the family's center with angular speed proportional to r^−3/2 (Kepler's third law), so inner groups circle faster. Older groups orbit farther out; context hubs sit at the shared barycenter." },
-  { id:"spacetime", gl:"⟿", t:"Spacetime worldlines", d:"A spacetime diagram: the long axis is time, log-compressed so 100,000 BCE to 2026 fits; each family holds a sector around it. Defunct groups draw a worldline from founding to end, like particles in a Minkowski diagram." },
-  { id:"descent", gl:"⇣", t:"Lineage potential", d:"Height is fixed by generation in the lineage graph, as in a uniform gravitational field: root traditions on top, offshoots below. Charge and springs arrange each layer sideways. Groups without lineage are hidden here." },
-  { id:"modes", gl:"∿", t:"Normal modes", d:"Coordinates are the three slowest vibration modes of the whole network treated as a mass–spring lattice (eigenvectors of the normalized graph Laplacian), rank-scaled for legibility. Groups that move together in these modes sit together." },
-  { id:"hyper", gl:"◌", t:"Hyperbolic lens", d:"The n-body layout mapped into a Poincaré ball around the selected node: distance r becomes R·tanh(r/R). The neighborhood stays large while the rest of the network compresses toward the horizon. Click any node to move the lens." },
-  { id:"flat", gl:"□", t:"Flat field", d:"The same n-body physics confined to a plane, for reading many labels at once." },
-];
-const S = { fams:new Set(), eras:new Set(ERAS.map(e=>e[0])), st:new Set(["A","D","R","U"]), types:new Set(TYPE_ORDER), ev:new Set(["D","R","A"]), hubK:new Set(["state","theme","agency"]),
-            lin:true, auto:false, hubs:true, events:false, ctxAlways:false, hl:"", view:"graph", sel:null, hover:null, hoverLink:null, hist:[], label:2, mode:"nbody", isolate:false, fog:true, rotate:false };
-let D, DET, FG = null, NODE = {}, NODES = [], LINKS = [], CONS = [], byGroupCons = {}, byEntCons = {}, byHubCons = {}, LINP = {}, LINC = {}, intelGroups = new Set(), ADJ = {};
-const vis = { g:new Set(), h:new Set(), e:new Set(), conOk:new Set(), gh:new Set(), eh:new Set() };
-
-new MutationObserver(() => applyTheme()).observe(root, { attributes:true, attributeFilter:["data-theme"] });
-
-function webglOK(){ try { const c = document.createElement("canvas"); return !!(window.WebGLRenderingContext && (c.getContext("webgl2") || c.getContext("webgl"))); } catch(e) { return false; } }
-Promise.all([fetch("data/graph.json").then(r=>r.json()), fetch("data/details.json").then(r=>r.json())]).then(([g, d]) => { D = g; DET = d; init(); }).catch(err => { $("#loading").textContent = "Could not load data: " + err; });
-
-// ---------------- init ----------------
-function init(){
-  D.fam.forEach(f => S.fams.add(f[0]));
-  CONS = DET.cons.map((c, i) => ({ i, g:c[0], type:c[1], e:c[2], region:c[3], year:c[4], rel:c[5], desc:c[6], src:c[7], hubs:c[8], ev:c[9] }));
-  for (const c of CONS) { (byGroupCons[c.g] ||= []).push(c); (byEntCons[c.e] ||= []).push(c); for (const h of c.hubs) (byHubCons[h] ||= []).push(c); }
-  for (const l of DET.lin) { (LINP[l[0]] ||= []).push(l); (LINC[l[1]] ||= []).push(l); }
-  for (const h of Object.keys(byHubCons)) if (DET.hubs[h] && DET.hubs[h][1] === "agency") for (const c of byHubCons[h]) intelGroups.add(c.g);
-  for (const n of D.nodes) {
-    const [id, label, kind, sub, st, yr, x2, y2, tx, ty, size, flags, cat, p3, sp, depth, endYear] = n;
-    const o = { id, label, kind, sub, st, yr, size, flags, cat, era: kind === "g" ? eraOf(yr) : null, p3, sp, depth: depth === undefined ? -1 : depth, endYear: endYear === undefined ? null : endYear,
-                x: p3[0], y: p3[1], z: p3[2] };
-    o.val = kind === "g" ? Math.pow(size, 2.2) / 6 : kind === "h" ? Math.pow(size, 2.2) / 5 : Math.pow(size, 2) / 8;
-    NODE[id] = o; NODES.push(o); ADJ[id] = [];
-  }
-  let k = 0;
-  for (const e of D.edges) {
-    const [s, t, kind, ci] = e; if (!NODE[s] || !NODE[t]) continue;
-    const l = { id:"l" + (k++), s, t, source:s, target:t, kind, ci: ci === undefined ? -1 : ci };
-    LINKS.push(l); ADJ[s].push(l); ADJ[t].push(l);
-  }
-  buildModes(); buildFilters(); buildLegend();
-  if (!webglOK()) { $("#loading").remove(); $("#nogl").style.display = "grid"; recompute(); wireUI(); return; }
-  makeGraph();
-  recompute(true);
-  setMode("nbody", true);
-  setTimeout(() => fitCore(1200, 80), 2600);
-  wireUI();
-  $("#loading").remove();
-  const h = decodeURIComponent(location.hash.slice(1)); if (h && NODE[h]) setTimeout(() => select(h, true, true), 1200);
-}
-
-// ---------------- the 3D graph ----------------
-let labelRenderer, CHARGE, LINKF, CENTER, GATHER, overGraph = false;
-function makeGraph(){
-  labelRenderer = new CSS2DRenderer();
-  FG = ForceGraph3D({ controlType:"orbit", extraRenderers:[labelRenderer], rendererConfig:{ antialias:true, powerPreference:"high-performance" } })($("#graph"));
-  labelRenderer.domElement.style.pointerEvents = "none";
-  FG.backgroundColor(TH.bg).showNavInfo(false).nodeRelSize(2.2).nodeResolution(12).nodeOpacity(0.95)
-    .nodeId("id").nodeVal(n => n.val).nodeColor(nodeColor).nodeLabel(() => "")
-    .nodeThreeObjectExtend(true).nodeThreeObject(nodeObject)
-    .linkVisibility(linkVis).linkColor(linkColor).linkOpacity(dark() ? 0.55 : 0.6).linkWidth(linkWidth).linkLabel(() => "").linkHoverPrecision(3)
-    .linkDirectionalParticles(l => isHiLink(l) ? 2 : 0).linkDirectionalParticleWidth(1.6).linkDirectionalParticleSpeed(0.006).linkDirectionalParticleColor(() => TH.hi)
-    .onNodeHover(n => { if (n && !overGraph) return; S.hover = n ? n.id : null; $("#graph").style.cursor = n ? "pointer" : "grab"; if (n) showTip(n); else if (!S.hoverLink) hideTip(); refreshStyles(false); })
-    .onLinkHover(l => { if (l && !overGraph) return; S.hoverLink = l || null; if (l) showLinkTip(l); else if (!S.hover) hideTip(); FG.linkWidth(linkWidth); })
-    .onNodeClick(n => select(n.id, true, true))
-    .onLinkClick(l => { const s = idOf(l.source), t = idOf(l.target); if (l.kind === "L" || l.kind === "l") select(s, true, true); else if (NODE[t].kind === "e") select(t, true, true); else if (NODE[t].kind === "h") select(t, true, true); else select(s, true, true); })
-    .onBackgroundClick(() => { if (S.sel) { pin(null); S.sel = null; S.hist = []; closePanel(); refreshStyles(true); if (S.mode === "hyper") setMode("hyper"); } })
-    .warmupTicks(0).cooldownTime(9000);
-  CHARGE = FG.d3Force("charge"); LINKF = FG.d3Force("link"); CENTER = FG.d3Force("center");
-  GATHER = makeGather(); FG.d3Force("gather", GATHER);
-  CHARGE.strength(n => n.kind === "h" ? -90 : n.kind === "e" ? -8 : -30).distanceMax(900);
-  LINKF.distance(l => l.kind === "L" ? 26 : l.kind === "l" ? 40 : l.kind === "H" ? 30 : l.kind[0] === "X" ? 70 : 20).strength(l => l.kind === "L" ? 0.5 : l.kind === "l" ? 0.12 : l.kind[0] === "X" ? 0.03 : 0.25);
-  applyFog();
-  const ctl = FG.controls(); if (ctl) { ctl.autoRotateSpeed = 0.35; ctl.enableDamping = true; }
-  requestAnimationFrame(labelLoop);
-  window.addEventListener("resize", sizeGraph); new ResizeObserver(sizeGraph).observe($("#stage")); sizeGraph();
-  $("#graph").addEventListener("mousemove", e => { lastMouse = e; moveTip(e); });
-  $("#graph").addEventListener("pointerenter", () => { overGraph = true; });
-  $("#graph").addEventListener("pointerleave", () => { overGraph = false; S.hoverLink = null; hideTip(); if (S.hover) { S.hover = null; refreshStyles(false); } });
-}
-window.__atlas = { fg: () => FG, nodes: () => NODES, fitCore: (d, p) => fitCore(d, p), screenOf: id => { const n = NODE[id]; return FG && n && n.x !== undefined ? FG.graph2ScreenCoords(n.x, n.y, n.z) : null; }, mode: m => setMode(m), select: id => select(id, true, true) };
-function fitCore(dur, pad){
-  if (!FG) return; const ns = FG.graphData().nodes.filter(n => n.x !== undefined && !isNaN(n.x)); if (!ns.length) return;
-  let cx = 0, cy = 0, cz = 0; for (const n of ns) { cx += n.x; cy += n.y; cz += n.z || 0; } cx /= ns.length; cy /= ns.length; cz /= ns.length;
-  const d = ns.map(n => Math.hypot(n.x - cx, n.y - cy, (n.z || 0) - cz)).sort((a, b) => a - b);
-  const lim = d[Math.floor(d.length * 0.82)] || Infinity;
-  FG.zoomToFit(dur, pad, n => Math.hypot(n.x - cx, n.y - cy, (n.z || 0) - cz) <= lim);
-}
-// A weak pull toward the origin. Nodes with no drawn links feel it more, so they form a halo near the core
-// instead of being pushed by charge into a distant shell that shrinks everything else on screen.
-function makeGather(){
-  let links = null, deg = new Set();
-  return alpha => {
-    const gd = FG.graphData();
-    if (gd.links !== links) { links = gd.links; deg = new Set(); for (const l of links) { deg.add(idOf(l.source)); deg.add(idOf(l.target)); } }
-    for (const n of gd.nodes) {
-      const k = (deg.has(n.id) ? 0.01 : 0.06) * alpha;
-      n.vx -= n.x * k; n.vy -= n.y * k; if (typeof n.z === "number") n.vz -= n.z * k;
-    }
-  };
-}
-function sizeGraph(){ if (!FG) return; const r = $("#stage").getBoundingClientRect(); FG.width(r.width).height(r.height); }
-const idOf = x => typeof x === "object" ? x.id : x;
-function applyFog(){
-  if (!FG) return; const sc = FG.scene();
-  sc.fog = S.fog ? new THREE.Fog(TH.bg, TH.fogNear, TH.fogFar) : null;
-}
-function nodeObject(n){
-  const g = new THREE.Group();
-  const div = document.createElement("div"); div.className = "lbl" + (n.kind === "h" ? " hub" : ""); div.textContent = n.label;
-  const lbl = new CSS2DObject(div); if (lbl.center) lbl.center.set(0, 0.5); lbl.visible = LABELSET.has(n.id); n.__lbl = lbl; n.__lblEl = div; g.add(lbl);
-  if (n.kind === "h") {
-    const r = Math.cbrt(n.val) * 2.2 * 1.5;
-    const ring = new THREE.Mesh(new THREE.TorusGeometry(r, Math.max(0.35, r * 0.07), 8, 40), new THREE.MeshBasicMaterial({ color: hubColor(n), transparent:true, opacity:0.9 }));
-    n.__ring = ring; g.add(ring);
-  }
-  return g;
-}
-function hubColor(n){ return n.sub === "state" ? TH.ink : n.sub === "agency" ? TH.agency : TH.theme; }
-function baseColor(n){ return n.kind === "g" ? famColor(n.sub) : n.kind === "h" ? hubColor(n) : TH.ev; }
-let FOCUS = null;   // ids lit up by selection or hover
-function nodeColor(n){
-  if (FOCUS && !FOCUS.has(n.id)) return TH.dim;
-  if (!FOCUS && S.hl && n.kind === "g" && !hlMatch(n.id)) return TH.dim;
-  return baseColor(n);
-}
-function isHiLink(l){ if (!S.sel && !S.hover) return false; const c = S.sel || S.hover; return idOf(l.source) === c || idOf(l.target) === c; }
-function linkColor(l){
-  if (isHiLink(l)) return TH.hi;
-  if (FOCUS) return TH.dim;
-  if (S.hl && (!hlMatch(idOf(l.source)) || !hlMatch(idOf(l.target)))) return TH.dim;
-  return l.kind === "L" ? TH.lin : l.kind === "l" ? TH.auto : TH.conn;
-}
-function linkVis(l){ const k = l.kind; if (k === "L" || k === "l") return true; if (S.ctxAlways) return true; if (k !== "H" && k[0] !== "X") return true; const c = S.sel || S.hover; return !!c && (idOf(l.source) === c || idOf(l.target) === c); }
-function linkWidth(l){ return (S.hoverLink === l) ? 2.2 : isHiLink(l) ? 1.1 : 0; }
-function hlMatch(id){ const n = NODE[id]; if (!S.hl || n.kind !== "g") return true; if (S.hl === "bay") return !!(n.flags & 2); if (S.hl === "machine") return !!(n.flags & 1); if (S.hl === "intel") return intelGroups.has(id); return true; }
-
-// ---------------- visibility ----------------
-function nodeAllowed(id){ const n = NODE[id]; if (n.kind === "g") { if (!vis.g.has(id)) return false; if (S.mode === "descent" && n.depth < 0) return false; return true; } if (S.mode === "descent") return false; return n.kind === "h" ? vis.h.has(id) : vis.e.has(id); }
-function linkAllowed(l){
-  const s = idOf(l.source), t = idOf(l.target); if (!nodeAllowed(s) || !nodeAllowed(t)) return false;
-  const k = l.kind;
-  if (k === "L") return S.lin || S.mode === "descent";
-  if (k === "l") return S.auto || S.mode === "descent";
-  if (k === "H") return S.events && S.hubs && vis.eh.has(s + "|" + t);
-  if (k[0] === "X") return !S.events && vis.gh.has(s + "|" + t);
-  return S.events && vis.conOk.has(l.ci);
-}
-function recompute(first){
-  vis.g.clear(); vis.h.clear(); vis.e.clear(); vis.conOk.clear(); vis.gh.clear(); vis.eh.clear();
-  for (const n of NODES) if (n.kind === "g" && S.fams.has(n.sub) && S.eras.has(n.era) && S.st.has(n.st)) vis.g.add(n.id);
-  for (const c of CONS) {
-    if (!vis.g.has(c.g) || !S.types.has(c.type) || !S.ev.has(c.ev)) continue;
-    vis.conOk.add(c.i); if (S.events) vis.e.add(c.e);
-    for (const h of c.hubs) { const hk = DET.hubs[h] && DET.hubs[h][1]; if (!S.hubs || !S.hubK.has(hk)) continue; vis.h.add(h); vis.gh.add(c.g + "|" + h); vis.eh.add(c.e + "|" + h); }
-  }
-  if (S.isolate && S.sel) { const keep = neighborhood(S.sel); for (const set of [vis.g, vis.h, vis.e]) for (const id of [...set]) if (!keep.has(id)) set.delete(id); }
-  updateCounts();
-  if (S.view === "list") renderList();
-  if (!FG) return;
-  const nodes = NODES.filter(n => nodeAllowed(n.id));
-  const links = LINKS.filter(l => linkAllowed(l)).map(l => { l.source = idOf(l.source); l.target = idOf(l.target); return l; });
-  FG.graphData({ nodes, links });
-  updateCounts();
-  if (!first) { if (S.mode === "nbody" || S.mode === "flat" || S.mode === "descent") FG.d3ReheatSimulation(); else setMode(S.mode, true); }
-  updateLabels();
-}
-function neighborhood(id){ const s = new Set([id]); for (const l of ADJ[id] || []) { const o = l.s === id ? l.t : l.s; s.add(o); } return s; }
-
-// ---------------- styles, labels ----------------
-function refreshStyles(full){
-  if (!FG) return;
-  const c = S.sel || S.hover;
-  FOCUS = c ? neighborhood(c) : null;
-  FG.nodeColor(nodeColor).linkVisibility(linkVis).linkColor(linkColor).linkWidth(linkWidth).linkDirectionalParticles(l => isHiLink(l) ? 2 : 0);
-  for (const n of NODES) if (n.__ring) { n.__ring.material.color.set(FOCUS && !FOCUS.has(n.id) ? TH.dim : hubColor(n)); }
-  updateLabels();
-}
-const LABEL_TOP = [0, 30, 70, 160, 320];
-let LABELSET = new Set();
-function updateLabels(){
-  if (!FG) return;
-  const { nodes } = FG.graphData(); const show = new Set();
-  const topN = LABEL_TOP[S.label];
-  if (topN) {
-    const groups = nodes.filter(n => n.kind === "g").sort((a, b) => b.size - a.size);
-    groups.slice(0, topN).forEach(n => show.add(n.id));
-    if (S.label >= 2) nodes.filter(n => n.kind === "h").sort((a, b) => b.size - a.size).slice(0, Math.round(topN / 3)).forEach(n => show.add(n.id));
-  }
-  if (S.hl && !FOCUS) nodes.filter(n => n.kind === "g" && hlMatch(n.id)).slice(0, 60).forEach(n => show.add(n.id));
-  const c = S.sel || S.hover;
-  if (c) { show.clear(); neighborhood(c).forEach(id => show.add(id)); }
-  $("#labN").textContent = topN ? String(topN) : "off";
-  LABELSET = show;
-  for (const n of NODES) {
-    if (!n.__lbl) continue;
-    n.__lblEl.classList.toggle("hi", n.id === c);
-  }
-  cullLabels(true);
-}
-// Greedy label placement: highest-priority labels first, skip any that would overlap one already placed.
-let lastCull = 0;
-const _mctx = document.createElement("canvas").getContext("2d"); let _fam = null;
-function labelW(n){
-  if (n.__w) return n.__w;
-  if (!_fam) { const probe = document.createElement("div"); probe.className = "lbl"; document.body.appendChild(probe); _fam = getComputedStyle(probe).fontFamily || "sans-serif"; probe.remove(); }
-  const hub = n.kind === "h", t = hub ? n.label.toUpperCase() : n.label;
-  _mctx.font = (hub ? "500 10.5px " : "400 12px ") + _fam;
-  n.__w = Math.ceil(_mctx.measureText(t).width + t.length * (hub ? 1.4 : 0.1)) + 6;
-  return n.__w;
-}
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { _fam = null; for (const n of NODES) n.__w = 0; if (FG) cullLabels(true); });
-function prio(n){ const c = S.sel || S.hover; if (n.id === S.sel) return 1e7; if (n.id === S.hover) return 1e6; if (c && FOCUS && FOCUS.has(n.id)) return 1e4 + n.size * 10 + (n.kind === "h" ? 50 : 0); return (n.kind === "h" ? 40 : 0) + n.size * 10; }
-const _v = { x:0, y:0, z:0 };
-function cullLabels(force){
-  if (!FG) return; const now = performance.now(); if (!force && now - lastCull < 140) return; lastCull = now;
-  const st = $("#stage").getBoundingClientRect(), cam = FG.camera(), ctl = FG.controls();
-  const dir = new THREE.Vector3(); cam.getWorldDirection(dir);
-  const cand = []; for (const id of LABELSET) { const n = NODE[id]; if (n && n.__lbl && nodeAllowed(id) && n.x !== undefined) cand.push(n); }
-  cand.sort((a, b) => prio(b) - prio(a));
-  const placed = []; const on = new Set();
-  for (const n of cand) {
-    const dx = n.x - cam.position.x, dy = n.y - cam.position.y, dz = (n.z || 0) - cam.position.z;
-    if (dx * dir.x + dy * dir.y + dz * dir.z <= 0) continue; // behind the camera
-    const p = FG.graph2ScreenCoords(n.x, n.y, n.z || 0);
-    if (p.x < 0 || p.y < 8 || p.x > st.width - 20 || p.y > st.height - 8) continue;
-    const w = labelW(n), h = 17;
-    const b = { x1: p.x + 6, y1: p.y - h / 2, x2: p.x + 9 + w, y2: p.y + h / 2 };
-    let hit = false; for (const q of placed) if (!(b.x2 < q.x1 || b.x1 > q.x2 || b.y2 < q.y1 || b.y1 > q.y2)) { hit = true; break; }
-    if (hit) continue; placed.push(b); on.add(n.id); if (placed.length > 140) break;
-  }
-  for (const n of NODES) if (n.__lbl) { const v = on.has(n.id); if (n.__lbl.visible !== v) n.__lbl.visible = v; }
-  // fog that follows the zoom, so near things stay crisp and far things recede
-  const fog = FG.scene().fog; if (fog && ctl) { const d = cam.position.distanceTo(ctl.target); fog.near = d * 0.55; fog.far = d * 2.6; }
-}
-function labelLoop(){ cullLabels(false); requestAnimationFrame(labelLoop); }
-
-// ---------------- models (browse modes) ----------------
-let anim = null, orbitT0 = 0, orbitParams = null, extras = [], nbSnapshot = null;
-function clearExtras(){ for (const o of extras) { FG.scene().remove(o); if (o.geometry) o.geometry.dispose(); } extras = []; }
-function forcesOn(on){
-  FG.d3Force("charge", on ? CHARGE : null); FG.d3Force("link", on ? LINKF : null); FG.d3Force("center", on ? CENTER : null); FG.d3Force("gather", on ? GATHER : null);
-}
-function release(){ for (const n of NODES) { n.fx = undefined; n.fy = undefined; n.fz = undefined; } pinned = null; if (S.sel && FG) setTimeout(() => pin(S.sel), 2500); }
-function snapshotNB(){ if (S.mode === "nbody") { nbSnapshot = {}; for (const n of NODES) nbSnapshot[n.id] = [n.x || 0, n.y || 0, n.z || 0]; } }
-function setMode(m, quiet){
-  if (!FG) return;
-  if (m !== S.mode) snapshotNB();
-  const prev = S.mode; S.mode = m; cancelAnimationFrame(anim); clearExtras();
-  document.querySelectorAll(".mode").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === m)));
-  renderModeCard();
-  if ((prev === "descent") !== (m === "descent")) { recompute(true); }
-  FG.d3AlphaDecay(0.0228);
-  if (m === "nbody" || m === "flat") {
-    release(); forcesOn(true);
-    if (m === "nbody") for (const n of NODES) { if (typeof n.z !== "number" || isNaN(n.z)) n.z = (hash(n.id + "z") - 0.5) * 80; if (typeof n.vz !== "number" || isNaN(n.vz)) n.vz = 0; }
-    FG.numDimensions(m === "flat" ? 2 : 3);
-    if (m === "flat") for (const n of NODES) n.z = 0;
-    FG.d3ReheatSimulation(); if (!quiet || prev !== m) setTimeout(() => fitCore(900, 70), m === "flat" ? 1600 : 900);
-    if (m === "flat") FG.cameraPosition({ x:0, y:0, z:1400 }, { x:0, y:0, z:0 }, 900);
-    return;
-  }
-  if (m === "descent") {
-    for (const n of NODES) { if (typeof n.z !== "number" || isNaN(n.z)) n.z = (hash(n.id + "z") - 0.5) * 80; if (typeof n.vz !== "number" || isNaN(n.vz)) n.vz = 0; }
-    FG.numDimensions(3); forcesOn(true);
-    const maxD = 10; for (const n of NODES) { n.fx = undefined; n.fz = undefined; n.fy = n.depth >= 0 ? (maxD / 2 - n.depth) * 70 : undefined; }
-    FG.d3ReheatSimulation(); FG.cameraPosition({ x: 0, y: 0, z: 1500 }, { x: 0, y: 0, z: 0 }, 900); setTimeout(() => FG.zoomToFit(900, 50), 1800); return;
-  }
-  for (const n of NODES) { if (typeof n.z !== "number" || isNaN(n.z)) n.z = 0; }
-  FG.numDimensions(3); forcesOn(false);
-  const target = targetsFor(m);
-  tweenTo(target, 900, () => {
-    if (m === "orbits") startOrbits();
-    else FG.d3AlphaDecay(0.0228);
-    if (m === "spacetime") drawSpacetime();
-    if (!quiet || prev !== m) frameFor(m);
-  });
-}
-function frameFor(m){
-  const views = { orbits: { x: 0, y: 1250, z: 1450 }, spacetime: { x: 0, y: 380, z: 1750 }, modes: null, hyper: { x: 0, y: 240, z: 1250 } };
-  const v = views[m]; if (v) FG.cameraPosition(v, { x: 0, y: 0, z: 0 }, 1000); else FG.zoomToFit(900, 50);
-}
-function tweenTo(target, dur, done){
-  const from = {}; for (const n of NODES) from[n.id] = [n.x || 0, n.y || 0, n.z || 0];
-  FG.d3AlphaDecay(0); FG.d3ReheatSimulation();
-  const t0 = performance.now();
-  const step = now => {
-    const p = Math.min(1, (now - t0) / dur), e = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
-    for (const n of NODES) { const a = from[n.id], b = target[n.id] || a; n.fx = a[0] + (b[0] - a[0]) * e; n.fy = a[1] + (b[1] - a[1]) * e; n.fz = a[2] + (b[2] - a[2]) * e; }
-    if (p < 1) anim = requestAnimationFrame(step); else done && done();
-  };
-  anim = requestAnimationFrame(step);
-}
-const FAMI = () => Object.fromEntries(D.fam.map((f, i) => [f[0], i]));
-function hash(s){ let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0) / 4294967295; }
-const timeX = y => { const v = -Math.log10(2050 - y); return (v + 5.009) / 3.629 * 1500 - 750; };
-function targetsFor(m){
-  const T = {}, fi = FAMI(), F = D.fam.length;
-  if (m === "modes") { for (const n of NODES) T[n.id] = [n.sp[0] * 9, n.sp[1] * 9, n.sp[2] * 9]; return T; }
-  if (m === "hyper") {
-    const base = nbSnapshot || Object.fromEntries(NODES.map(n => [n.id, n.p3]));
-    const c = S.sel && base[S.sel] ? base[S.sel] : [0, 0, 0]; const R = 260, OUT = 520;
-    for (const n of NODES) { const p = base[n.id] || n.p3; const d = [p[0] - c[0], p[1] - c[1], p[2] - c[2]]; const r = Math.hypot(d[0], d[1], d[2]) || 1e-6; const k = OUT * Math.tanh(r / R) / r; T[n.id] = [d[0] * k, d[1] * k, d[2] * k]; }
-    return T;
-  }
-  if (m === "spacetime") {
-    for (const n of NODES) {
-      if (n.kind === "g") {
-        const a = (fi[n.sub] + 0.15 + 0.7 * hash(n.id)) / F * Math.PI * 2, r = 150 + 170 * hash(n.id + "r");
-        const x = n.yr === null ? -820 - 40 * hash(n.id + "x") : timeX(n.yr);
-        T[n.id] = [x, Math.cos(a) * r, Math.sin(a) * r];
-      } else if (n.kind === "e") {
-        const a = hash(n.id) * Math.PI * 2, r = 40 + 60 * hash(n.id + "r");
-        T[n.id] = [n.yr === null ? -820 : timeX(n.yr), Math.cos(a) * r, Math.sin(a) * r];
-      } else {
-        const hs = NODES.filter(x => x.kind === "h"); const i = hs.indexOf(n); const a = i / hs.length * Math.PI * 2;
-        T[n.id] = [timeX(2026) + 140, Math.cos(a) * 260, Math.sin(a) * 260];
-      }
-    }
-    return T;
-  }
-  if (m === "orbits") {
-    orbitParams = {};
-    const byFam = {}; for (const n of NODES) if (n.kind === "g") (byFam[n.sub] ||= []).push(n);
-    const centers = {}; D.fam.forEach((f, i) => { const a = i / F * Math.PI * 2; centers[f[0]] = [Math.cos(a) * 760, (i % 2 ? 1 : -1) * 60, Math.sin(a) * 760]; });
-    for (const f in byFam) {
-      const arr = byFam[f].slice().sort((a, b) => (b.yr === null ? 1e9 : b.yr) - (a.yr === null ? 1e9 : a.yr)); // youngest first = innermost
-      arr.forEach((n, i) => {
-        const r = 34 + 13 * Math.sqrt(i * 3.2);
-        const inc = (hash(n.id + "i") - 0.5) * 0.9, node = hash(n.id + "n") * Math.PI * 2;
-        orbitParams[n.id] = { c: centers[f], r, inc, node, ph: hash(n.id + "p") * Math.PI * 2, w: 9.0 * Math.pow(r, -1.5) };
-      });
-    }
-    const hs = NODES.filter(x => x.kind === "h"); hs.forEach((n, i) => { const k = (i + 0.5) / hs.length, yk = 1 - 2 * k, rr = Math.sqrt(1 - yk * yk), th = i * 2.399963; orbitParams[n.id] = { fixed: [Math.cos(th) * rr * 150, yk * 150, Math.sin(th) * rr * 150] }; });
-    for (const n of NODES) if (n.kind === "e") { const c0 = (byEntCons[n.id] || [])[0]; orbitParams[n.id] = { follow: c0 ? c0.g : null, off: [(hash(n.id) - .5) * 30, (hash(n.id + "y") - .5) * 30, (hash(n.id + "z") - .5) * 30] }; }
-    orbitT0 = performance.now();
-    for (const n of NODES) T[n.id] = orbitPos(n, 0);
-    return T;
-  }
-  return T;
-}
-function orbitPos(n, t){
-  const p = orbitParams[n.id]; if (!p) return [n.x || 0, n.y || 0, n.z || 0];
-  if (p.fixed) return p.fixed;
-  if (p.follow) { const q = orbitParams[p.follow]; const b = q ? orbitPos(NODE[p.follow], t) : [0, 0, 0]; return [b[0] + p.off[0], b[1] + p.off[1], b[2] + p.off[2]]; }
-  const a = p.ph + p.w * t; let x = Math.cos(a) * p.r, y = 0, z = Math.sin(a) * p.r;
-  const yi = z * Math.sin(p.inc); z = z * Math.cos(p.inc); y = yi;
-  const xr = x * Math.cos(p.node) - z * Math.sin(p.node), zr = x * Math.sin(p.node) + z * Math.cos(p.node);
-  return [p.c[0] + xr, p.c[1] + y, p.c[2] + zr];
-}
-let orbitPaused = false;
-function startOrbits(){
-  FG.d3AlphaDecay(0); FG.d3ReheatSimulation();
-  let last = performance.now(), t = 0;
-  const step = now => { if (!orbitPaused) t += (now - last) / 1000; last = now; for (const n of NODES) { const p = orbitPos(n, t); n.fx = p[0]; n.fy = p[1]; n.fz = p[2]; } anim = requestAnimationFrame(step); };
-  anim = requestAnimationFrame(step);
-}
-function drawSpacetime(){
-  const sc = FG.scene();
-  // time axis and ticks
-  const axisMat = new THREE.LineBasicMaterial({ color: TH.ink2, transparent:true, opacity:0.5 });
-  const ag = new THREE.BufferGeometry(); ag.setAttribute("position", new THREE.Float32BufferAttribute([timeX(-100000), 0, 0, timeX(2026) + 60, 0, 0], 3));
-  const axis = new THREE.Line(ag, axisMat); sc.add(axis); extras.push(axis);
-  const ticks = [[-100000,"100,000 BCE"],[-10000,"10,000 BCE"],[-3000,"3000 BCE"],[0,"1 CE"],[1000,"1000"],[1500,"1500"],[1800,"1800"],[1900,"1900"],[1950,"1950"],[2000,"2000"]];
-  const tp = [];
-  for (const [y, txt] of ticks) {
-    const x = timeX(y); tp.push(x, -8, 0, x, 8, 0);
-    const d = document.createElement("div"); d.className = "lbl tick"; d.textContent = txt; const o = new CSS2DObject(d); if (o.center) o.center.set(0.5, 0); o.position.set(x, -360, 0); sc.add(o); extras.push(o);
-  }
-  const tg = new THREE.BufferGeometry(); tg.setAttribute("position", new THREE.Float32BufferAttribute(tp, 3)); const tl = new THREE.LineSegments(tg, axisMat); sc.add(tl); extras.push(tl);
-  // family sector labels
-  const F = D.fam.length; D.fam.forEach(([f, name], i) => { const a = (i + 0.5) / F * Math.PI * 2; const d = document.createElement("div"); d.className = "lbl sector"; d.textContent = name.split(",")[0]; const o = new CSS2DObject(d); o.position.set(timeX(-100000) - 60, Math.cos(a) * 340, Math.sin(a) * 340); sc.add(o); extras.push(o); });
-  // worldlines for defunct groups, one batch per family
-  const per = {};
-  for (const n of FG.graphData().nodes) { if (n.kind !== "g" || n.endYear === null || n.yr === null || n.endYear <= n.yr) continue; (per[n.sub] ||= []).push(n); }
-  for (const f in per) {
-    const pts = []; for (const n of per[f]) { const x1 = timeX(n.yr), x2 = timeX(Math.min(n.endYear, 2026)); pts.push(x1, n.fy, n.fz, x2, n.fy, n.fz); }
-    const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pts, 3));
-    const ls = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: famColor(f), transparent:true, opacity: 0.55 })); sc.add(ls); extras.push(ls);
-  }
-}
-
-// ---------------- mode card ----------------
-function buildModes(){
-  const box = $("#modes"); box.replaceChildren();
-  for (const m of MODES) box.append(el("button", { class:"mode", "data-mode": m.id, "aria-pressed": String(m.id === S.mode), onclick: () => { setMode(m.id); if (innerWidth < 900) $("#filters").classList.remove("open"); } }, el("span", { class:"gl", text: m.gl }), el("span", { class:"t", text: m.t }), el("span", { class:"d", text: m.d })));
-  const ab = $("#aboutModes"); ab.replaceChildren(); for (const m of MODES) ab.append(el("li", null, el("b", { text: m.t + ": " }), m.d));
-}
-let cardHidden = false;
-function renderModeCard(){
-  const m = MODES.find(x => x.id === S.mode), c = $("#modecard"); c.replaceChildren();
-  if (cardHidden) { c.hidden = true; return; } c.hidden = false;
-  c.append(el("button", { class:"icon x", "aria-label":"Hide this card", title:"Hide", onclick: () => { cardHidden = true; renderModeCard(); } }, "×"));
-  c.append(el("div", { class:"e", text: "Model " + (MODES.indexOf(m) + 1) + " of " + MODES.length }), el("h4", { text: m.t }));
-  if (innerWidth <= 900) c.append(el("p", { text: m.d }));
-  const ctl = el("div", { class:"ctl" });
-  if (m.id === "nbody" || m.id === "flat" || m.id === "descent") {
-    ctl.append(el("button", { class:"btn", onclick: () => FG && FG.d3ReheatSimulation(), text:"Reheat" }));
-    const r = el("input", { type:"range", min:"10", max:"120", value: String(-CHARGE.strength()({ kind:"g" })), "aria-label":"Charge (repulsion)" });
-    r.addEventListener("input", () => { const v = +r.value; CHARGE.strength(n => n.kind === "h" ? -v * 3 : n.kind === "e" ? -v / 4 : -v); FG.d3ReheatSimulation(); });
-    ctl.append(el("div", { class:"range" }, el("span", { text:"Charge" }), r));
-  }
-  if (m.id === "orbits") ctl.append(el("button", { class:"btn", onclick: ev => { orbitPaused = !orbitPaused; ev.target.textContent = orbitPaused ? "Resume orbits" : "Pause orbits"; }, text: orbitPaused ? "Resume orbits" : "Pause orbits" }));
-  if (m.id === "hyper") ctl.append(el("span", { class:"muted", style:"font-size:12px", text: S.sel ? "Lens centered on " + NODE[S.sel].label : "Lens centered on the whole network. Click a node to re-center." }));
-  if (ctl.childNodes.length) c.append(ctl);
-}
-
-// ---------------- filters ----------------
-function chip(label, count, pressed, onclick, extra){ return el("button", { class:"chip" + (extra ? " " + extra : ""), "aria-pressed": String(pressed), onclick }, ...label, count !== null ? el("span", { class:"c", text: count.toLocaleString() }) : null); }
-function buildFilters(){
-  const famCount = {}, eraCount = {}, stCount = {}, tyCount = {}, evCount = {}, hubCount = {};
-  for (const n of NODES) { if (n.kind !== "g") { if (n.kind === "h") hubCount[n.sub] = (hubCount[n.sub]||0)+1; continue; } famCount[n.sub] = (famCount[n.sub]||0)+1; eraCount[n.era] = (eraCount[n.era]||0)+1; stCount[n.st] = (stCount[n.st]||0)+1; }
-  for (const c of CONS) { tyCount[c.type] = (tyCount[c.type]||0)+1; evCount[c.ev] = (evCount[c.ev]||0)+1; }
-  const ff = $("#fFam"); ff.replaceChildren();
-  for (const [f, name] of D.fam) ff.append(chip([el("span", { class:"dot", style:"background:" + famColor(f) }), el("span", { class:"nm", text: name })], famCount[f]||0, S.fams.has(f), ev => toggleSet(S.fams, f, ev), "fam"));
-  const fe = $("#fEra"); fe.replaceChildren(); for (const [k, name, span] of ERAS) { const b = chip([name], eraCount[k]||0, S.eras.has(k), ev => toggleSet(S.eras, k, ev)); if (span) b.title = span; fe.append(b); }
-  const fs = $("#fSt"); fs.replaceChildren(); for (const k of ["A","D","R","U"]) fs.append(chip([ST_LABEL[k]], stCount[k]||0, S.st.has(k), ev => toggleSet(S.st, k, ev)));
-  const ft = $("#fType"); ft.replaceChildren(); for (const k of TYPE_ORDER) ft.append(chip([TYPE_LABEL[k]], tyCount[k]||0, S.types.has(k), ev => toggleSet(S.types, k, ev)));
-  const fv = $("#fEv"); fv.replaceChildren(); for (const k of ["D","R","A"]) fv.append(chip([EV_LABEL[k]], evCount[k]||0, S.ev.has(k), ev => toggleSet(S.ev, k, ev)));
-  const fh = $("#fHub"); fh.replaceChildren(); for (const k of ["state","theme","agency"]) fh.append(chip([HUBK[k]], hubCount[k]||0, S.hubK.has(k), ev => toggleSet(S.hubK, k, ev)));
-  $("#cLin").textContent = DET.lin.filter(l => !l[4]).length; $("#cAuto").textContent = DET.lin.filter(l => l[4]).length;
-  $("#cHub").textContent = Object.values(hubCount).reduce((a,b)=>a+b,0); $("#cEv").textContent = Object.keys(DET.ents).length;
-  let bay = 0, mc = 0; for (const n of NODES) if (n.kind === "g") { if (n.flags & 2) bay++; if (n.flags & 1) mc++; }
-  $("#cBay").textContent = bay; $("#cMc").textContent = mc; $("#cIntel").textContent = intelGroups.size;
-}
-function toggleSet(set, k, ev){ if (ev && (ev.altKey || ev.shiftKey)) { set.clear(); set.add(k); } else if (set.has(k)) set.delete(k); else set.add(k); buildFilters(); recompute(); }
-function setAll(which, on){ const map = { fam:[S.fams, D.fam.map(f=>f[0])], era:[S.eras, ERAS.map(e=>e[0])], type:[S.types, TYPE_ORDER] }[which]; map[0].clear(); if (on) map[1].forEach(v => map[0].add(v)); buildFilters(); recompute(); }
-function updateCounts(){
-  const tot = NODES.filter(n => n.kind === "g").length; let shown = 0; for (const id of vis.g) if (S.mode !== "descent" || NODE[id].depth >= 0) shown++;
-  const links = FG ? FG.graphData().links.length : 0;
-  $("#count").replaceChildren(el("b", { text: shown.toLocaleString() }), " of " + tot.toLocaleString() + " belief systems", el("br"), vis.h.size + " hubs · " + vis.e.size + " data points · " + links.toLocaleString() + " links in view");
-  $("#aboutStats").textContent = tot.toLocaleString() + " belief systems and organizations, " + DET.lin.length + " lineage links, " + CONS.length + " sourced connections to " + Object.keys(DET.ents).length + " events and " + Object.keys(DET.hubs).length + " context hubs, from the Middle Paleolithic to 2026.";
-}
-
-// ---------------- tooltips ----------------
-const tip = $("#tip"); let lastMouse = null;
-function describe(n){ if (n.kind === "g") { const d = DET.groups[n.id]; return [d.catLabel, fmtYear(n.yr), ST_LABEL[n.st]].filter(Boolean).join(" · "); } if (n.kind === "h") return HUBK[n.sub] + " · " + (byHubCons[n.id]||[]).length + " sourced links"; const e = DET.ents[n.id]; return "Data point · " + TYPE_LABEL[e[1]] + (e[2] !== null ? " · " + fmtYear(e[2]) : ""); }
-function showTip(n){
-  const parts = [el("div", { class:"t", text: n.label }), el("div", { class:"m", text: describe(n) })];
-  if (n.kind === "g") { const d = DET.groups[n.id]; if (d.beliefs) parts.push(el("div", { class:"x", text: d.beliefs.length > 150 ? d.beliefs.slice(0, 147) + "…" : d.beliefs })); }
-  const deg = (ADJ[n.id] || []).filter(l => linkAllowed(l)).length; parts.push(el("div", { class:"h", text: deg + " links in view · click for details" }));
-  tip.replaceChildren(...parts); tip.style.display = "block"; if (lastMouse) moveTip(lastMouse);
-}
-function showLinkTip(l){
-  const s = idOf(l.source), t = idOf(l.target); let head, meta, body = null;
-  if (l.kind === "L" || l.kind === "l") {
-    const rec = (LINP[s] || []).find(x => x[1] === t) || (LINP[t] || []).find(x => x[1] === s);
-    const child = rec ? rec[0] : s, parent = rec ? rec[1] : t;
-    head = NODE[child].label + "  ←  " + NODE[parent].label; meta = (rec ? rec[2] : "Lineage") + (rec && rec[3] ? " · " + rec[3] : "") + (l.kind === "l" ? " · auto-matched" : "");
-  } else if (l.kind === "H") { head = NODE[s].label + "  →  " + NODE[t].label; meta = "Data point tagged with this " + (NODE[t].sub === "agency" ? "agency" : NODE[t].sub === "state" ? "state / region" : "theme"); }
-  else if (l.kind[0] === "X") { const cs = (byGroupCons[s] || []).filter(c => c.hubs.includes(t)); head = NODE[s].label + "  →  " + NODE[t].label; meta = cs.length + " sourced link" + (cs.length > 1 ? "s" : ""); if (cs[0]) body = DET.ents[cs[0].e][0] + (cs.length > 1 ? " and " + (cs.length - 1) + " more" : ""); }
-  else { const c = CONS[l.ci]; head = NODE[c.g].label + "  →  " + DET.ents[c.e][0]; meta = [TYPE_LABEL[c.type], c.year, EV_LABEL[c.ev]].filter(Boolean).join(" · "); body = c.desc; }
-  const parts = [el("div", { class:"t", text: head }), el("div", { class:"m", text: meta })]; if (body) parts.push(el("div", { class:"x", text: body.length > 220 ? body.slice(0, 217) + "…" : body })); parts.push(el("div", { class:"h", text:"click to open" }));
-  tip.replaceChildren(...parts); tip.style.display = "block"; if (lastMouse) moveTip(lastMouse);
-}
-function hideTip(){ tip.style.display = "none"; }
-function moveTip(e){ if (tip.style.display !== "block") return; const r = $("#stage").getBoundingClientRect(); let x = e.clientX - r.left + 16, y = e.clientY - r.top + 16; const w = tip.offsetWidth, h = tip.offsetHeight; if (x + w > r.width - 8) x = e.clientX - r.left - w - 16; if (y + h > r.height - 8) y = e.clientY - r.top - h - 16; tip.style.left = Math.max(8, x) + "px"; tip.style.top = Math.max(8, y) + "px"; }
-
-// ---------------- selection & panel ----------------
-let pinned = null;
-function pin(id){ // hold the selected node still while the physics keeps running, so the camera stays on it
-  const live = S.mode === "nbody" || S.mode === "flat" || S.mode === "descent";
-  if (pinned && pinned !== id && live) { const p = NODE[pinned]; p.fx = undefined; p.fz = undefined; if (S.mode !== "descent") p.fy = undefined; }
-  pinned = null;
-  if (id && live) { const n = NODE[id]; if (n.x !== undefined) { n.fx = n.x; n.fy = n.y; n.fz = n.z; pinned = id; } }
-}
-function select(id, pushHist, fly){
-  if (!NODE[id]) return;
-  pin(id);
-  if (pushHist && S.sel && S.sel !== id) S.hist.push(S.sel);
-  S.sel = id; renderPanel(id);
-  if (!nodeAllowed(id)) forceVisible(id);
-  if (S.isolate) recompute();
-  refreshStyles(true);
-  try { history.replaceState(null, "", "#" + encodeURIComponent(id)); } catch(e) {}
-  if (S.mode === "hyper") { setMode("hyper", true); setTimeout(() => flyTo(id), 950); }
-  else if (fly) flyTo(id);
-  if (S.mode === "hyper") renderModeCard();
-}
-function flyTo(id){
-  if (!FG || S.view === "list") { if (S.view === "list") setView("graph"); }
-  const n = NODE[id]; if (!FG || n.x === undefined) return;
-  const panelOpen = $("#panel").classList.contains("open") && innerWidth > 900;
-  const dist = 230 + Math.cbrt(n.val) * 12;
-  const r = Math.hypot(n.x, n.y, n.z) || 1, ratio = 1 + dist / r;
-  const cam = { x: n.x * ratio, y: n.y * ratio, z: n.z * ratio };
-  if (S.mode === "flat") { cam.x = n.x; cam.y = n.y; cam.z = 260; }
-  const look = { x: n.x, y: n.y, z: n.z };
-  if (panelOpen) { // move the view so the node sits in the middle of the part the panel leaves visible
-    const c3 = FG.camera(); const right = new THREE.Vector3(); c3.getWorldDirection(right); right.cross(c3.up).normalize();
-    const st = $("#stage").getBoundingClientRect(), pw = $("#panel").getBoundingClientRect().width;
-    const perPx = 2 * dist * Math.tan((c3.fov || 50) * Math.PI / 360) / Math.max(1, st.height);
-    const shift = (pw / 2) * perPx; look.x += right.x * shift; look.y += right.y * shift; look.z += right.z * shift; cam.x += right.x * shift; cam.y += right.y * shift; cam.z += right.z * shift;
-  }
-  FG.cameraPosition(cam, look, 1100);
-}
-function forceVisible(id){
-  const n = NODE[id];
-  if (n.kind === "g") { S.fams.add(n.sub); S.eras.add(n.era); S.st.add(n.st); if (S.mode === "descent" && n.depth < 0) setMode("nbody"); }
-  else if (n.kind === "h") { S.hubs = true; $("#lHub").checked = true; S.hubK.add(n.sub); if (S.mode === "descent") setMode("nbody"); }
-  else { S.events = true; $("#lEv").checked = true; if (S.mode === "descent") setMode("nbody"); }
-  buildFilters(); recompute();
-}
-function closePanel(){ $("#panel").classList.remove("open"); try { history.replaceState(null, "", location.pathname + location.search); } catch(e) {} }
-function ext(href, text, cls){ const u = safeUrl(href); return u ? el("a", { href: u, target:"_blank", rel:"noopener noreferrer", class: cls || null, text: text + " ↗" }) : null; }
-function lookupLinks(name){
-  const term = name.replace(/\s*\(.*?\)/g, "").trim(); const q = encodeURIComponent(term);
-  return [ ext("https://wikispooks.com/w/index.php?search=" + q, "Wikispooks", "sub"), ext("https://www.cia.gov/readingroom/search/site/" + q, "CIA FOIA", "sub"), ext("https://vault.fbi.gov/search?SearchableText=" + q, "FBI Vault", "sub"), ext("https://nsarchive.gwu.edu/search?search_api_fulltext=" + q, "NSA Archive (GWU)", "sub") ];
-}
-function nodeBtn(id, sub){
-  const n = NODE[id]; if (!n) return null;
-  const dot = n.kind === "g" ? el("span", { class:"dot", style:"background:" + famColor(n.sub) }) : el("span", { class:"dot", style:"border:1.5px solid " + TH.ink + ";background:none" });
-  return el("button", { class:"lnk", onclick: () => select(id, true, true), onmouseenter: () => { S.hover = id; refreshStyles(false); }, onmouseleave: () => { S.hover = null; refreshStyles(false); } }, dot, el("span", { class:"nm", text: n.label }), el("span", { class:"k", text: sub || "" }));
-}
-function connCard(c, showGroup){
-  const ent = DET.ents[c.e];
-  const head = showGroup ? el("button", { class:"ent", onclick: () => select(c.g, true, true), text: NODE[c.g].label }) : el("button", { class:"ent", onclick: () => select(c.e, true, true), text: ent[0] });
-  const meta = [c.year, c.region, c.rel].filter(Boolean).join(" · ");
-  const foot = el("div", { class:"foot" }, el("span", { class:"ev " + c.ev, text: EV_LABEL[c.ev] }), ext(c.src, "Source"));
-  for (const h of c.hubs) if (DET.hubs[h]) foot.append(el("button", { class:"hubtag", onclick: () => select(h, true, true), text: DET.hubs[h][0] }));
-  return el("div", { class:"conn" }, head, el("div", { class:"meta", text: (showGroup ? ent[0] + " · " : "") + meta }), el("p", { text: c.desc }), foot);
-}
-function renderPanel(id){
-  const n = NODE[id], pb = $("#pbody"); pb.replaceChildren(); $("#panel").classList.add("open"); $("#back").disabled = !S.hist.length; $("#panel").scrollTop = 0;
-  if (n.kind === "g") {
-    const d = DET.groups[id]; const famName = (D.fam.find(f => f[0] === d.fam) || [,""])[1];
-    pb.append(el("div", { class:"eyebrow" }, el("span", { class:"dot", style:"background:" + famColor(d.fam) }), famName), el("h2", { text: d.name }));
-    const tags = el("div", { class:"tags" }, el("span", { class:"tag solid", text: d.status }), el("span", { class:"tag", text: d.catLabel }), el("span", { class:"tag", text: d.era }));
-    if (d.machine) tags.append(el("span", { class:"tag solid", text:"Machine cult" })); else if ((d.bay||"").startsWith("Yes")) tags.append(el("span", { class:"tag", text:"Bay Area tie" }));
-    pb.append(tags);
-    const links = el("div", { class:"links" });
-    if (d.site) links.append(ext(d.site, "Official site")); else if (d.hate_unlinked) links.append(el("span", { text:"Site not linked (hate group)" }));
-    links.append(ext(d.ref, d.ref.includes("wikipedia.org") ? "Wikipedia" : "Reference")); lookupLinks(d.name).forEach(a => a && links.append(a)); pb.append(links);
-    const dl = el("dl"); const row = (k, v) => { if (v) dl.append(el("dt", { text: k }), el("dd", { text: v })); };
-    row("Tradition", d.trad); row("Founded", d.founded); row("Ended", d.ended); row("Founder / leader", d.founder); row("Origin", d.origin); row("Base / HQ", d.base); row("Size", d.size); row("Beliefs & practices", d.beliefs); row("Events & controversies", d.events); row("Bay Area", d.bay); pb.append(dl);
-    const parents = LINP[id] || [], kids = LINC[id] || [];
-    if (parents.length || kids.length) {
-      const b = el("div", { class:"blk" }, el("h4", null, "Lineage", el("span", { class:"n", text: parents.length + kids.length })));
-      if (parents.length) { b.append(el("div", { class:"tgrp" }, el("div", { class:"tl", text:"Derives from" }))); parents.forEach(l => b.append(nodeBtn(l[1], l[2] + (l[3] ? " · " + l[3] : "")))); }
-      if (kids.length) { b.append(el("div", { class:"tgrp" }, el("div", { class:"tl", text:"Offshoots & successors" }))); kids.slice().sort((a,b)=>NODE[a[0]].label.localeCompare(NODE[b[0]].label)).forEach(l => b.append(nodeBtn(l[0], l[2] + (l[3] ? " · " + l[3] : "")))); }
-      pb.append(b);
-    }
-    const cs = byGroupCons[id] || [];
-    const b2 = el("div", { class:"blk" }, el("h4", null, "Connections", el("span", { class:"n", text: cs.length })));
-    if (!cs.length) b2.append(el("p", { class:"muted", text:"No sourced connections yet. Use the lookup links above to research this group." }));
-    for (const t of TYPE_ORDER) { const sub = cs.filter(c => c.type === t); if (!sub.length) continue; const g = el("div", { class:"tgrp" }, el("div", { class:"tl", text: TYPE_LABEL[t] + " · " + sub.length })); sub.forEach(c => g.append(connCard(c, false))); b2.append(g); }
-    pb.append(b2);
-  } else if (n.kind === "h") {
-    const cs = byHubCons[id] || []; const groups = [...new Set(cs.map(c => c.g))];
-    pb.append(el("div", { class:"eyebrow", text: HUBK[n.sub] }), el("h2", { text: n.label }), el("div", { class:"tags" }, el("span", { class:"tag solid", text: groups.length + " groups" }), el("span", { class:"tag", text: cs.length + " sourced links" })));
-    const links = el("div", { class:"links" }); lookupLinks(n.label).forEach(a => a && links.append(a)); pb.append(links);
-    const byG = {}; cs.forEach(c => (byG[c.g] ||= []).push(c));
-    const b = el("div", { class:"blk" }, el("h4", null, "Linked belief systems", el("span", { class:"n", text: groups.length })));
-    groups.sort((a, b) => (byG[b].length - byG[a].length) || NODE[a].label.localeCompare(NODE[b].label)).forEach(g => b.append(nodeBtn(g, byG[g].length + " link" + (byG[g].length > 1 ? "s" : ""))));
-    pb.append(b);
-    const b2 = el("div", { class:"blk" }, el("h4", null, "Evidence", el("span", { class:"n", text: cs.length }))); cs.slice().sort((a, b) => String(a.year).localeCompare(String(b.year))).forEach(c => b2.append(connCard(c, true))); pb.append(b2);
-  } else {
-    const e = DET.ents[id], cs = byEntCons[id] || [];
-    pb.append(el("div", { class:"eyebrow", text: "Data point · " + TYPE_LABEL[e[1]] }), el("h2", { text: e[0] }), el("div", { class:"tags" }, el("span", { class:"tag", text: e[2] !== null ? fmtYear(e[2]) : "Undated" })));
-    const links = el("div", { class:"links" }); lookupLinks(e[0]).forEach(a => a && links.append(a)); pb.append(links);
-    const b = el("div", { class:"blk" }, el("h4", null, "Linked belief systems", el("span", { class:"n", text: cs.length }))); cs.forEach(c => b.append(connCard(c, true))); pb.append(b);
-  }
-}
-
-// ---------------- search ----------------
-const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-let INDEX = null, act = -1, hits = [];
-function buildIndex(){ INDEX = NODES.map(n => ({ id:n.id, k:n.kind, s: fold(n.label + " " + (n.kind === "g" ? (DET.groups[n.id].trad + " " + DET.groups[n.id].founder + " " + DET.groups[n.id].origin) : "")), l: fold(n.label) })); }
-function search(q){
-  if (!INDEX) buildIndex(); const f = fold(q.trim()); const box = $("#results"); box.replaceChildren(); act = -1; hits = [];
-  if (!f) { box.classList.remove("open"); if (S.view === "list") renderList(); return; }
-  const scored = []; for (const it of INDEX) { const i = it.l.indexOf(f); if (i >= 0) scored.push([it, (i === 0 ? 0 : 1) + (it.k === "g" ? 0 : it.k === "h" ? 0.2 : 0.5)]); else if (it.s.includes(f)) scored.push([it, 3]); }
-  scored.sort((a, b) => a[1] - b[1] || a[0].l.length - b[0].l.length); hits = scored.slice(0, 30).map(x => x[0].id);
-  for (const id of hits) { const n = NODE[id]; const dot = n.kind === "g" ? el("span", { class:"dot", style:"background:" + famColor(n.sub) }) : el("span", { class:"dot", style:"border:1.5px solid " + TH.ink2 }); box.append(el("button", { role:"option", onclick: () => pick(id) }, dot, el("span", { text: n.label }), el("span", { class:"k", text: n.kind === "g" ? fmtYear(n.yr) : n.kind === "h" ? HUBK[n.sub] : "Data point" }))); }
-  if (!hits.length) box.append(el("div", { class:"muted", style:"padding:10px 12px", text:"No matches" }));
-  box.classList.add("open"); if (S.view === "list") renderList();
-}
-function pick(id){ $("#results").classList.remove("open"); $("#q").value = ""; $("#q").blur(); if (S.view === "list") setView("graph"); select(id, true, true); }
-
-// ---------------- list ----------------
-let sortK = "name", sortDir = 1;
-function setView(v){ S.view = v; document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === v))); $("#stage").classList.toggle("listmode", v === "list"); if (v === "list") renderList(); }
-function renderList(){
-  const q = fold($("#q").value.trim()); if (!INDEX) buildIndex(); const idx = Object.fromEntries(INDEX.map(x => [x.id, x]));
-  const rows = []; for (const id of vis.g) { if (q && !idx[id].s.includes(q)) continue; rows.push(id); }
-  const famName = Object.fromEntries(D.fam);
-  const val = id => { const n = NODE[id], d = DET.groups[id]; return { name:n.label.toLowerCase(), fam:famName[n.sub], cat:d.catLabel, st:d.status, year: n.yr === null ? 99999 : n.yr, links:(byGroupCons[id]||[]).length + (LINP[id]||[]).length + (LINC[id]||[]).length }[sortK]; };
-  rows.sort((a, b) => { const va = val(a), vb = val(b); return (va < vb ? -1 : va > vb ? 1 : 0) * sortDir; });
-  $("#listTitle").textContent = rows.length.toLocaleString() + " groups"; $("#listSub").textContent = q ? "Matching “" + $("#q").value.trim() + "” in current filters" : "In current filters · click a row for details";
-  const frag = document.createDocumentFragment();
-  for (const id of rows) { const n = NODE[id], d = DET.groups[id]; frag.append(el("tr", { onclick: () => { S.sel = id; S.hist = []; renderPanel(id); refreshStyles(true); } }, el("td", { class:"n" }, el("span", { class:"dot", style:"background:" + famColor(n.sub) + ";margin-right:8px" }), n.label), el("td", { text: famName[n.sub] }), el("td", { text: d.catLabel }), el("td", { text: d.status }), el("td", { text: d.founded || "—" }), el("td", { class:"num", text: (byGroupCons[id]||[]).length + (LINP[id]||[]).length + (LINC[id]||[]).length }))); }
-  $("#tbody").replaceChildren(frag);
-  document.querySelectorAll("thead th").forEach(th => { if (th.dataset.k === sortK) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort"); });
-}
-
-// ---------------- legend ----------------
-function buildLegend(){
-  const lg = $("#legend"); lg.replaceChildren();
-  const r1 = el("div", { class:"row" }); for (const [f, name] of D.fam) r1.append(el("span", null, el("span", { class:"sq", style:"background:" + famColor(f) }), name.split(",")[0].split(" &")[0]));
-  const r2 = el("div", { class:"row" }, el("span", null, el("span", { class:"sw" }), "Lineage"), el("span", null, el("span", { class:"ring", style:"border-color:" + TH.ink }), "State / region"), el("span", null, el("span", { class:"ring", style:"border-color:" + TH.theme }), "Theme"), el("span", null, el("span", { class:"ring", style:"border-color:" + TH.agency }), "Agency"), el("span", null, el("span", { class:"sq", style:"background:" + TH.ev }), "Data point"), el("span", { class:"muted" }, "Hover anything to read it"));
-  lg.append(r1, r2);
-}
-
-// ---------------- theme ----------------
-function applyTheme(){
-  if (TH.mode === (dark() ? "dark" : "light")) return;
-  TH = T(); if (!D) return;
-  buildFilters(); buildLegend();
-  if (FG) { FG.backgroundColor(TH.bg).linkOpacity(dark() ? 0.55 : 0.6); applyFog(); refreshStyles(true); if (S.mode === "spacetime") { clearExtras(); drawSpacetime(); } }
-  if (S.sel) renderPanel(S.sel); if (S.view === "list") renderList();
-}
-
-// ---------------- downloads ----------------
-let DL = null; const STANDALONE = !(window.claude && typeof window.claude.use === "function");
-(async () => { if (STANDALONE) { document.querySelectorAll(".dlh").forEach(n => n.hidden = false); return; }
-  try { DL = await window.claude.use("downloads"); } catch (e) { DL = null; } if (DL) document.querySelectorAll(".dlh").forEach(n => n.hidden = false); })();
-const csvCell = v => { const t = v === null || v === undefined ? "" : String(v); return /[",\r\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
-function filteredCsv(){ const famName = Object.fromEntries(D.fam); const rows = [["ID","Name","Family","Category","Status","Founded","Year","Tradition","Origin","Base","Official website","Reference URL","Connections"]];
-  for (const id of vis.g) { const n = NODE[id], d = DET.groups[id]; rows.push([id, d.name, famName[n.sub], d.catLabel, d.status, d.founded, n.yr, d.trad, d.origin, d.base, d.hate_unlinked ? "Not linked (hate group)" : d.site, d.ref, (byGroupCons[id]||[]).length]); }
-  return "\ufeff" + rows.map(r => r.map(csvCell).join(",")).join("\r\n"); }
-document.addEventListener("click", async ev => {
-  const b = ev.target.closest(".dl"); if (!b) return; const msg = $("#dlmsg"); msg.textContent = "";
-  if (STANDALONE) { // an ordinary web page: plain download links
-    const a = document.createElement("a");
-    if (b.dataset.filtered) { a.href = URL.createObjectURL(new Blob([filteredCsv()], { type:"text/csv" })); a.download = "belief-systems-filtered.csv"; }
-    else { a.href = "data/" + b.dataset.file; a.download = "belief-systems-" + b.dataset.file; }
-    document.body.append(a); a.click(); a.remove(); return;
-  }
-  if (!DL) return;
-  try { let name, data; if (b.dataset.filtered) { name = "belief-systems-filtered.csv"; data = filteredCsv(); } else { name = "belief-systems-" + b.dataset.file; data = await fetch("data/" + b.dataset.file).then(r => { if (!r.ok) throw { code:"fetch" }; return r.blob(); }); }
-    await DL.save({ filename: name, data }); msg.textContent = "Saved " + name + "."; }
-  catch (e) { const code = e && e.code; if (code === "declined") return; msg.textContent = code === "rate_limited" ? "A save is already waiting for your answer." : code === "host_unavailable" ? "This app can't save files; open the atlas in a browser to download." : "Couldn't save the file here.";
-    if (["unavailable","not_granted","capability_disabled","capability_removed"].includes(code)) document.querySelectorAll(".dlh").forEach(n => n.hidden = true); }
-});
-
-// ---------------- wiring ----------------
-function wireUI(){
-  document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
-  document.querySelectorAll("[data-all]").forEach(b => b.addEventListener("click", () => setAll(b.dataset.all, true)));
-  document.querySelectorAll("[data-none]").forEach(b => b.addEventListener("click", () => setAll(b.dataset.none, false)));
-  $("#lLin").addEventListener("change", e => { S.lin = e.target.checked; recompute(); });
-  $("#lAuto").addEventListener("change", e => { S.auto = e.target.checked; recompute(); });
-  $("#lHub").addEventListener("change", e => { S.hubs = e.target.checked; recompute(); });
-  $("#lEv").addEventListener("change", e => { S.events = e.target.checked; recompute(); });
-  $("#lCtx").addEventListener("change", e => { S.ctxAlways = e.target.checked; refreshStyles(true); });
-  document.querySelectorAll('input[name="hl"]').forEach(r => r.addEventListener("change", e => { S.hl = e.target.value; refreshStyles(true); }));
-  $("#lab").addEventListener("input", e => { S.label = +e.target.value; updateLabels(); });
-  $("#fog").addEventListener("change", e => { S.fog = e.target.checked; applyFog(); });
-  $("#isolate").addEventListener("change", e => { S.isolate = e.target.checked; recompute(); });
-  $("#rotate").addEventListener("change", e => { S.rotate = e.target.checked; const c = FG && FG.controls(); if (c) c.autoRotate = S.rotate; });
-  $("#reset").addEventListener("click", () => { S.ctxAlways = false; $("#lCtx").checked = false; D.fam.forEach(f => S.fams.add(f[0])); ERAS.forEach(e => S.eras.add(e[0])); ["A","D","R","U"].forEach(k => S.st.add(k)); TYPE_ORDER.forEach(k => S.types.add(k)); ["D","R","A"].forEach(k => S.ev.add(k)); ["state","theme","agency"].forEach(k => S.hubK.add(k)); Object.assign(S, { lin:true, auto:false, hubs:true, events:false, ctxAlways:false, hl:"", sel:null, hist:[], isolate:false }); $("#lLin").checked = true; $("#lAuto").checked = false; $("#lHub").checked = true; $("#lEv").checked = false; $("#isolate").checked = false; document.querySelector('input[name="hl"][value=""]').checked = true; $("#q").value = ""; closePanel(); buildFilters(); recompute(); refreshStyles(true); setMode("nbody"); });
-  const zoomBy = f => { if (!FG) return; const c = FG.camera(), t = FG.controls().target; FG.cameraPosition({ x: t.x + (c.position.x - t.x) * f, y: t.y + (c.position.y - t.y) * f, z: t.z + (c.position.z - t.z) * f }, t, 350); };
-  $("#zin").addEventListener("click", () => zoomBy(0.65)); $("#zout").addEventListener("click", () => zoomBy(1.5)); $("#zfit").addEventListener("click", () => FG && FG.zoomToFit(700, 60));
-  $("#close").addEventListener("click", () => { pin(null); S.sel = null; S.hist = []; closePanel(); refreshStyles(true); if (S.isolate) recompute(); });
-  $("#back").addEventListener("click", () => { const p = S.hist.pop(); if (p) select(p, false, true); });
-  $("#focus").addEventListener("click", () => S.sel && flyTo(S.sel));
-  const q = $("#q");
-  q.addEventListener("input", () => search(q.value));
-  q.addEventListener("keydown", e => { const btns = [...$("#results").querySelectorAll("button")]; if (e.key === "ArrowDown") act = Math.min(btns.length - 1, act + 1); else if (e.key === "ArrowUp") act = Math.max(0, act - 1); else if (e.key === "Enter") { if (hits.length) pick(hits[Math.max(0, act)]); return; } else if (e.key === "Escape") { $("#results").classList.remove("open"); q.blur(); return; } else return; e.preventDefault(); btns.forEach((b, i) => b.classList.toggle("act", i === act)); btns[act] && btns[act].scrollIntoView({ block:"nearest" }); });
-  document.addEventListener("click", e => { if (!e.target.closest(".search")) $("#results").classList.remove("open"); });
-  document.addEventListener("keydown", e => { if (e.key === "/" && document.activeElement !== q) { e.preventDefault(); q.focus(); q.select(); } else if (e.key === "Escape" && !$("#about").open) { if ($("#panel").classList.contains("open")) { S.sel = null; S.hist = []; closePanel(); refreshStyles(true); } $("#filters").classList.remove("open"); } });
-  document.querySelectorAll("thead th").forEach(th => th.addEventListener("click", () => { const k = th.dataset.k; if (sortK === k) sortDir *= -1; else { sortK = k; sortDir = k === "links" ? -1 : 1; } renderList(); }));
-  $("#themeBtn").addEventListener("click", () => { root.setAttribute("data-theme", dark() ? "light" : "dark"); store.set("bsa-theme", root.getAttribute("data-theme")); });
-  $("#aboutBtn").addEventListener("click", () => $("#about").showModal()); $("#aboutClose").addEventListener("click", () => $("#about").close());
-  $("#mfilters").addEventListener("click", () => $("#filters").classList.toggle("open"));
-}
-})();
-</script>
+<script src="lib/atlas-gl.min.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
