@@ -79,7 +79,7 @@ function init(){
     const [id, label, kind, sub, st, yr, x2, y2, tx, ty, size, flags, cat, p3, sp, depth, endYear] = n;
     const o = { id, label, kind, sub, st, yr, size, flags, cat, era: kind === "g" ? eraOf(yr) : null, p3, sp, depth: depth === undefined ? -1 : depth, endYear: endYear === undefined ? null : endYear, x: p3[0], y: p3[1], z: p3[2], color:[1,1,1,1] };
     o.val = kind === "g" ? Math.pow(size, 2.2) / 6 : kind === "h" ? Math.pow(size, 2.2) / 5 : Math.pow(size, 2) / 8;
-    o.baseSize = kind === "g" ? 4.6 * Math.cbrt(o.val) : kind === "h" ? 9.5 * Math.cbrt(o.val) : 3.4 * Math.cbrt(o.val);
+    o.baseSize = kind === "g" ? Math.min(20, 4.6 * Math.cbrt(o.val)) : kind === "h" ? Math.min(28, 6.8 * Math.cbrt(o.val)) : 3.4 * Math.cbrt(o.val);
     o.shape = kind === "e" ? 2 : 0; o.size = o.baseSize;
     NODE[id] = o; NODES.push(o); ADJ[id] = [];
   }
@@ -222,7 +222,7 @@ function refreshStyles(full){
     let col = rgb(baseColor(n)), a = 1;
     if (FOCUS && !FOCUS.has(n.id)) col = dimRGB; else if (!FOCUS && S.hl && n.kind === "g" && !hlMatch(n.id)) col = dimRGB;
     if (S.mode === "cones" && CONE.past) { if (n.id === S.sel) col = rgb(TH.hi); else if (CONE.past.has(n.id)) col = rgb(TH.cold); else if (CONE.future.has(n.id)) col = rgb(TH.warm); else col = dimRGB; }
-    n.color = [col[0], col[1], col[2], a]; n.size = n.baseSize * (n.id === c ? 1.35 : 1);
+    n.color = [col[0], col[1], col[2], a]; n.size = n.baseSize * (n.id === c ? (n.kind === "h" ? 1.1 : 1.3) : 1);
   }
   for (const l of EN.links) {
     const r = l.ref; let col;
@@ -641,7 +641,7 @@ function flyTo(id){
   const n = NODE[id]; if (!EN || !EN.idx.has(id)) return;
   if (S.mode === "sphere") { const d = Math.hypot(n.x, n.y, n.z) || 1; EN.tweenCamera({ x: -n.x / d, y: -n.y / d, z: -n.z / d }, { x:0, y:0, z:0 }, 900); return; }
   const panelOpen = $("#panel").classList.contains("open") && innerWidth > 900;
-  const dist = 230 + Math.cbrt(n.val) * 12;
+  const dist = 210 + n.baseSize * 6;
   const c3 = EN.camera, dir = c3.position.clone().sub(EN.controls.target).normalize();
   const cam = { x: n.x + dir.x * dist, y: n.y + dir.y * dist, z: n.z + dir.z * dist };
   if (S.mode === "flat") { cam.x = n.x; cam.y = n.y; cam.z = 260; }
