@@ -63,15 +63,15 @@ G1396,Order of the Eastern Star,G1349,Freemasonry (worldwide),Appendant body,185
 G1399,Prince Hall Freemasonry,G1349,Freemasonry (worldwide),Branch,1784,Researched
 G1352,Grand Lodge of California (Freemasons),G1349,Freemasonry (worldwide),Grand lodge,1850,Researched
 G1398,Order of Women Freemasons,G1349,Freemasonry (worldwide),Branch,1908,Researched
-G1717,Propaganda Due (P2),G1349,Freemasonry (worldwide),Lodge of the Grand Orient of Italy,1877,Researched
-G1605,Carbonari,G1349,Freemasonry (worldwide),Modeled on,,Researched
-G1593,Bavarian Illuminati,G1349,Freemasonry (worldwide),Recruited through lodges,1777,Researched
+G1718,Propaganda Due (P2),G1349,Freemasonry (worldwide),Lodge of the Grand Orient of Italy,1877,Researched
+G1606,Carbonari,G1349,Freemasonry (worldwide),Modeled on,,Researched
+G1594,Bavarian Illuminati,G1349,Freemasonry (worldwide),Recruited through lodges,1777,Researched
 G1249,Martinism,G1349,Freemasonry (worldwide),Grew out of,1880s,Researched
 G1271,Ordre Kabbalistique de la Rose-Croix,G1249,Martinism,Linked (Papus),1888,Researched
 G0299,Order of the Solar Temple,G1536,Knights Templar (medieval),Claimed descent,1984,Researched
 G1540,Order of Christ (Portugal),G1536,Knights Templar (medieval),Successor,1319,Researched
 G1300,Thule Society,G1234,Germanenorden,Offshoot,1918,Researched
-G1699,Nazi Party (NSDAP),G1300,Thule Society,Members sponsored the DAP,1919,Researched
+G1700,Nazi Party (NSDAP),G1300,Thule Society,Members sponsored the DAP,1919,Researched
 G1201,Wicca,G1270,Ordo Templi Orientis (O.T.O.),Founder drew on (Gardner),1950s,Researched
 G1191,Gardnerian Wicca,G1201,Wicca,Original line,1950s,Researched
 G1184,Alexandrian Wicca,G1191,Gardnerian Wicca,Offshoot,1960s,Researched
@@ -165,8 +165,8 @@ G0794,Sufism,G0653,Islam,Mystical tradition,8th c.,Researched
 G0829,Wahhabism,G0796,Sunni Islam,Reform movement,1740s,Researched
 G0756,Salafism,G0796,Sunni Islam,Reform movement,19th c.,Researched
 G0611,Deobandi movement,G0796,Sunni Islam,Revivalist school,1867,Researched
-G1687,Muslim Brotherhood,G0796,Sunni Islam,Islamist movement,1928,Researched
-G1837,Hamas,G1687,Muslim Brotherhood,Palestinian branch,1987,Researched
+G1688,Muslim Brotherhood,G0796,Sunni Islam,Islamist movement,1928,Researched
+G1838,Hamas,G1688,Muslim Brotherhood,Palestinian branch,1987,Researched
 G0552,Ahmadiyya,G0796,Sunni Islam,Messianic offshoot,1889,Researched
 G0341,Bábism,G0813,Twelver Shia Islam,Messianic offshoot,1844,Researched
 G0333,Bahá'í Faith,G0341,Bábism,Successor,1863,Researched
@@ -175,11 +175,11 @@ G0394,Nation of Islam,G0390,Moorish Science Temple of America,Founder influenced
 G0363,Five-Percent Nation,G0394,Nation of Islam,Offshoot,1964,Researched
 G0559,American Society of Muslims (W. D. Mohammed),G0394,Nation of Islam,Transformed into Sunni body,1975,Researched
 G0633,Gülen movement (Hizmet),G0796,Sunni Islam,Nurcu-derived movement,1970s,Researched
-G1840,Hezbollah,G0813,Twelver Shia Islam,Militant movement,1982,Researched
-G1843,Houthis (Ansar Allah),G0839,Zaydism,Zaydi revivalist movement,1990s,Researched
-G1874,Taliban,G0611,Deobandi movement,Madrasa roots,1994,Researched
-G1812,Al-Qaeda,G0756,Salafism,Salafi-jihadist,1988,Researched
-G1850,Islamic State (ISIS),G1812,Al-Qaeda,Split from (AQI),2014,Researched
+G1841,Hezbollah,G0813,Twelver Shia Islam,Militant movement,1982,Researched
+G1844,Houthis (Ansar Allah),G0839,Zaydism,Zaydi revivalist movement,1990s,Researched
+G1875,Taliban,G0611,Deobandi movement,Madrasa roots,1994,Researched
+G1813,Al-Qaeda,G0756,Salafism,Salafi-jihadist,1988,Researched
+G1851,Islamic State (ISIS),G1813,Al-Qaeda,Split from (AQI),2014,Researched
 G0318,Ahmadi Religion of Peace and Light,G0813,Twelver Shia Islam,Offshoot,1999,Researched
 G0334,Bawa Muhaiyaddeen Fellowship,G0794,Sufism,Sufi community,1971,Researched
 G0434,Sufi Ruhaniat International,G0794,Sufism,Sufi order (Inayati line),1977,Researched
@@ -228,17 +228,17 @@ G1195,"Order of Bards, Ovates and Druids",G1336,Ancient Order of Druids,Revival 
 G1420,United Ancient Order of Druids,G1336,Ancient Order of Druids,Split,1833,Researched
 G1118,Neoplatonist theurgists,G1126,Pythagoreans,Influenced by,3rd c.,Researched
 G1243,Hermeticism,G1074,Cult of Isis,Greco-Egyptian milieu,,Researched
-G1780,American Mafia,G1800,Sicilian Mafia (Cosa Nostra),Offshoot,1890s,Researched
-G1803,Triads (Hongmen criminal groups),G1475,Tiandihui (Heaven and Earth Society),Descendants,1760s,Researched
-G1778,14K Triad,G1803,Triads (Hongmen criminal groups),Faction,1945,Researched
+G1781,American Mafia,G1801,Sicilian Mafia (Cosa Nostra),Offshoot,1890s,Researched
+G1804,Triads (Hongmen criminal groups),G1475,Tiandihui (Heaven and Earth Society),Descendants,1760s,Researched
+G1779,14K Triad,G1804,Triads (Hongmen criminal groups),Faction,1945,Researched
 G1436,Chee Kung Tong (Chinese Freemasons),G1475,Tiandihui (Heaven and Earth Society),Overseas branch,1860s,Researched
-G1787,Chinese American tongs,G1436,Chee Kung Tong (Chinese Freemasons),Offshoots,1850s,Researched
-G1752,Tongmenghui,G1475,Tiandihui (Heaven and Earth Society),Allied with Hongmen,1905,Researched
-G1915,Ku Klux Klan (second Klan),G1913,Ku Klux Klan (first Klan),Revival,1915,Researched
-G1914,Ku Klux Klan (modern factions),G1915,Ku Klux Klan (second Klan),Successors,1950s,Researched
-G1601,Boxers (Righteous and Harmonious Fists),G1478,White Lotus,Sectarian roots,1890s,Researched
-G1598,Black Hand (Unification or Death),G1689,Narodna Odbrana,Radical offshoot,1911,Researched
-G1772,Young Italy,G1605,Carbonari,Founder from,1831,Researched
+G1788,Chinese American tongs,G1436,Chee Kung Tong (Chinese Freemasons),Offshoots,1850s,Researched
+G1753,Tongmenghui,G1475,Tiandihui (Heaven and Earth Society),Allied with Hongmen,1905,Researched
+G1916,Ku Klux Klan (second Klan),G1914,Ku Klux Klan (first Klan),Revival,1915,Researched
+G1915,Ku Klux Klan (modern factions),G1916,Ku Klux Klan (second Klan),Successors,1950s,Researched
+G1602,Boxers (Righteous and Harmonious Fists),G1478,White Lotus,Sectarian roots,1890s,Researched
+G1599,Black Hand (Unification or Death),G1690,Narodna Odbrana,Radical offshoot,1911,Researched
+G1773,Young Italy,G1606,Carbonari,Founder from,1831,Researched
 G0349,Church of Scientology,G0354,Dianetics (Hubbard Dianetic Research Foundation),Successor,1954,Researched
 G0364,Free Zone (independent Scientology),G0349,Church of Scientology,Breakaway,1982,Researched
 G0414,Ron's Org,G0364,Free Zone (independent Scientology),Network within,1984,Researched
@@ -307,11 +307,11 @@ G1179,Legalism,G1176,Confucianism,Rival school,,Researched
 G1007,Mohists,G1176,Confucianism,Rival school,,Researched
 G0800,Taoism,G1097,Fangshi (masters of methods),Absorbed practices of,,Researched
 G0831,Way of the Celestial Masters (Zhengyi Daoism),G0800,Taoism,First organized Daoist church,142,Researched
-G1877,Yellow Turbans,G0800,Taoism,Daoist millenarian sect (Way of Great Peace),184,Researched
+G1878,Yellow Turbans,G0800,Taoism,Daoist millenarian sect (Way of Great Peace),184,Researched
 G0792,State Shinto,G0782,Shinto,State form of,1868,Researched
 G0783,Shugendō (yamabushi),G0782,Shinto,Syncretic with Buddhism,,Researched
-G1701,Nippon Kaigi,G0422,Seicho-no-Ie,Founded partly by veterans of,1997,Researched
-G1671,Komeito,G0429,Soka Gakkai,Political party of,1964,Researched
+G1702,Nippon Kaigi,G0422,Seicho-no-Ie,Founded partly by veterans of,1997,Researched
+G1672,Komeito,G0429,Soka Gakkai,Political party of,1964,Researched
 G1094,Eleusinian Mysteries,G1135,Thesmophoria,Shared Demeter cult,,Researched
 G1124,Orphism,G1092,Dionysian Mysteries,Reformed Dionysian theology,,Researched
 G1136,Thiasos (Dionysian associations),G1092,Dionysian Mysteries,Worshipper associations of,,Researched
@@ -339,14 +339,14 @@ G1459,Ogboni,G0517,Ifá divination priesthood (babalawo),Yoruba religious societ
 G1432,Brethren of Purity (Ikhwān al-Ṣafāʾ),G0654,Ismailism,Associated with,,Researched
 G1350,Futuwwa brotherhoods,G0794,Sufism,Sufi-linked chivalry,,Researched
 G1334,Akhi brotherhoods,G1350,Futuwwa brotherhoods,Anatolian form of,,Researched
-G1856,Janissaries,G0574,Bektashi order,Chaplaincy and patron order,,Researched
+G1857,Janissaries,G0574,Bektashi order,Chaplaincy and patron order,,Researched
 G0753,Safavid order,G0794,Sufism,Sufi order,1301,Researched
-G1869,Qizilbash,G0753,Safavid order,Militant followers,15th c.,Researched
+G1870,Qizilbash,G0753,Safavid order,Militant followers,15th c.,Researched
 G0813,Twelver Shia Islam,G0753,Safavid order,Imposed as Iran's state religion,1501,Researched
 G0993,Hurufism,G0794,Sufism,Sufi offshoot,1370s,Researched
 G0574,Bektashi order,G0993,Hurufism,Absorbed Hurufi ideas,,Researched
-G1846,Ikkō-ikki,G0663,Jōdo Shinshū (Shin Buddhism),Militant leagues of,15th c.,Researched
-G1872,Sōhei (warrior monks),G0681,Mahayana,Monastic armies,,Researched
+G1847,Ikkō-ikki,G0663,Jōdo Shinshū (Shin Buddhism),Militant leagues of,15th c.,Researched
+G1873,Sōhei (warrior monks),G0681,Mahayana,Monastic armies,,Researched
 G0476,Beguines and Beghards,G0589,Catholic Church,Lay movement within,12th c.,Researched
 G0477,Brethren of the Common Life,G0589,Catholic Church,Devotio Moderna,1370s,Researched
 G0989,Fraticelli (Spiritual Franciscans),G0888,Franciscans (OFM),Radical wing,13th c.,Researched
@@ -361,15 +361,15 @@ G0075,Pietism,G0680,Lutheranism,Movement within,1670s,Researched
 G0690,Methodism,G0075,Pietism,Influenced by (Moravians),1738,Researched
 G0974,Convulsionnaires of Saint-Médard,G0996,Jansenism,Offshoot,1731,Researched
 G0526,Antonian movement (Kongo),G0589,Catholic Church,Kongolese Catholic offshoot,1704,Researched
-G1862,Mahdist state (Mahdiyya),G0796,Sunni Islam,Millenarian movement,1881,Researched
+G1863,Mahdist state (Mahdiyya),G0796,Sunni Islam,Millenarian movement,1881,Researched
 G0767,Senussi order (Sanusiyya),G0794,Sufism,Sufi order,1837,Researched
-G1871,Sokoto Caliphate (Qadiriyya jihad),G0733,Qadiriyya order,Led by Qadiri scholar,1804,Researched
-G1847,Imamate of the Caucasus (Naqshbandi muridism),G0699,Naqshbandi order,Led by Naqshbandi imams,1828,Researched
+G1872,Sokoto Caliphate (Qadiriyya jihad),G0733,Qadiriyya order,Led by Qadiri scholar,1804,Researched
+G1848,Imamate of the Caucasus (Naqshbandi muridism),G0699,Naqshbandi order,Led by Naqshbandi imams,1828,Researched
 G0543,Ringatū,G0541,Pai Mārire (Hauhau),Successor,1868,Researched
 G0982,Eight Trigrams sect,G1478,White Lotus,Branch of,18th c.,Researched
-G1601,Boxers (Righteous and Harmonious Fists),G0982,Eight Trigrams sect,Drew on,1890s,Researched
-G1719,Rashtriya Swayamsevak Sangh (RSS),G0641,Hinduism,Hindu nationalist,1925,Researched
-G1873,Taiping Heavenly Kingdom,G0729,Protestantism,Founder read missionary tracts,1851,Researched
+G1602,Boxers (Righteous and Harmonious Fists),G0982,Eight Trigrams sect,Drew on,1890s,Researched
+G1720,Rashtriya Swayamsevak Sangh (RSS),G0641,Hinduism,Hindu nationalist,1925,Researched
+G1874,Taiping Heavenly Kingdom,G0729,Protestantism,Founder read missionary tracts,1851,Researched
 G1315,"Lab Nine (Puharich, Ossining)",G1323,Round Table Foundation (Puharich's Glen Cove laboratory),Successor of founder,1970s,Researched
 G1312,Institute for the Study of Consciousness (Arthur M. Young),G1323,Round Table Foundation (Puharich's Glen Cove laboratory),Founder was core member,1972,Researched
 G1323,Round Table Foundation (Puharich's Glen Cove laboratory),G1320,Parapsychology Foundation,Shared medium (Eileen Garrett),1951,Researched
@@ -386,7 +386,7 @@ G1309,Global Consciousness Project,G1321,Princeton Engineering Anomalies Researc
 G1332,To The Stars Academy of Arts and Science,G1329,SRI remote viewing program,Co-founder Hal Puthoff led SRI program,2017,Researched
 G1332,To The Stars Academy of Arts and Science,G1318,National Institute for Discovery Science (NIDS),Shared personnel (Puthoff advised NIDS),2017,Researched
 G1313,Institute of Noetic Sciences,G1329,SRI remote viewing program,Founder helped arrange SRI tests of Uri Geller,1972,Researched
-G1575,Ahnenerbe,G1300,Thule Society,Völkisch esoteric milieu,1935,Researched
+G1576,Ahnenerbe,G1300,Thule Society,Völkisch esoteric milieu,1935,Researched
 G1326,Société de l'Harmonie (Mesmerists),G1349,Freemasonry (worldwide),Modeled on Masonic lodges,1783,Researched
 G0431,Spiritualism,G1326,Société de l'Harmonie (Mesmerists),Mesmerism led into Spiritualism,1848,Researched
 G1324,Society for Psychical Research,G0431,Spiritualism,Founded to test claims of,1882,Researched
@@ -408,28 +408,28 @@ G1225,Ecclesia Gnostica Universalis,G1236,Gnostic Church of Jules Doinel (Églis
 G1236,Gnostic Church of Jules Doinel (Église Gnostique),G1249,Martinism,Shared bishops and members (Papus),1890s,Researched
 G0721,Orthodox Old Catholic Church of North America (David Ferrie),G0621,Episcopi vagantes (independent sacramental movement),Micro-church of the vagante milieu,,Researched
 G0122,Highlands Forum (Highlands Group),G0112,Dialog,Comparable invitation-only forum (no documented tie),,Researched
-G1861,Lord's Resistance Army,G1842,Holy Spirit Movement (Alice Lakwena),Successor (absorbed remnants),1987,Researched
-G1842,Holy Spirit Movement (Alice Lakwena),G1145,Ancestor veneration,Grew out of (Acholi spirit mediumship),1986,Researched
+G1862,Lord's Resistance Army,G1843,Holy Spirit Movement (Alice Lakwena),Successor (absorbed remnants),1987,Researched
+G1843,Holy Spirit Movement (Alice Lakwena),G1145,Ancestor veneration,Grew out of (Acholi spirit mediumship),1986,Researched
 G0409,Rastafari,G0519,Nyabingi spirit cult,Reported influence (Nyabinghi name),1935,Researched
 G0519,Nyabingi spirit cult,G1146,Animism,Part of tradition,18th c.,Researched
-G1863,Maji Maji movement,G1146,Animism,Grew out of (spirit-medium cult),1904,Researched
+G1864,Maji Maji movement,G1146,Animism,Grew out of (spirit-medium cult),1904,Researched
 G0464,Xhosa cattle-killing movement,G1145,Ancestor veneration,Grew out of,1856,Researched
-G1824,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0756,Salafism,Salafi-jihadist,2002,Researched
-G1824,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0655,Izala Society,Founder had been in Izala circles,c. 2002,Researched
-G1824,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0289,Maitatsine (Yan Tatsine),Reported precursor (Kano millenarian revolt),1980,Researched
-G1851,Islamic State West Africa Province (ISWAP),G1824,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),Schism,2016,Researched
-G1851,Islamic State West Africa Province (ISWAP),G1850,Islamic State (ISIS),Province (affiliate),2015,Researched
-G1814,Al-Shabaab (Somalia),G1654,Islamic Courts Union,Grew out of (militant youth wing),2006,Researched
-G1814,Al-Shabaab (Somalia),G1812,Al-Qaeda,Formal affiliate,2012,Researched
-G1813,Al-Qaeda in the Islamic Maghreb (AQIM),G1820,Armed Islamic Group of Algeria (GIA),Schism (as GSPC),1998,Researched
-G1813,Al-Qaeda in the Islamic Maghreb (AQIM),G1812,Al-Qaeda,Formal affiliate,2007,Researched
-G1820,Armed Islamic Group of Algeria (GIA),G0509,Islamic Salvation Front (FIS),Radical rival from the same base,1992,Researched
+G1825,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0756,Salafism,Salafi-jihadist,2002,Researched
+G1825,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0655,Izala Society,Founder had been in Izala circles,c. 2002,Researched
+G1825,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0289,Maitatsine (Yan Tatsine),Reported precursor (Kano millenarian revolt),1980,Researched
+G1852,Islamic State West Africa Province (ISWAP),G1825,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),Schism,2016,Researched
+G1852,Islamic State West Africa Province (ISWAP),G1851,Islamic State (ISIS),Province (affiliate),2015,Researched
+G1815,Al-Shabaab (Somalia),G1655,Islamic Courts Union,Grew out of (militant youth wing),2006,Researched
+G1815,Al-Shabaab (Somalia),G1813,Al-Qaeda,Formal affiliate,2012,Researched
+G1814,Al-Qaeda in the Islamic Maghreb (AQIM),G1821,Armed Islamic Group of Algeria (GIA),Schism (as GSPC),1998,Researched
+G1814,Al-Qaeda in the Islamic Maghreb (AQIM),G1813,Al-Qaeda,Formal affiliate,2007,Researched
+G1821,Armed Islamic Group of Algeria (GIA),G0509,Islamic Salvation Front (FIS),Radical rival from the same base,1992,Researched
 G0509,Islamic Salvation Front (FIS),G0756,Salafism,Reported influence (Belhadj's Salafi wing),1989,Researched
-G1854,Jama'at Nusrat al-Islam wal-Muslimin (JNIM),G1819,Ansar Dine,Successor (merger),2017,Researched
-G1854,Jama'at Nusrat al-Islam wal-Muslimin (JNIM),G1813,Al-Qaeda in the Islamic Maghreb (AQIM),Merged branch (Sahara emirate),2017,Researched
-G1819,Ansar Dine,G1813,Al-Qaeda in the Islamic Maghreb (AQIM),Allied with,2012,Researched
-G1818,Ansar al-Sunna (Mozambique),G1850,Islamic State (ISIS),Province (affiliate),2019,Researched
-G1815,Allied Democratic Forces (ISCAP),G1850,Islamic State (ISIS),Province (affiliate),2019,Researched
+G1855,Jama'at Nusrat al-Islam wal-Muslimin (JNIM),G1820,Ansar Dine,Successor (merger),2017,Researched
+G1855,Jama'at Nusrat al-Islam wal-Muslimin (JNIM),G1814,Al-Qaeda in the Islamic Maghreb (AQIM),Merged branch (Sahara emirate),2017,Researched
+G1820,Ansar Dine,G1814,Al-Qaeda in the Islamic Maghreb (AQIM),Allied with,2012,Researched
+G1819,Ansar al-Sunna (Mozambique),G1851,Islamic State (ISIS),Province (affiliate),2019,Researched
+G1816,Allied Democratic Forces (ISCAP),G1851,Islamic State (ISIS),Province (affiliate),2019,Researched
 G0655,Izala Society,G0756,Salafism,Salafi reform movement,1978,Researched
 G0655,Izala Society,G0810,Tijaniyya,Rival,1978,Researched
 G0655,Izala Society,G0733,Qadiriyya order,Rival,1978,Researched
@@ -443,23 +443,23 @@ G0898,Khatmiyya,G0891,Idrisiyya (Ahmad ibn Idris tariqa),Founder was a pupil of 
 G0767,Senussi order (Sanusiyya),G0891,Idrisiyya (Ahmad ibn Idris tariqa),Founder was a pupil of Ahmad ibn Idris,1837,Researched
 G0891,Idrisiyya (Ahmad ibn Idris tariqa),G0794,Sufism,Sufi order,early 19th c.,Researched
 G0891,Idrisiyya (Ahmad ibn Idris tariqa),G0772,Shadhiliyya,Reported influence,early 19th c.,Researched
-G0898,Khatmiyya,G1862,Mahdist state (Mahdiyya),Rival,1881,Researched
-G0563,Ansar (Sudan),G1862,Mahdist state (Mahdiyya),Successor,1910s,Researched
+G0898,Khatmiyya,G1863,Mahdist state (Mahdiyya),Rival,1881,Researched
+G0563,Ansar (Sudan),G1863,Mahdist state (Mahdiyya),Successor,1910s,Researched
 G0563,Ansar (Sudan),G0898,Khatmiyya,Rival,1940s,Researched
 G0080,Republican Brotherhood (Sudan),G0794,Sufism,Reported influence,1945,Researched
-G0512,National Islamic Front (Sudan),G1687,Muslim Brotherhood,Sudanese branch (successor),1985,Researched
-G1817,Almoravid movement (al-Murabitun),G0683,Maliki school,Promoted,c. 1040s,Researched
-G1816,Almohad movement (al-Muwahhidun),G1817,Almoravid movement (al-Murabitun),Rival and successor,1147,Researched
-G1845,Ikhwan (Saudi Arabia),G0829,Wahhabism,Militia of,1912,Researched
-G1832,Egyptian Islamic Jihad,G1812,Al-Qaeda,Merged into,2001,Researched
-G1832,Egyptian Islamic Jihad,G1687,Muslim Brotherhood,Offshoot (radical splinter),1970s,Researched
-G1810,Al-Gama'a al-Islamiyya,G1687,Muslim Brotherhood,Reported influence,1970s,Researched
-G0308,Takfir wal-Hijra (Society of Muslims),G1687,Muslim Brotherhood,Founder had been a member,1971,Researched
-G1850,Islamic State (ISIS),G0308,Takfir wal-Hijra (Society of Muslims),Reported influence (takfir doctrine),2010s,Researched
+G0512,National Islamic Front (Sudan),G1688,Muslim Brotherhood,Sudanese branch (successor),1985,Researched
+G1818,Almoravid movement (al-Murabitun),G0683,Maliki school,Promoted,c. 1040s,Researched
+G1817,Almohad movement (al-Muwahhidun),G1818,Almoravid movement (al-Murabitun),Rival and successor,1147,Researched
+G1846,Ikhwan (Saudi Arabia),G0829,Wahhabism,Militia of,1912,Researched
+G1833,Egyptian Islamic Jihad,G1813,Al-Qaeda,Merged into,2001,Researched
+G1833,Egyptian Islamic Jihad,G1688,Muslim Brotherhood,Offshoot (radical splinter),1970s,Researched
+G1811,Al-Gama'a al-Islamiyya,G1688,Muslim Brotherhood,Reported influence,1970s,Researched
+G0308,Takfir wal-Hijra (Society of Muslims),G1688,Muslim Brotherhood,Founder had been a member,1971,Researched
+G1851,Islamic State (ISIS),G0308,Takfir wal-Hijra (Society of Muslims),Reported influence (takfir doctrine),2010s,Researched
 G1447,Hojjatieh Society,G0813,Twelver Shia Islam,Shia anti-Baha'i society,1953,Researched
 G1447,Hojjatieh Society,G0333,Bahá'í Faith,Founded to oppose,1953,Researched
-G1833,Fada'iyan-e Islam,G0813,Twelver Shia Islam,Militant Shia group,1946,Researched
-G1833,Fada'iyan-e Islam,G1687,Muslim Brotherhood,Reported influence (Safavi met Brotherhood leaders),1950s,Researched
+G1834,Fada'iyan-e Islam,G0813,Twelver Shia Islam,Militant Shia group,1946,Researched
+G1834,Fada'iyan-e Islam,G1688,Muslim Brotherhood,Reported influence (Safavi met Brotherhood leaders),1950s,Researched
 G0300,People's Mojahedin Organization of Iran (MEK),G0813,Twelver Shia Islam,Islamic-Marxist offshoot,1965,Researched
 G0778,Shaykhism,G0813,Twelver Shia Islam,School,early 19th c.,Researched
 G0341,Bábism,G0778,Shaykhism,Grew out of (Rashti's circle),1844,Researched
@@ -468,62 +468,62 @@ G0569,Azali Babism,G0333,Bahá'í Faith,Rival,1866,Researched
 G0906,Menzil (Naqshbandi community),G0699,Naqshbandi order,Branch (Khalidi),1970s,Researched
 G0906,Menzil (Naqshbandi community),G0633,Gülen movement (Hizmet),Rival (reportedly replaced in state posts),2016,Researched
 G0895,İskenderpaşa community,G0699,Naqshbandi order,Branch (Khalidi-Gümüşhanevi),1950s,Researched
-G1684,Millî Görüş,G0895,İskenderpaşa community,Founded at the urging of its shaykh,1969,Researched
-G1684,Millî Görüş,G1687,Muslim Brotherhood,Reported influence,1970s,Researched
+G1685,Millî Görüş,G0895,İskenderpaşa community,Founded at the urging of its shaykh,1969,Researched
+G1685,Millî Görüş,G1688,Muslim Brotherhood,Reported influence,1970s,Researched
 G0948,Süleymancı movement,G0699,Naqshbandi order,Branch,1920s,Researched
 G0948,Süleymancı movement,G0713,Nur movement (Nurcu),Parallel Turkish Islamic community (rival),1950s,Researched
-G1839,Hay'at Tahrir al-Sham (HTS),G1850,Islamic State (ISIS),Founded as its Syrian branch (Nusra),2012,Researched
-G1839,Hay'at Tahrir al-Sham (HTS),G1812,Al-Qaeda,Former affiliate (broke 2016),2013,Researched
-G1839,Hay'at Tahrir al-Sham (HTS),G0756,Salafism,Salafi-jihadist origins,2012,Researched
-G1840,Hezbollah,G0501,Amal Movement,Schism (Islamic Amal faction),1982,Researched
+G1840,Hay'at Tahrir al-Sham (HTS),G1851,Islamic State (ISIS),Founded as its Syrian branch (Nusra),2012,Researched
+G1840,Hay'at Tahrir al-Sham (HTS),G1813,Al-Qaeda,Former affiliate (broke 2016),2013,Researched
+G1840,Hay'at Tahrir al-Sham (HTS),G0756,Salafism,Salafi-jihadist origins,2012,Researched
+G1841,Hezbollah,G0501,Amal Movement,Schism (Islamic Amal faction),1982,Researched
 G0501,Amal Movement,G0813,Twelver Shia Islam,Shia political movement,1974,Researched
-G1858,Kata'ib Hezbollah,G1840,Hezbollah,Modeled on and trained by,2000s,Researched
-G1858,Kata'ib Hezbollah,G0813,Twelver Shia Islam,Militant movement,2003,Researched
+G1859,Kata'ib Hezbollah,G1841,Hezbollah,Modeled on and trained by,2000s,Researched
+G1859,Kata'ib Hezbollah,G0813,Twelver Shia Islam,Militant movement,2003,Researched
 G0508,Islamic Dawa Party,G0813,Twelver Shia Islam,Shia Islamist party,1957,Researched
-G1870,Sadrist movement (Mahdi Army),G0813,Twelver Shia Islam,Shia movement,2003,Researched
-G1870,Sadrist movement (Mahdi Army),G0508,Islamic Dawa Party,Rival,2008,Researched
-G1858,Kata'ib Hezbollah,G1870,Sadrist movement (Mahdi Army),Some commanders came from,2000s,Researched
-G1838,Haqqani network,G1874,Taliban,Semi-autonomous wing,1995,Researched
-G1838,Haqqani network,G0611,Deobandi movement,Madrasa roots,1970s,Researched
-G1838,Haqqani network,G1812,Al-Qaeda,Ally and host,1980s,Researched
-G1860,Lashkar-e-Taiba,G0551,Ahl-i Hadith,Armed wing (Markaz Dawa-ul-Irshad),c. 1990,Researched
-G1853,Jaish-e-Mohammed,G0611,Deobandi movement,Deobandi militant group,2000,Researched
-G1853,Jaish-e-Mohammed,G1874,Taliban,Ally (founded with Taliban-era support),2000,Researched
-G1876,Tehrik-i-Taliban Pakistan (TTP),G1874,Taliban,Pakistani counterpart,2007,Researched
-G1876,Tehrik-i-Taliban Pakistan (TTP),G0611,Deobandi movement,Deobandi militant group,2007,Researched
-G1939,Sipah-e-Sahaba Pakistan,G0611,Deobandi movement,Deobandi sectarian group,1985,Researched
-G1852,Islamic State – Khorasan Province (ISKP),G1850,Islamic State (ISIS),Province (affiliate),2015,Researched
-G1852,Islamic State – Khorasan Province (ISKP),G1876,Tehrik-i-Taliban Pakistan (TTP),Founders defected from,2015,Researched
-G1852,Islamic State – Khorasan Province (ISKP),G1849,Islamic Movement of Uzbekistan,Absorbed members of,2015,Researched
-G1852,Islamic State – Khorasan Province (ISKP),G1874,Taliban,Rival,2015,Researched
+G1871,Sadrist movement (Mahdi Army),G0813,Twelver Shia Islam,Shia movement,2003,Researched
+G1871,Sadrist movement (Mahdi Army),G0508,Islamic Dawa Party,Rival,2008,Researched
+G1859,Kata'ib Hezbollah,G1871,Sadrist movement (Mahdi Army),Some commanders came from,2000s,Researched
+G1839,Haqqani network,G1875,Taliban,Semi-autonomous wing,1995,Researched
+G1839,Haqqani network,G0611,Deobandi movement,Madrasa roots,1970s,Researched
+G1839,Haqqani network,G1813,Al-Qaeda,Ally and host,1980s,Researched
+G1861,Lashkar-e-Taiba,G0551,Ahl-i Hadith,Armed wing (Markaz Dawa-ul-Irshad),c. 1990,Researched
+G1854,Jaish-e-Mohammed,G0611,Deobandi movement,Deobandi militant group,2000,Researched
+G1854,Jaish-e-Mohammed,G1875,Taliban,Ally (founded with Taliban-era support),2000,Researched
+G1877,Tehrik-i-Taliban Pakistan (TTP),G1875,Taliban,Pakistani counterpart,2007,Researched
+G1877,Tehrik-i-Taliban Pakistan (TTP),G0611,Deobandi movement,Deobandi militant group,2007,Researched
+G1940,Sipah-e-Sahaba Pakistan,G0611,Deobandi movement,Deobandi sectarian group,1985,Researched
+G1853,Islamic State – Khorasan Province (ISKP),G1851,Islamic State (ISIS),Province (affiliate),2015,Researched
+G1853,Islamic State – Khorasan Province (ISKP),G1877,Tehrik-i-Taliban Pakistan (TTP),Founders defected from,2015,Researched
+G1853,Islamic State – Khorasan Province (ISKP),G1850,Islamic Movement of Uzbekistan,Absorbed members of,2015,Researched
+G1853,Islamic State – Khorasan Province (ISKP),G1875,Taliban,Rival,2015,Researched
 G0513,Tehreek-e-Labbaik Pakistan,G0573,Barelvi movement,Barelvi political party,2015,Researched
 G0513,Tehreek-e-Labbaik Pakistan,G0552,Ahmadiyya,Campaigns against,2017,Researched
 G0673,Lahore Ahmadiyya Movement,G0552,Ahmadiyya,Schism,1914,Researched
 G0682,Mahdavia,G0796,Sunni Islam,Messianic offshoot,1490s,Researched
 G0841,Zikri,G0682,Mahdavia,Offshoot,16th c.,Researched
-G1849,Islamic Movement of Uzbekistan,G1874,Taliban,Ally (fought for),1999,Researched
-G1849,Islamic Movement of Uzbekistan,G1812,Al-Qaeda,Ally,2001,Researched
-G1849,Islamic Movement of Uzbekistan,G1850,Islamic State (ISIS),Pledged allegiance,2015,Researched
-G0035,Akromiya,G1641,Hizb ut-Tahrir,Founder had been a member (per Uzbek government and scholars),1992,Researched
-G1857,Jemaah Islamiyah,G1830,Darul Islam (Indonesia),Founders were members,1993,Researched
-G1857,Jemaah Islamiyah,G1812,Al-Qaeda,Funded and trained by,1990s,Researched
-G1830,Darul Islam (Indonesia),G0796,Sunni Islam,Islamist movement,1949,Researched
-G1808,Abu Sayyaf,G1812,Al-Qaeda,Early funding from bin Laden's network,1991,Researched
-G1808,Abu Sayyaf,G1850,Islamic State (ISIS),Faction pledged allegiance,2014,Researched
-G1808,Abu Sayyaf,G1857,Jemaah Islamiyah,Sheltered and trained with,2000s,Researched
-G0507,Hezb-e Islami Gulbuddin,G1687,Muslim Brotherhood,Reported influence,1970s,Researched
-G0507,Hezb-e Islami Gulbuddin,G1656,Jamaat-e-Islami,Backed by,1970s,Researched
-G0507,Hezb-e Islami Gulbuddin,G1874,Taliban,Rival,1994,Researched
+G1850,Islamic Movement of Uzbekistan,G1875,Taliban,Ally (fought for),1999,Researched
+G1850,Islamic Movement of Uzbekistan,G1813,Al-Qaeda,Ally,2001,Researched
+G1850,Islamic Movement of Uzbekistan,G1851,Islamic State (ISIS),Pledged allegiance,2015,Researched
+G0035,Akromiya,G1642,Hizb ut-Tahrir,Founder had been a member (per Uzbek government and scholars),1992,Researched
+G1858,Jemaah Islamiyah,G1831,Darul Islam (Indonesia),Founders were members,1993,Researched
+G1858,Jemaah Islamiyah,G1813,Al-Qaeda,Funded and trained by,1990s,Researched
+G1831,Darul Islam (Indonesia),G0796,Sunni Islam,Islamist movement,1949,Researched
+G1809,Abu Sayyaf,G1813,Al-Qaeda,Early funding from bin Laden's network,1991,Researched
+G1809,Abu Sayyaf,G1851,Islamic State (ISIS),Faction pledged allegiance,2014,Researched
+G1809,Abu Sayyaf,G1858,Jemaah Islamiyah,Sheltered and trained with,2000s,Researched
+G0507,Hezb-e Islami Gulbuddin,G1688,Muslim Brotherhood,Reported influence,1970s,Researched
+G0507,Hezb-e Islami Gulbuddin,G1657,Jamaat-e-Islami,Backed by,1970s,Researched
+G0507,Hezb-e Islami Gulbuddin,G1875,Taliban,Rival,1994,Researched
 G0802,Tengrism,G1159,Shamanism,Part of tradition,Ancient,Researched
 G1405,Reformed Ogboni Fraternity,G1459,Ogboni,Reformed offshoot,1914,Researched
 G1405,Reformed Ogboni Fraternity,G1349,Freemasonry (worldwide),Reported influence (lodge model),1914,Researched
 G1426,Abakuá,G1439,Ekpe (Leopard Society),Cuban derivative (founded by Cross River captives),1836,Researched
 G1470,Sande,G1464,Poro,Counterpart women's society,precolonial,Researched
 G1506,"Nigerian campus confraternities (Buccaneers, Eiye, Vikings and others)",G1518,Pyrates Confraternity,Grew out of (splinters and imitators),1972,Researched
-G1783,Black Axe (Neo-Black Movement of Africa),G1506,"Nigerian campus confraternities (Buccaneers, Eiye, Vikings and others)","Grew out of (University of Benin, 1977)",1977,Researched
+G1784,Black Axe (Neo-Black Movement of Africa),G1506,"Nigerian campus confraternities (Buccaneers, Eiye, Vikings and others)","Grew out of (University of Benin, 1977)",1977,Researched
 G0633,Gülen movement (Hizmet),G0713,Nur movement (Nurcu),Grew out of (Nursi's teachings),1960s,Researched
-G1793,Human Leopard Society (Sierra Leone),G1464,Poro,Reported overlap with secret-society networks,19th c.,Researched
-G1793,Human Leopard Society (Sierra Leone),G1439,Ekpe (Leopard Society),Similar leopard-society form (distinct),19th c.,Researched
+G1794,Human Leopard Society (Sierra Leone),G1464,Poro,Reported overlap with secret-society networks,19th c.,Researched
+G1794,Human Leopard Society (Sierra Leone),G1439,Ekpe (Leopard Society),Similar leopard-society form (distinct),19th c.,Researched
 G0523,West African Vodun,G1145,Ancestor veneration,Part of tradition,precolonial,Researched
 G0523,West African Vodun,G0517,Ifá divination priesthood (babalawo),Shares the Fa/Ifá oracle,precolonial,Researched
 G0516,Haitian Vodou,G0523,West African Vodun,Diaspora derivative,18th c.,Researched
@@ -570,14 +570,14 @@ G0790,Spiritism (Kardecism),G1326,Société de l'Harmonie (Mesmerists),Founder s
 G0522,Umbanda,G0790,Spiritism (Kardecism),Founded by a medium expelled from a Spiritist session,1908,Researched
 G0451,Vale do Amanhecer,G0790,Spiritism (Kardecism),Syncretic offshoot drawing on,1959,Researched
 G0261,Casa de Dom Inácio (John of God),G0790,Spiritism (Kardecism),Spiritist healing centre,1976,Researched
-G1828,Cristeros,G0589,Catholic Church,Lay Catholic insurgency,1926,Researched
+G1829,Cristeros,G0589,Catholic Church,Lay Catholic insurgency,1926,Researched
 G0070,Liberation theology,G0589,Catholic Church,Theological movement within,1968,Researched
 G0070,Liberation theology,G0937,Society of Jesus (Jesuits),"Many leading theologians were Jesuits (Sobrino, Ellacuría)",1970s,Researched
 G0044,Catholic Worker Movement,G0589,Catholic Church,Lay movement within,1933,Researched
 G0076,Plowshares movement,G0044,Catholic Worker Movement,Grew out of (Catholic Worker activists),1980,Researched
 G0076,Plowshares movement,G0937,Society of Jesus (Jesuits),Co-founded by Jesuit Daniel Berrigan,1980,Researched
 G0059,German Christians (Deutsche Christen),G0680,Lutheranism,Nazi-aligned faction of German Protestantism,1932,Researched
-G0059,German Christians (Deutsche Christen),G1699,Nazi Party (NSDAP),Backed by,1932,Researched
+G0059,German Christians (Deutsche Christen),G1700,Nazi Party (NSDAP),Backed by,1932,Researched
 G0049,Confessing Church,G0059,German Christians (Deutsche Christen),Rival (formed to resist),1934,Researched
 G0049,Confessing Church,G0680,Lutheranism,Opposition movement within German Protestantism,1934,Researched
 G0623,Evangelical Church in Germany (EKD),G0049,Confessing Church,Successor federation shaped by,1945,Researched
@@ -645,7 +645,7 @@ G0483,Ephrata Cloister,G0765,Schwarzenau Brethren (Dunkers),Founder Conrad Beiss
 G0707,New Church (Swedenborgian),G0729,Protestantism,Swedenborgian new denomination,1787,Researched
 G0723,Panacea Society,G0729,Protestantism,Southcottian millenarian society,1919,Researched
 G0405,Process Church of the Final Judgment,G0349,Church of Scientology,Founders had been members,1966,Researched
-G1949,Westboro Baptist Church,G0572,Baptists,Independent Primitive Baptist congregation,1955,Researched
+G1950,Westboro Baptist Church,G0572,Baptists,Independent Primitive Baptist congregation,1955,Researched
 G0449,União do Vegetal,G0419,Santo Daime,Rival Brazilian ayahuasca religion,1961,Researched
 G0419,Santo Daime,G0589,Catholic Church,Syncretic folk-Catholic roots,1930,Researched
 G0593,Christadelphians,G0601,Churches of Christ (Restoration Movement),Founder John Thomas left the Campbellites,1848,Researched
@@ -679,32 +679,32 @@ G0368,Happy Science,G0366,God Light Association (GLA),Founder drew much early do
 G0462,Panawave Laboratory,G0366,God Light Association (GLA),Founder Chino Yūko had been a prominent member,1970s,Researched
 G0259,Aum Shinrikyo,G0317,Agonshu,Founder Asahara Shōkō had been a member,1984,Researched
 G0413,Risshō Kōsei Kai,G0410,Reiyūkai,Schism,1938,Researched
-G1859,Ketsumeidan (League of Blood),G0670,Kokuchūkai,Shared Nichirenist ultranationalism,1931,Researched
+G1860,Ketsumeidan (League of Blood),G0670,Kokuchūkai,Shared Nichirenist ultranationalism,1931,Researched
 G0670,Kokuchūkai,G0709,Nichiren Shōshū,Part of the wider Nichiren tradition,1914,Researched
-G1673,Kōdōha (Imperial Way Faction),G1730,Sakurakai (Cherry Blossom Society),Successor current of young-officer radicalism,1931,Researched
-G1673,Kōdōha (Imperial Way Faction),G1597,Black Dragon Society (Kokuryūkai),Ideologue Kita Ikki had worked with,1930s,Researched
-G1597,Black Dragon Society (Kokuryūkai),G1630,Genyōsha,Offshoot (founder Uchida Ryōhei),1901,Researched
-G1647,International Federation for Victory over Communism (Kokusai Shōkyō Rengō),G0446,Unification Church (Family Federation),Political front of,1968,Researched
+G1674,Kōdōha (Imperial Way Faction),G1731,Sakurakai (Cherry Blossom Society),Successor current of young-officer radicalism,1931,Researched
+G1674,Kōdōha (Imperial Way Faction),G1598,Black Dragon Society (Kokuryūkai),Ideologue Kita Ikki had worked with,1930s,Researched
+G1598,Black Dragon Society (Kokuryūkai),G1631,Genyōsha,Offshoot (founder Uchida Ryōhei),1901,Researched
+G1648,International Federation for Victory over Communism (Kokusai Shōkyō Rengō),G0446,Unification Church (Family Federation),Political front of,1968,Researched
 G1168,Jinja Honchō (Association of Shinto Shrines),G0792,State Shinto,Successor body after the Shinto Directive,1946,Researched
 G1168,Jinja Honchō (Association of Shinto Shrines),G0782,Shinto,Umbrella organization of shrine Shinto,1946,Researched
-G1701,Nippon Kaigi,G1168,Jinja Honchō (Association of Shinto Shrines),Founding member organization,1997,Researched
+G1702,Nippon Kaigi,G1168,Jinja Honchō (Association of Shinto Shrines),Founding member organization,1997,Researched
 G0438,Tenrikyo,G0782,Shinto,Recognized as a Sect Shinto denomination,1908,Researched
 G0381,Konkokyo,G0782,Shinto,Recognized as a Sect Shinto denomination,1900,Researched
 G0782,Shinto,G1153,Jōmon ritual culture,Reported influence (contested continuity),prehistory,Researched
-G1790,Green Gang,G1002,Luo teaching (Luojiao),Grew out of (Luo boatmen's halls),18th–19th c.,Researched
+G1791,Green Gang,G1002,Luo teaching (Luojiao),Grew out of (Luo boatmen's halls),18th–19th c.,Researched
 G0835,Xiantiandao (Way of Former Heaven),G1002,Luo teaching (Luojiao),Drew on Wuwei 'precious scroll' tradition (reported influence),17th c.,Researched
 G0454,Yiguandao,G0835,Xiantiandao (Way of Former Heaven),Branch ('Final Effort' line of Wang Jueyi),1877,Researched
 G0833,World Red Swastika Society (Daoyuan),G0400,Oomoto,Allied with,1923,Researched
-G1430,Blue Shirts Society,G1752,Tongmenghui,KMT successor milieu (Whampoa officers),1932,Researched
-G1804,United Bamboo Gang (Bamboo Union),G1803,Triads (Hongmen criminal groups),Triad-style sworn brotherhood,1956,Researched
+G1430,Blue Shirts Society,G1753,Tongmenghui,KMT successor milieu (Whampoa officers),1932,Researched
+G1805,United Bamboo Gang (Bamboo Union),G1804,Triads (Hongmen criminal groups),Triad-style sworn brotherhood,1956,Researched
 G1444,Gelaohui (Elder Brothers Society),G1475,Tiandihui (Heaven and Earth Society),Related Hongmen brotherhood,18th–19th c.,Researched
-G1737,Small Swords Society,G1475,Tiandihui (Heaven and Earth Society),Branch,1853,Researched
-G1789,Ghee Hin Kongsi,G1475,Tiandihui (Heaven and Earth Society),Overseas branch,1820s,Researched
-G1791,Hai San Secret Society,G1475,Tiandihui (Heaven and Earth Society),Hongmen-style rival brotherhood,1820s,Researched
-G1801,Sun Yee On,G1803,Triads (Hongmen criminal groups),Faction,1919,Researched
-G1722,Red Lanterns,G1601,Boxers (Righteous and Harmonious Fists),Female auxiliary,1900,Researched
-G1601,Boxers (Righteous and Harmonious Fists),G1596,Big Swords Society,Precursor in Shandong,1890s,Researched
-G1723,Red Spear Society,G1596,Big Swords Society,Successor village militias (Golden Bell invulnerability rites),1910s,Researched
+G1738,Small Swords Society,G1475,Tiandihui (Heaven and Earth Society),Branch,1853,Researched
+G1790,Ghee Hin Kongsi,G1475,Tiandihui (Heaven and Earth Society),Overseas branch,1820s,Researched
+G1792,Hai San Secret Society,G1475,Tiandihui (Heaven and Earth Society),Hongmen-style rival brotherhood,1820s,Researched
+G1802,Sun Yee On,G1804,Triads (Hongmen criminal groups),Faction,1919,Researched
+G1723,Red Lanterns,G1602,Boxers (Righteous and Harmonious Fists),Female auxiliary,1900,Researched
+G1602,Boxers (Righteous and Harmonious Fists),G1597,Big Swords Society,Precursor in Shandong,1890s,Researched
+G1724,Red Spear Society,G1597,Big Swords Society,Successor village militias (Golden Bell invulnerability rites),1910s,Researched
 G0346,Church of Almighty God (Eastern Lightning),G0805,The Shouters,Founder Zhao Weishan had been in Shouter circles,1989,Researched
 G0805,The Shouters,G0679,Local churches (Watchman Nee / Witness Lee),Branch (labelled by Chinese authorities),1960s,Researched
 G0808,Three Grades of Servants (San Ban Pu Ren),G0346,Church of Almighty God (Eastern Lightning),Rival,1990s–2000s,Researched
@@ -714,34 +714,34 @@ G1140,Wu (Chinese shamans),G1131,Shang royal divination (oracle bones),Ritual sp
 G0644,Hòa Hảo,G0587,Bửu Sơn Kỳ Hương,"Revival of (Huỳnh Phú Sổ, 1939)",1939,Researched
 G0342,Cao Đài,G0431,Spiritualism,Grew out of séance circles influenced by French spiritism,1926,Researched
 G0342,Cao Đài,G0800,Taoism,"Syncretic with Daoist, Buddhist and Confucian teaching",1926,Researched
-G1785,Bình Xuyên,G0342,Cao Đài,Allied in the United Front of Sects,1955,Researched
+G1786,Bình Xuyên,G0342,Cao Đài,Allied in the United Front of Sects,1955,Researched
 G0819,Unified Buddhist Sangha of Vietnam (UBCV),G0681,Mahayana,Vietnamese Mahayana sangha,1964,Researched
 G0923,Plum Village (Order of Interbeing),G0819,Unified Buddhist Sangha of Vietnam (UBCV),Founder Thích Nhất Hạnh's order (Tiếp Hiện) began in its milieu,1966,Researched
-G1878,969 Movement,G0807,Theravada,Buddhist nationalist movement,2012,Researched
-G1918,Ma Ba Tha (Association for the Protection of Race and Religion),G1878,969 Movement,Successor,2014,Researched
+G1879,969 Movement,G0807,Theravada,Buddhist nationalist movement,2012,Researched
+G1919,Ma Ba Tha (Association for the Protection of Race and Religion),G1879,969 Movement,Successor,2014,Researched
 G0612,Dhammakaya movement,G0950,Thai Forest Tradition,Rival Thai reform current (meditation revival),1970,Researched
 G0761,Santi Asoke,G0612,Dhammakaya movement,Rival Thai Buddhist reform movement,1975,Researched
-G1809,Abu Sayyaf Group,G1812,Al-Qaeda,Early funding via Mohammed Jamal Khalifa (reported),1991,Researched
-G1809,Abu Sayyaf Group,G1850,Islamic State (ISIS),Factions pledged allegiance,2014,Researched
-G1866,National Thowheeth Jama'ath,G1850,Islamic State (ISIS),Pledged allegiance,2019,Researched
-G1866,National Thowheeth Jama'ath,G0756,Salafism,Salafi militant offshoot,2014,Researched
-G1864,Moro Islamic Liberation Front,G0796,Sunni Islam,Moro Islamist insurgency,1977,Researched
+G1810,Abu Sayyaf Group,G1813,Al-Qaeda,Early funding via Mohammed Jamal Khalifa (reported),1991,Researched
+G1810,Abu Sayyaf Group,G1851,Islamic State (ISIS),Factions pledged allegiance,2014,Researched
+G1867,National Thowheeth Jama'ath,G1851,Islamic State (ISIS),Pledged allegiance,2019,Researched
+G1867,National Thowheeth Jama'ath,G0756,Salafism,Salafi militant offshoot,2014,Researched
+G1865,Moro Islamic Liberation Front,G0796,Sunni Islam,Moro Islamist insurgency,1977,Researched
 G0697,Nahdlatul Ulama,G0773,Shafi'i school,Traditionalist Shafi'i body,1926,Researched
 G0697,Nahdlatul Ulama,G0794,Sufism,Pesantren-based Sufi orders (tarekat),1926,Researched
 G0696,Muhammadiyah,G0796,Sunni Islam,Modernist reform movement,1912,Researched
 G0696,Muhammadiyah,G0697,Nahdlatul Ulama,Rival (modernist vs traditionalist),1926,Researched
-G1848,Islamic Defenders Front (FPI),G0796,Sunni Islam,Islamist vigilante group,1998,Researched
+G1849,Islamic Defenders Front (FPI),G0796,Sunni Islam,Islamist vigilante group,1998,Researched
 G0270,Darul Arqam (Al-Arqam),G0794,Sufism,Sufi-messianic movement,1968,Researched
-G1811,Al-Ma'unah,G0794,Sufism,Martial-arts mystical brotherhood,1998,Researched
-G1887,Bodu Bala Sena,G0807,Theravada,Buddhist nationalist movement,2012,Researched
-G1887,Bodu Bala Sena,G1878,969 Movement,Allied (2014 pact with Wirathu),2014,Researched
-G1719,Rashtriya Swayamsevak Sangh (RSS),G1576,Akhil Bharatiya Hindu Mahasabha,Founder K. B. Hedgewar was mentored by Mahasabha leader B. S. Moonje,1925,Researched
-G1576,Akhil Bharatiya Hindu Mahasabha,G1427,Abhinav Bharat Society (1904),Led by its founder Savarkar,1937,Researched
-G1576,Akhil Bharatiya Hindu Mahasabha,G0328,Arya Samaj,Shared Hindu revivalist leadership,1915,Researched
-G1762,Vishva Hindu Parishad (VHP),G1719,Rashtriya Swayamsevak Sangh (RSS),Affiliate (Sangh Parivar),1964,Researched
-G1822,Bajrang Dal,G1762,Vishva Hindu Parishad (VHP),Youth wing,1984,Researched
-G1735,Shiv Sena,G1719,Rashtriya Swayamsevak Sangh (RSS),Allied Hindutva movement (rival base),1966,Researched
-G1451,Jugantar,G1584,Anushilan Samiti,Inner circle that split off,1906,Researched
+G1812,Al-Ma'unah,G0794,Sufism,Martial-arts mystical brotherhood,1998,Researched
+G1888,Bodu Bala Sena,G0807,Theravada,Buddhist nationalist movement,2012,Researched
+G1888,Bodu Bala Sena,G1879,969 Movement,Allied (2014 pact with Wirathu),2014,Researched
+G1720,Rashtriya Swayamsevak Sangh (RSS),G1577,Akhil Bharatiya Hindu Mahasabha,Founder K. B. Hedgewar was mentored by Mahasabha leader B. S. Moonje,1925,Researched
+G1577,Akhil Bharatiya Hindu Mahasabha,G1427,Abhinav Bharat Society (1904),Led by its founder Savarkar,1937,Researched
+G1577,Akhil Bharatiya Hindu Mahasabha,G0328,Arya Samaj,Shared Hindu revivalist leadership,1915,Researched
+G1763,Vishva Hindu Parishad (VHP),G1720,Rashtriya Swayamsevak Sangh (RSS),Affiliate (Sangh Parivar),1964,Researched
+G1823,Bajrang Dal,G1763,Vishva Hindu Parishad (VHP),Youth wing,1984,Researched
+G1736,Shiv Sena,G1720,Rashtriya Swayamsevak Sangh (RSS),Allied Hindutva movement (rival base),1966,Researched
+G1451,Jugantar,G1585,Anushilan Samiti,Inner circle that split off,1906,Researched
 G0499,Sri Aurobindo Ashram,G1451,Jugantar,Founder Aurobindo Ghosh had led,1926,Researched
 G0417,Sanatan Sanstha,G0641,Hinduism,Hindu nationalist spiritual body,1990,Researched
 G0302,Satlok Ashram (Rampal),G0664,Kabir Panth,Claims Kabir as supreme god,1999,Researched
@@ -751,8 +751,8 @@ G0353,Dera Sacha Sauda,G0406,Radha Soami Satsang Beas,Founder Shah Mastana was a
 G0764,Satnami,G0760,Sant Mat (umbrella),Part of the Sant tradition,17th c.,Researched
 G0355,Divine Light Mission (Elan Vital),G0760,Sant Mat (umbrella),Sant Mat lineage,1960,Researched
 G0402,Patanjali Yogpeeth (Ramdev),G0641,Hinduism,Yoga and Ayurveda movement,2006,Researched
-G1829,Damdami Taksal,G0667,Khalsa,Khalsa seminary,18th c.,Researched
-G1821,Babbar Khalsa International,G0667,Khalsa,Militant Khalsa revivalism,1978,Researched
+G1830,Damdami Taksal,G0667,Khalsa,Khalsa seminary,18th c.,Researched
+G1822,Babbar Khalsa International,G0667,Khalsa,Militant Khalsa revivalism,1978,Researched
 G0667,Khalsa,G0784,Sikhism,Initiated order founded 1699,1699,Researched
 G0710,Nihang,G0667,Khalsa,Warrior order of,18th c.,Researched
 G0698,Namdhari,G0784,Sikhism,Reform sect with a living guru,1857,Researched
@@ -760,10 +760,10 @@ G0816,Udasi,G0784,Sikhism,Ascetic order traced to Sri Chand,16th c.,Researched
 G0418,Sant Nirankari Mission,G0784,Sikhism,Offshoot of the Nirankari reform,1929,Researched
 G0739,Ravidassia religion,G0784,Sikhism,"Separated (Dera Sachkhand Ballan, 2010)",2010,Researched
 G1172,Shiromani Gurdwara Parbandhak Committee (SGPC),G0784,Sikhism,Elected shrine-management body,1920,Researched
-G1875,Tehreek-e-Labbaik Pakistan (TLP),G0573,Barelvi movement,Political wing of Barelvi activism,2015,Researched
-G1855,Jamaat-ul-Mujahideen Bangladesh,G0756,Salafism,Salafi militant group,1998,Researched
-G1855,Jamaat-ul-Mujahideen Bangladesh,G1850,Islamic State (ISIS),Neo-JMB faction aligned with,2015,Researched
-G1637,Hefazat-e-Islam Bangladesh,G0611,Deobandi movement,Coalition of Deobandi Qawmi madrasas,2010,Researched
+G1876,Tehreek-e-Labbaik Pakistan (TLP),G0573,Barelvi movement,Political wing of Barelvi activism,2015,Researched
+G1856,Jamaat-ul-Mujahideen Bangladesh,G0756,Salafism,Salafi militant group,1998,Researched
+G1856,Jamaat-ul-Mujahideen Bangladesh,G1851,Islamic State (ISIS),Neo-JMB faction aligned with,2015,Researched
+G1638,Hefazat-e-Islam Bangladesh,G0611,Deobandi movement,Coalition of Deobandi Qawmi madrasas,2010,Researched
 G0614,Digambara,G0656,Jainism,Major sect,c. 1st c. CE,Researched
 G0797,Svetambara,G0656,Jainism,Major sect,c. 1st c. CE,Researched
 G0803,Terapanth,G0797,Svetambara,Reform sect,1760,Researched
@@ -777,9 +777,9 @@ G0774,Shaivism,G1151,Indus Valley religion,Contested influence ('proto-Shiva' se
 G0752,Rātana Church,G0690,Methodism,Founder raised Methodist; prophetic offshoot,1925,Researched
 G0752,Rātana Church,G0543,Ringatū,Successor Māori prophetic movement,1925,Researched
 G0640,Hillsong Church,G0724,Pentecostalism,Australian Christian Churches (Assemblies of God) congregation,1983,Researched
-G1688,Nagriamel,G0535,John Frum movement,Contemporary kastom movement in the New Hebrides,1960s,Researched
-G1688,Nagriamel,G1713,Phoenix Foundation (Michael Oliver),Funded by,1980,Researched
-G0081,Seasteading Institute,G1713,Phoenix Foundation (Michael Oliver),Reported precursor (Minerva-style new-country project),2008,Researched
+G1689,Nagriamel,G0535,John Frum movement,Contemporary kastom movement in the New Hebrides,1960s,Researched
+G1689,Nagriamel,G1714,Phoenix Foundation (Michael Oliver),Funded by,1980,Researched
+G0081,Seasteading Institute,G1714,Phoenix Foundation (Michael Oliver),Reported precursor (Minerva-style new-country project),2008,Researched
 G0415,Ruhani Satsang,G0406,Radha Soami Satsang Beas,Founder Kirpal Singh was a disciple of Sawan Singh,1951,Researched
 G0356,Eckankar,G0415,Ruhani Satsang,Founder Paul Twitchell had been an initiate of Kirpal Singh,1965,Researched
 G0433,Subud,G0794,Sufism,Javanese kebatinan with Naqshbandi roots,1925,Researched
@@ -837,8 +837,8 @@ G0852,Bridgettines,G0589,Catholic Church,Order of nuns (Birgitta of Sweden),1370
 G0077,Puritans,G0562,Anglican Communion,Reform party within the Church of England,1560s,Researched
 G0986,Fifth Monarchists,G0077,Puritans,Millenarian wing,1650s,Researched
 G1010,Muggletonians,G0077,Puritans,Interregnum sectarian offshoot,1651,Researched
-G1679,Levellers,G0077,Puritans,Radical Independent wing,1645,Researched
-G1614,Diggers,G1679,Levellers,Offshoot ('True Levellers'),1649,Researched
+G1680,Levellers,G0077,Puritans,Radical Independent wing,1645,Researched
+G1615,Diggers,G1680,Levellers,Offshoot ('True Levellers'),1649,Researched
 G0606,Covenanters,G0743,Reformed / Presbyterian churches,Scottish Presbyterian movement,1638,Researched
 G0775,Shakers,G0734,Quakers (Religious Society of Friends),Founders (the Wardleys) had been Quakers,1747,Researched
 G0985,Familists (Family of Love),G0962,Anabaptists,Spiritualist sect of the Radical Reformation,1540s,Researched
@@ -850,7 +850,7 @@ G0894,Iona Community,G0743,Reformed / Presbyterian churches,Church of Scotland c
 G0949,Taizé Community,G0743,Reformed / Presbyterian churches,Founded by Reformed pastor Roger Schutz; ecumenical,1940,Researched
 G0690,Methodism,G0694,Moravian Church,Wesley's conversion in the Moravian-led Fetter Lane circle,1738,Researched
 G0694,Moravian Church,G0075,Pietism,Zinzendorf raised in Halle Pietism,1722,Researched
-G1607,Committee of Union and Progress (Young Turks),G1349,Freemasonry (worldwide),Met under cover of Salonica Masonic lodges (reported),1908,Researched
+G1608,Committee of Union and Progress (Young Turks),G1349,Freemasonry (worldwide),Met under cover of Salonica Masonic lodges (reported),1908,Researched
 G1404,Red Cross of Constantine,G1282,Societas Rosicruciana in Anglia,Shared founder (Robert Wentworth Little),1865,Researched
 G0750,Russian Orthodox Church (Moscow Patriarchate),G0619,Ecumenical Patriarchate of Constantinople,Former metropolitanate under Constantinople,988,Researched
 G0619,Ecumenical Patriarchate of Constantinople,G0618,Eastern Orthodox Church,Primatial see (first among equals),4th c.,Researched
@@ -865,7 +865,7 @@ G1173,Spanish Inquisition,G0885,Dominicans (Order of Preachers),Led by Dominican
 G0565,Armenian Apostolic Church,G0719,Oriental Orthodox Churches,Member church,506,Researched
 G1013,Nestorianism,G0980,Early Christianity,Condemned at Council of Ephesus,431,Researched
 G0049,Confessing Church,G0743,Reformed / Presbyterian churches,Reformed co-founders (Karl Barth),1934,Researched
-G1872,Sōhei (warrior monks),G0801,Tendai,Enryaku-ji's monastic armies,10th c.,Researched
+G1873,Sōhei (warrior monks),G0801,Tendai,Enryaku-ji's monastic armies,10th c.,Researched
 G0837,Yazidism,G0794,Sufism,Grew out of the Adawiyya order of Sheikh Adi ibn Musafir,12th c.,Researched
 G0648,Inayati Order,G0794,Sufism,Universal Sufism from the Chishti line (Inayat Khan),1910,Researched
 G0434,Sufi Ruhaniat International,G0648,Inayati Order,Founder Samuel Lewis was a disciple of Inayat Khan,1977,Researched
@@ -903,22 +903,22 @@ G0934,Shaolin Monastery,G0840,Zen (Chan),Traditional birthplace of Chan (Bodhidh
 G0731,Pure Land Buddhism,G0681,Mahayana,School,402,Researched
 G0663,Jōdo Shinshū (Shin Buddhism),G0731,Pure Land Buddhism,Japanese Pure Land school (Shinran),1224,Researched
 G1478,White Lotus,G0731,Pure Land Buddhism,Grew out of lay Pure Land societies (Mao Ziyuan),1133,Researched
-G1768,World Anti-Communist League,G1588,Asian People's Anti-Communist League,Grew out of,1966,Researched
-G1581,Anti-Bolshevik Bloc of Nations,G1768,World Anti-Communist League,Founding member of,1967,Researched
-G1647,International Federation for Victory over Communism (Kokusai Shōkyō Rengō),G1768,World Anti-Communist League,Shared Japanese leaders (Sasakawa),1968-1970s,Researched
-G1443,Gehlen Organization,G1699,Nazi Party (NSDAP),Hired former members (SS and SD officers),1946,Researched
+G1769,World Anti-Communist League,G1589,Asian People's Anti-Communist League,Grew out of,1966,Researched
+G1582,Anti-Bolshevik Bloc of Nations,G1769,World Anti-Communist League,Founding member of,1967,Researched
+G1648,International Federation for Victory over Communism (Kokusai Shōkyō Rengō),G1769,World Anti-Communist League,Shared Japanese leaders (Sasakawa),1968-1970s,Researched
+G1443,Gehlen Organization,G1700,Nazi Party (NSDAP),Hired former members (SS and SD officers),1946,Researched
 G1449,Interdoc (International Documentation and Information Centre),G1443,Gehlen Organization,Co-founded by its successor service (BND),1963,Researched
 G0104,Chatham House (Royal Institute of International Affairs),G0138,Round Table movement (Milner's Kindergarten),Founded by members (Lionel Curtis),1920,Researched
 G0110,Council on Foreign Relations,G0143,The Inquiry (1917-1919),Founded by veterans of,1921,Researched
 G0110,Council on Foreign Relations,G0104,Chatham House (Royal Institute of International Affairs),Sister institute from the same 1919 plan,1919-1921,Researched
 G0138,Round Table movement (Milner's Kindergarten),G0107,Coefficients (dining club),"Shared members (Milner, Amery)",1902-1909,Researched
-G0107,Coefficients (dining club),G1619,Fabian Society,Founded by leading members (the Webbs),1902,Researched
+G0107,Coefficients (dining club),G1620,Fabian Society,Founded by leading members (the Webbs),1902,Researched
 G0105,Cliveden Set,G0138,Round Table movement (Milner's Kindergarten),"Shared members (Lothian, Curtis)",1930s,Researched
 G1435,Cambridge Five,G1487,Cambridge Apostles,"Recruits drawn partly from (Burgess, Blunt)",1930s,Researched
 G0149,X-Crise (Centre polytechnicien d'etudes economiques),G0085,Technocracy movement (Technocracy Incorporated),Parallel technocratic movement,1930s,Researched
 G1474,Synarchy (Mouvement synarchique d'Empire),G0149,X-Crise (Centre polytechnicien d'etudes economiques),Alleged to have grown out of (Coutrot),1930s,Researched
 G1474,Synarchy (Mouvement synarchique d'Empire),G1249,Martinism,Drew on Saint-Yves d'Alveydre's synarchy idea,1880s-1930s,Researched
-G1474,Synarchy (Mouvement synarchique d'Empire),G1674,La Cagoule,Conflated with in Vichy-era police reports,1941,Researched
+G1474,Synarchy (Mouvement synarchique d'Empire),G1675,La Cagoule,Conflated with in Vichy-era police reports,1941,Researched
 G0133,Mont Pelerin Society,G0048,Colloque Walter Lippmann,Grew out of,1947,Researched
 G0067,Institute of Economic Affairs,G0133,Mont Pelerin Society,Founder was a member (Antony Fisher),1955,Researched
 G0041,Atlas Network,G0067,Institute of Economic Affairs,Same founder (Antony Fisher),1981,Researched
@@ -926,25 +926,25 @@ G0041,Atlas Network,G0133,Mont Pelerin Society,Founder was a member,1981,Researc
 G0096,American Legislative Exchange Council,G0062,Heritage Foundation,Shared founder (Paul Weyrich),1973,Researched
 G0109,Council for National Policy,G0062,Heritage Foundation,Shared founder (Paul Weyrich),1981,Researched
 G0109,Council for National Policy,G1559,John Birch Society,Early funders and members drawn from,1981,Researched
-G1571,Western Goals Foundation,G1559,John Birch Society,Founded by its leader (Larry McDonald),1979,Researched
+G1572,Western Goals Foundation,G1559,John Birch Society,Founded by its leader (Larry McDonald),1979,Researched
 G0129,Koch donor network (Stand Together),G1559,John Birch Society,Founder's father a founding member (Fred Koch),1958,Researched
 G0137,Project for the New American Century,G0108,Committee on the Present Danger,Shared members and agenda,1997,Researched
-G0100,Bilderberg Meetings,G1579,American Committee on United Europe,Funded the European Movement network of founder Retinger,1948-1954,Researched
+G0100,Bilderberg Meetings,G1580,American Committee on United Europe,Funded the European Movement network of founder Retinger,1948-1954,Researched
 G0141,The 1001: A Nature Trust (1001 Club),G0100,Bilderberg Meetings,Same founder (Prince Bernhard),1971,Researched
-G1692,National Committee for a Free Europe,G1579,American Committee on United Europe,Same CIA sponsors (Dulles),1949,Researched
-G0050,Congress for Cultural Freedom,G1692,National Committee for a Free Europe,Sister CIA front of the Office of Policy Coordination,1950,Researched
+G1693,National Committee for a Free Europe,G1580,American Committee on United Europe,Same CIA sponsors (Dulles),1949,Researched
+G0050,Congress for Cultural Freedom,G1693,National Committee for a Free Europe,Sister CIA front of the Office of Policy Coordination,1950,Researched
 G0089,United States National Student Association,G0050,Congress for Cultural Freedom,Funded through the same CIA conduit system,1950s-1967,Researched
-G1428,Aginter Press,G1707,Organisation armée secrète (OAS),Founded by veterans of,1966,Researched
-G1706,Ordine Nuovo,G1428,Aginter Press,Reported ties to (Italian inquiries),1960s,Researched
-G1781,Argentine Anticommunist Alliance (Triple A),G1717,Propaganda Due (P2),Founder was a member (Lopez Rega),1970s,Researched
+G1428,Aginter Press,G1708,Organisation armée secrète (OAS),Founded by veterans of,1966,Researched
+G1707,Ordine Nuovo,G1428,Aginter Press,Reported ties to (Italian inquiries),1960s,Researched
+G1782,Argentine Anticommunist Alliance (Triple A),G1718,Propaganda Due (P2),Founder was a member (Lopez Rega),1970s,Researched
 G1520,Scroll and Key,G1523,Skull and Bones,Founded in rivalry with,1842,Researched
 G1534,Wolf's Head,G1523,Skull and Bones,Founded as a rival senior society,1883,Researched
 G0118,Forum World Features,G0130,Le Cercle,Run by a member (Brian Crozier),1966-1975,Researched
 G0118,Forum World Features,G0050,Congress for Cultural Freedom,Fellow CIA media front,1966,Researched
-G1580,American Friends of the Middle East,G0050,Congress for Cultural Freedom,Fellow CIA-funded front exposed in 1967,1951-1967,Researched
-G0099,Asia Foundation (Committee for a Free Asia),G1692,National Committee for a Free Europe,Asian counterpart modeled on,1951,Researched
-G1453,Los Tecos (Guadalajara),G1768,World Anti-Communist League,Reported Mexican affiliate,1970s,Researched
-G1619,Fabian Society,G1298,Theosophical Society,Shared leader (Annie Besant),1885-1890,Researched
+G1581,American Friends of the Middle East,G0050,Congress for Cultural Freedom,Fellow CIA-funded front exposed in 1967,1951-1967,Researched
+G0099,Asia Foundation (Committee for a Free Asia),G1693,National Committee for a Free Europe,Asian counterpart modeled on,1951,Researched
+G1453,Los Tecos (Guadalajara),G1769,World Anti-Communist League,Reported Mexican affiliate,1970s,Researched
+G1620,Fabian Society,G1298,Theosophical Society,Shared leader (Annie Besant),1885-1890,Researched
 G0111,Democracy Alliance,G0129,Koch donor network (Stand Together),Rival donor network,2005,Researched
 G1282,Societas Rosicruciana in Anglia,G1416,Societas Rosicruciana in Scotia,Founders initiated by,1866,Researched
 G1416,Societas Rosicruciana in Scotia,G1276,Rosicrucian Brotherhood (manifestos),Inspired by,19th c.,Researched
@@ -958,33 +958,33 @@ G1407,Rite of Strict Observance,G1536,Knights Templar (medieval),Claimed (legend
 G1403,Rectified Scottish Rite,G1407,Rite of Strict Observance,Reformed successor (Wilhelmsbad),1782,Researched
 G1403,Rectified Scottish Rite,G1305,Élus Coëns,Doctrine taken from (Willermoz),1778,Researched
 G1249,Martinism,G1305,Élus Coëns,Grew out of (Saint-Martin),1770s-1790s,Researched
-G1593,Bavarian Illuminati,G1407,Rite of Strict Observance,"Recruited from its lodges (Knigge, Wilhelmsbad)",1780-82,Researched
+G1594,Bavarian Illuminati,G1407,Rite of Strict Observance,"Recruited from its lodges (Knigge, Wilhelmsbad)",1780-82,Researched
 G1406,Rite of Memphis-Misraim,G1349,Freemasonry (worldwide),Fringe high-degree rite,1810s-1881,Researched
 G1406,Rite of Memphis-Misraim,G1227,Egyptian Rite of Cagliostro,Reported influence (Egyptian Masonry),1800s,Researched
 G1270,Ordo Templi Orientis (O.T.O.),G1406,Rite of Memphis-Misraim,Absorbed its degrees via Yarker-Reuss charters,1902-1905,Researched
 G1250,Martinist orders (incl. Traditional Martinist Order),G1406,Rite of Memphis-Misraim,Shared leadership (Papus),1908,Researched
 G1227,Egyptian Rite of Cagliostro,G1349,Freemasonry (worldwide),Founder initiated in London lodge,1777,Researched
 G1359,Grand Orient of Italy,G1349,Freemasonry (worldwide),National grand body,1805/1859,Researched
-G1359,Grand Orient of Italy,G1605,Carbonari,Shared members and Risorgimento aims,1820s-1860s,Researched
-G1717,Propaganda Due (P2),G1359,Grand Orient of Italy,"Lodge of (charter suspended 1976, expelled 1981)",1877-1981,Researched
+G1359,Grand Orient of Italy,G1606,Carbonari,Shared members and Risorgimento aims,1820s-1860s,Researched
+G1718,Propaganda Due (P2),G1359,Grand Orient of Italy,"Lodge of (charter suspended 1976, expelled 1981)",1877-1981,Researched
 G1387,Macedonia Risorta (Salonica lodge),G1359,Grand Orient of Italy,Lodge chartered by,c. 1904,Researched
-G1607,Committee of Union and Progress (Young Turks),G1387,Macedonia Risorta (Salonica lodge),Organized under cover of,1906-1908,Researched
+G1608,Committee of Union and Progress (Young Turks),G1387,Macedonia Risorta (Salonica lodge),Organized under cover of,1906-1908,Researched
 G1381,Les Neuf Soeurs (Paris lodge),G1356,Grand Orient de France,Lodge under,1776,Researched
 G1383,Lodge of St Andrew (Boston),G1354,Grand Lodge of Scotland,Chartered by,1756,Researched
-G1746,Sons of Liberty,G1383,Lodge of St Andrew (Boston),"Shared leaders (Warren, Revere)",1765-1775,Researched
-G1770,Yorkinos (Mexican York Rite lodges),G1349,Freemasonry (worldwide),York Rite lodges chartered from New York,1825,Researched
-G1616,Escoceses (Mexican Scottish Rite lodges),G1349,Freemasonry (worldwide),Scottish Rite lodges,1813,Researched
-G1770,Yorkinos (Mexican York Rite lodges),G1616,Escoceses (Mexican Scottish Rite lodges),Rival,1825-1828,Researched
-G1408,Rito Nacional Mexicano,G1770,Yorkinos (Mexican York Rite lodges),Founded to transcend feud,1825,Researched
-G1408,Rito Nacional Mexicano,G1616,Escoceses (Mexican Scottish Rite lodges),Founded to transcend feud,1825,Researched
-G1681,Logia Lautaro,G1349,Freemasonry (worldwide),Masonic-style political lodge,1812,Researched
-G1582,Anti-Masonic Party,G1349,Freemasonry (worldwide),Rival (opposition movement),1828,Researched
+G1747,Sons of Liberty,G1383,Lodge of St Andrew (Boston),"Shared leaders (Warren, Revere)",1765-1775,Researched
+G1771,Yorkinos (Mexican York Rite lodges),G1349,Freemasonry (worldwide),York Rite lodges chartered from New York,1825,Researched
+G1617,Escoceses (Mexican Scottish Rite lodges),G1349,Freemasonry (worldwide),Scottish Rite lodges,1813,Researched
+G1771,Yorkinos (Mexican York Rite lodges),G1617,Escoceses (Mexican Scottish Rite lodges),Rival,1825-1828,Researched
+G1408,Rito Nacional Mexicano,G1771,Yorkinos (Mexican York Rite lodges),Founded to transcend feud,1825,Researched
+G1408,Rito Nacional Mexicano,G1617,Escoceses (Mexican Scottish Rite lodges),Founded to transcend feud,1825,Researched
+G1682,Logia Lautaro,G1349,Freemasonry (worldwide),Masonic-style political lodge,1812,Researched
+G1583,Anti-Masonic Party,G1349,Freemasonry (worldwide),Rival (opposition movement),1828,Researched
 G1358,Grand Orient of Brazil,G1349,Freemasonry (worldwide),National grand body,1822,Researched
 G1360,Grand Orient of Spain,G1349,Freemasonry (worldwide),National grand body,1889,Researched
 G1357,Grand Orient Lusitano,G1349,Freemasonry (worldwide),National grand body,1802,Researched
 G1355,Grand National Mother Lodge 'The Three Globes',G1349,Freemasonry (worldwide),Prussian grand lodge,1740,Researched
 G1418,Swedish Order of Freemasons,G1349,Freemasonry (worldwide),National grand body (Swedish Rite),1760,Researched
-G1632,Grand Orient of Russia's Peoples,G1356,Grand Orient de France,Lodges first chartered from French Masonry,1906-1912,Researched
+G1633,Grand Orient of Russia's Peoples,G1356,Grand Orient de France,Lodges first chartered from French Masonry,1906-1912,Researched
 G1399,Prince Hall Freemasonry,G1421,United Grand Lodge of England,Warranted by its predecessor (African Lodge No. 459),1784,Researched
 G1369,Independent Order of Odd Fellows,G1370,Independent Order of Oddfellows Manchester Unity,"Chartered by, then split",1826-1843,Researched
 G1361,Grand United Order of Odd Fellows in America,G1369,Independent Order of Odd Fellows,Rival formed after IOOF refused Black lodges,1843,Researched
@@ -1014,9 +1014,9 @@ G1402,Rebekahs,G1369,Independent Order of Odd Fellows,Women's degree of,1851,Res
 G1345,Daughters of the Nile,G1415,Shriners International,Women's auxiliary,1913,Researched
 G1411,Royal Order of Jesters,G1415,Shriners International,Invitation-only Shriner body,1911,Researched
 G1367,Independent Order of Foresters,G1337,Ancient Order of Foresters,North American schism,1874,Researched
-G1366,Improved Order of Red Men,G1746,Sons of Liberty,Claimed descent,1834,Researched
+G1366,Improved Order of Red Men,G1747,Sons of Liberty,Claimed descent,1834,Researched
 G1376,Knights of Peter Claver,G1375,Knights of Columbus,Formed as Black Catholic counterpart,1909,Researched
-G1686,Molly Maguires,G1338,Ancient Order of Hibernians,Reported overlap (Pinkerton testimony),1870s,Researched
+G1687,Molly Maguires,G1338,Ancient Order of Hibernians,Reported overlap (Pinkerton testimony),1870s,Researched
 G1497,Fly Club,G1481,A.D. Club,Shared origin in Harvard Alpha Delta Phi chapter,1836,Researched
 G1524,Spee Club,G1517,Porcellian Club,Harvard final-club system (rival),1852,Researched
 G1489,Delphic Club,G1517,Porcellian Club,Harvard final-club system (rival),1900,Researched
@@ -1040,9 +1040,9 @@ G1397,Order of the Secret Monitor,G1335,Allied Masonic Degrees,Degree once claim
 G1421,United Grand Lodge of England,G1340,Antient Grand Lodge of England,Merger of Antients and Moderns,1813,Researched
 G1340,Antient Grand Lodge of England,G1353,Grand Lodge of Ireland,Founded largely by Irish Masons,1751,Researched
 G1365,Improved Benevolent and Protective Order of Elks of the World,G1343,Benevolent and Protective Order of Elks,Formed after exclusion; copied ritual,1898,Researched
-G1665,Katipunan,G1349,Freemasonry (worldwide),Founders were Masons; borrowed initiation rites,1892,Researched
-G1711,Philiki Etaireia,G1349,Freemasonry (worldwide),Modeled on Masonic grades and secrecy,1814,Researched
-G1611,Decembrist societies (Union of Salvation),G1349,Freemasonry (worldwide),Members came from lodges,1816,Researched
+G1666,Katipunan,G1349,Freemasonry (worldwide),Founders were Masons; borrowed initiation rites,1892,Researched
+G1712,Philiki Etaireia,G1349,Freemasonry (worldwide),Modeled on Masonic grades and secrecy,1814,Researched
+G1612,Decembrist societies (Union of Salvation),G1349,Freemasonry (worldwide),Members came from lodges,1816,Researched
 G1394,Order of the Amaranth,G1396,Order of the Eastern Star,Shared founder (Rob Morris),1873,Researched
 G1422,White Shrine of Jerusalem,G1396,Order of the Eastern Star,Requires OES membership,1894,Researched
 G1374,Job's Daughters International,G1396,Order of the Eastern Star,Founded by OES member,1920,Researched
@@ -1062,101 +1062,103 @@ G1234,Germanenorden,G1266,Ordo Novi Templi,Drew on Lanz's Ariosophy,1912,Researc
 G1257,Order of the Catholic Rose-Croix (Peladan),G1271,Ordre Kabbalistique de la Rose-Croix,Schism ('War of the Roses'),1890,Researched
 G1400,Prince Hall Order of the Eastern Star,G1396,Order of the Eastern Star,Adopted Rob Morris's degrees,1874,Researched
 G1400,Prince Hall Order of the Eastern Star,G1399,Prince Hall Freemasonry,Adoptive order of,1874,Researched
-G1898,Free Society of Teutonia,G1699,Nazi Party (NSDAP),Early US support society of,1924,Researched
-G1899,Friends of New Germany,G1898,Free Society of Teutonia,Absorbed Teutonia cells,1933,Researched
-G1899,Friends of New Germany,G1699,Nazi Party (NSDAP),Founded on authority from Rudolf Hess,1933,Researched
-G1900,German American Bund,G1899,Friends of New Germany,Successor (renamed at Buffalo convention),1936,Researched
-G0119,German-American Settlement League (Camp Siegfried),G1900,German American Bund,Camp holding company of,1935,Researched
-G1379,Kyffhäuserbund (German-American veterans' league),G1900,German American Bund,Allied German-national group (Dies committee),1937,Researched
-G1888,Christian Front (United States),G1697,National Union for Social Justice,Grew out of Coughlin's following,1938,Researched
-G1890,Christian Mobilizers,G1888,Christian Front (United States),Splinter (Joe McWilliams),1939,Researched
-G1578,America First Committee,G1900,German American Bund,Bund newspaper told members to join (May 1941),1941,Researched
-G1578,America First Committee,G1697,National Union for Social Justice,Coughlin urged his listeners to join,1940,Researched
-G1578,America First Committee,G1938,Silver Legion of America (Silver Shirts),Endorsed by,1941,Researched
-G1666,Khaki Shirts of America,G1693,National Fascist Party (Italy),Modelled on Blackshirt march politics,1932,Researched
-G1891,Christian Nationalist Crusade,G1938,Silver Legion of America (Silver Shirts),Founder had been a member (Gerald L. K. Smith),1947,Researched
-G1893,Columbians (Atlanta),G1748,Sturmabteilung (SA),Uniforms and drills modelled on the Brownshirts,1946,Researched
-G1924,National States' Rights Party,G1915,Ku Klux Klan (second Klan),Co-founder had been a Klan organiser (J. B. Stoner),1958,Researched
-G1921,National Renaissance Party,G1699,Nazi Party (NSDAP),Self-styled heir of,1949,Researched
-G1921,National Renaissance Party,G1897,European Liberation Front (Yockey),Allied (Yockey circle),1950s,Researched
-G1897,European Liberation Front (Yockey),G1756,Union Movement,Founder broke with Mosley's movement,1949,Researched
-G1917,Liberty Lobby,G1897,European Liberation Front (Yockey),Reported influence (Carto republished Imperium),1962,Researched
-G1907,Institute for Historical Review,G1897,European Liberation Front (Yockey),Reported influence (built on Yockey's Holocaust denial),1978,Researched
-G1622,Fascist League of North America,G1693,National Fascist Party (Italy),US branch of the Fasci abroad,1925,Researched
-G1655,Italian Social Movement (MSI),G1693,National Fascist Party (Italy),Successor (Salò veterans),1946,Researched
-G1706,Ordine Nuovo,G1655,Italian Social Movement (MSI),Schism (Pino Rauti),1956,Researched
-G1604,British Union of Fascists,G1693,National Fascist Party (Italy),Modelled on; subsidised by Mussolini,1932,Researched
-G1756,Union Movement,G1604,British Union of Fascists,Successor (Mosley),1948,Researched
-G1906,Imperial Fascist League,G1604,British Union of Fascists,Rival (racial-nationalist right),1932,Researched
-G1466,Right Club,G1604,British Union of Fascists,Overlapping membership,1939,Researched
+G1566,Palladian Rite (Taxil hoax),G1414,Scottish Rite (Southern Jurisdiction),Hoax falsely attributed to its leader (Pike),1891-1897,Researched
+G1566,Palladian Rite (Taxil hoax),G0589,Catholic Church,Hoax promoted in Catholic anti-Masonic press,1885-1897,Researched
+G1899,Free Society of Teutonia,G1700,Nazi Party (NSDAP),Early US support society of,1924,Researched
+G1900,Friends of New Germany,G1899,Free Society of Teutonia,Absorbed Teutonia cells,1933,Researched
+G1900,Friends of New Germany,G1700,Nazi Party (NSDAP),Founded on authority from Rudolf Hess,1933,Researched
+G1901,German American Bund,G1900,Friends of New Germany,Successor (renamed at Buffalo convention),1936,Researched
+G0119,German-American Settlement League (Camp Siegfried),G1901,German American Bund,Camp holding company of,1935,Researched
+G1379,Kyffhäuserbund (German-American veterans' league),G1901,German American Bund,Allied German-national group (Dies committee),1937,Researched
+G1889,Christian Front (United States),G1698,National Union for Social Justice,Grew out of Coughlin's following,1938,Researched
+G1891,Christian Mobilizers,G1889,Christian Front (United States),Splinter (Joe McWilliams),1939,Researched
+G1579,America First Committee,G1901,German American Bund,Bund newspaper told members to join (May 1941),1941,Researched
+G1579,America First Committee,G1698,National Union for Social Justice,Coughlin urged his listeners to join,1940,Researched
+G1579,America First Committee,G1939,Silver Legion of America (Silver Shirts),Endorsed by,1941,Researched
+G1667,Khaki Shirts of America,G1694,National Fascist Party (Italy),Modelled on Blackshirt march politics,1932,Researched
+G1892,Christian Nationalist Crusade,G1939,Silver Legion of America (Silver Shirts),Founder had been a member (Gerald L. K. Smith),1947,Researched
+G1894,Columbians (Atlanta),G1749,Sturmabteilung (SA),Uniforms and drills modelled on the Brownshirts,1946,Researched
+G1925,National States' Rights Party,G1916,Ku Klux Klan (second Klan),Co-founder had been a Klan organiser (J. B. Stoner),1958,Researched
+G1922,National Renaissance Party,G1700,Nazi Party (NSDAP),Self-styled heir of,1949,Researched
+G1922,National Renaissance Party,G1898,European Liberation Front (Yockey),Allied (Yockey circle),1950s,Researched
+G1898,European Liberation Front (Yockey),G1757,Union Movement,Founder broke with Mosley's movement,1949,Researched
+G1918,Liberty Lobby,G1898,European Liberation Front (Yockey),Reported influence (Carto republished Imperium),1962,Researched
+G1908,Institute for Historical Review,G1898,European Liberation Front (Yockey),Reported influence (built on Yockey's Holocaust denial),1978,Researched
+G1623,Fascist League of North America,G1694,National Fascist Party (Italy),US branch of the Fasci abroad,1925,Researched
+G1656,Italian Social Movement (MSI),G1694,National Fascist Party (Italy),Successor (Salò veterans),1946,Researched
+G1707,Ordine Nuovo,G1656,Italian Social Movement (MSI),Schism (Pino Rauti),1956,Researched
+G1605,British Union of Fascists,G1694,National Fascist Party (Italy),Modelled on; subsidised by Mussolini,1932,Researched
+G1757,Union Movement,G1605,British Union of Fascists,Successor (Mosley),1948,Researched
+G1907,Imperial Fascist League,G1605,British Union of Fascists,Rival (racial-nationalist right),1932,Researched
+G1466,Right Club,G1605,British Union of Fascists,Overlapping membership,1939,Researched
 G0144,The Link (UK),G0098,Anglo-German Fellowship,Parallel pro-German society,1937,Researched
 G0098,Anglo-German Fellowship,G0105,Cliveden Set,Overlapping appeasement milieu,1935,Researched
-G1927,Northern League (racialist),G1768,World Anti-Communist League,Founder later chaired (Roger Pearson),1978,Researched
-G1823,Blueshirts (Ireland),G1693,National Fascist Party (Italy),"Reported influence (corporatism, shirt uniform)",1933,Researched
-G1836,Gold Shirts (Revolutionary Mexicanist Action),G1699,Nazi Party (NSDAP),Reported influence,1933,Researched
-G1696,National Socialist Movement of Chile (Nacis),G1699,Nazi Party (NSDAP),Modelled on,1932,Researched
-G1749,Sudeten German Party,G1699,Nazi Party (NSDAP),Merged into (5 November 1938),1938,Researched
-G1702,NSDAP/AO (Nazi Party Foreign Organization),G1699,Nazi Party (NSDAP),Foreign organisation of,1933,Researched
-G1765,Volksdeutsche Mittelstelle (VoMi),G1731,Schutzstaffel (SS),SS agency (Werner Lorenz),1937,Researched
-G1764,Volksbund für das Deutschtum im Ausland (VDA),G1765,Volksdeutsche Mittelstelle (VoMi),Subordinated to,1938,Researched
-G0153,Deutsches Ausland-Institut (DAI),G1765,Volksdeutsche Mittelstelle (VoMi),Subordinated to,1938,Researched
-G1613,Deutscher Bund Canada,G1899,Friends of New Germany,Canadian branch of,1934,Researched
-G1613,Deutscher Bund Canada,G1702,NSDAP/AO (Nazi Party Foreign Organization),Took instructions from,1934,Researched
-G1698,National Unity Party of Canada (Arcand),G1699,Nazi Party (NSDAP),Modelled on (swastika emblem),1934,Researched
-G1902,Greyshirts (South African Gentile National Socialist Movement),G1699,Nazi Party (NSDAP),Modelled on,1933,Researched
-G1868,Ossewabrandwag,G1573,Afrikaner Broederbond,Overlapping leadership (Vorster),1940s,Researched
-G1695,National Socialist Movement in the Netherlands (NSB),G1699,Nazi Party (NSDAP),Collaborationist partner of,1940,Researched
-G1691,Nasjonal Samling,G1699,Nazi Party (NSDAP),Collaborationist partner of,1940,Researched
-G1763,Vlaamsch Nationaal Verbond (VNV),G1726,Rexism (Rexist Party),Rival collaborationist party,1940,Researched
-G1763,Vlaamsch Nationaal Verbond (VNV),G1699,Nazi Party (NSDAP),Collaborationist partner of,1940,Researched
-G1694,National Front (Switzerland),G1699,Nazi Party (NSDAP),Modelled on; took Propaganda Ministry money,1933,Researched
-G1710,Patriotic People's Movement (IKL),G1676,Lapua Movement,Successor,1932,Researched
-G1728,Russian Fascist Party (Harbin),G1884,Black Hundreds,Drew on its monarchist antisemitism,1931,Researched
-G1577,All-Russian Fascist Organization (Vonsiatsky),G1728,Russian Fascist Party (Harbin),"Merged 1934, split 1935",1934,Researched
-G1577,All-Russian Fascist Organization (Vonsiatsky),G1900,German American Bund,Conspired with Bund leaders (1941-42),1941,Researched
-G1841,Hlinka Guard,G1731,Schutzstaffel (SS),Advised and modelled on,1940,Researched
-G1844,Hungarian Veterans' Association (MHBK),G1587,Arrow Cross Party,Led by officers of the wartime regime,1947,Researched
-G1844,Hungarian Veterans' Association (MHBK),G1443,Gehlen Organization,Worked with,1950s,Researched
-G1640,Hitler Youth,G1699,Nazi Party (NSDAP),Youth organisation of,1926,Researched
-G1640,Hitler Youth,G0092,Wandervogel,Absorbed the Bündische youth movement,1933,Researched
-G1950,Wiking-Jugend,G1640,Hitler Youth,Postwar imitation of,1952,Researched
+G1928,Northern League (racialist),G1769,World Anti-Communist League,Founder later chaired (Roger Pearson),1978,Researched
+G1824,Blueshirts (Ireland),G1694,National Fascist Party (Italy),"Reported influence (corporatism, shirt uniform)",1933,Researched
+G1837,Gold Shirts (Revolutionary Mexicanist Action),G1700,Nazi Party (NSDAP),Reported influence,1933,Researched
+G1697,National Socialist Movement of Chile (Nacis),G1700,Nazi Party (NSDAP),Modelled on,1932,Researched
+G1750,Sudeten German Party,G1700,Nazi Party (NSDAP),Merged into (5 November 1938),1938,Researched
+G1703,NSDAP/AO (Nazi Party Foreign Organization),G1700,Nazi Party (NSDAP),Foreign organisation of,1933,Researched
+G1766,Volksdeutsche Mittelstelle (VoMi),G1732,Schutzstaffel (SS),SS agency (Werner Lorenz),1937,Researched
+G1765,Volksbund für das Deutschtum im Ausland (VDA),G1766,Volksdeutsche Mittelstelle (VoMi),Subordinated to,1938,Researched
+G0153,Deutsches Ausland-Institut (DAI),G1766,Volksdeutsche Mittelstelle (VoMi),Subordinated to,1938,Researched
+G1614,Deutscher Bund Canada,G1900,Friends of New Germany,Canadian branch of,1934,Researched
+G1614,Deutscher Bund Canada,G1703,NSDAP/AO (Nazi Party Foreign Organization),Took instructions from,1934,Researched
+G1699,National Unity Party of Canada (Arcand),G1700,Nazi Party (NSDAP),Modelled on (swastika emblem),1934,Researched
+G1903,Greyshirts (South African Gentile National Socialist Movement),G1700,Nazi Party (NSDAP),Modelled on,1933,Researched
+G1869,Ossewabrandwag,G1574,Afrikaner Broederbond,Overlapping leadership (Vorster),1940s,Researched
+G1696,National Socialist Movement in the Netherlands (NSB),G1700,Nazi Party (NSDAP),Collaborationist partner of,1940,Researched
+G1692,Nasjonal Samling,G1700,Nazi Party (NSDAP),Collaborationist partner of,1940,Researched
+G1764,Vlaamsch Nationaal Verbond (VNV),G1727,Rexism (Rexist Party),Rival collaborationist party,1940,Researched
+G1764,Vlaamsch Nationaal Verbond (VNV),G1700,Nazi Party (NSDAP),Collaborationist partner of,1940,Researched
+G1695,National Front (Switzerland),G1700,Nazi Party (NSDAP),Modelled on; took Propaganda Ministry money,1933,Researched
+G1711,Patriotic People's Movement (IKL),G1677,Lapua Movement,Successor,1932,Researched
+G1729,Russian Fascist Party (Harbin),G1885,Black Hundreds,Drew on its monarchist antisemitism,1931,Researched
+G1578,All-Russian Fascist Organization (Vonsiatsky),G1729,Russian Fascist Party (Harbin),"Merged 1934, split 1935",1934,Researched
+G1578,All-Russian Fascist Organization (Vonsiatsky),G1901,German American Bund,Conspired with Bund leaders (1941-42),1941,Researched
+G1842,Hlinka Guard,G1732,Schutzstaffel (SS),Advised and modelled on,1940,Researched
+G1845,Hungarian Veterans' Association (MHBK),G1588,Arrow Cross Party,Led by officers of the wartime regime,1947,Researched
+G1845,Hungarian Veterans' Association (MHBK),G1443,Gehlen Organization,Worked with,1950s,Researched
+G1641,Hitler Youth,G1700,Nazi Party (NSDAP),Youth organisation of,1926,Researched
+G1641,Hitler Youth,G0092,Wandervogel,Absorbed the Bündische youth movement,1933,Researched
+G1951,Wiking-Jugend,G1641,Hitler Youth,Postwar imitation of,1952,Researched
 G0040,Artaman League,G0092,Wandervogel,Grew out of the völkisch youth movement,1924,Researched
-G1731,Schutzstaffel (SS),G0040,Artaman League,"Leaders came from (Himmler, Darré, Höss)",1929,Researched
-G1462,Organisation Consul,G1834,Freikorps,Grew out of the Ehrhardt Brigade,1920,Researched
-G1748,Sturmabteilung (SA),G1834,Freikorps,Recruited cadres from,1921,Researched
-G1831,Der Stahlhelm,G1748,Sturmabteilung (SA),Absorbed into,1934,Researched
-G1896,Deutschvölkischer Schutz- und Trutzbund,G1709,Pan-German League,Founded on initiative of,1919,Researched
-G1896,Deutschvölkischer Schutz- und Trutzbund,G1934,Reichshammerbund,Absorbed its leading members,1919,Researched
-G1934,Reichshammerbund,G1234,Germanenorden,Parallel organisation (Fritsch milieu),1912,Researched
-G1699,Nazi Party (NSDAP),G1896,Deutschvölkischer Schutz- und Trutzbund,"Drew members from (Streicher, Eckart, Feder)",1922,Researched
-G0084,Tannenbergbund,G1699,Nazi Party (NSDAP),Rival after Ludendorff's break with Hitler,1929,Researched
+G1732,Schutzstaffel (SS),G0040,Artaman League,"Leaders came from (Himmler, Darré, Höss)",1929,Researched
+G1462,Organisation Consul,G1835,Freikorps,Grew out of the Ehrhardt Brigade,1920,Researched
+G1749,Sturmabteilung (SA),G1835,Freikorps,Recruited cadres from,1921,Researched
+G1832,Der Stahlhelm,G1749,Sturmabteilung (SA),Absorbed into,1934,Researched
+G1897,Deutschvölkischer Schutz- und Trutzbund,G1710,Pan-German League,Founded on initiative of,1919,Researched
+G1897,Deutschvölkischer Schutz- und Trutzbund,G1935,Reichshammerbund,Absorbed its leading members,1919,Researched
+G1935,Reichshammerbund,G1234,Germanenorden,Parallel organisation (Fritsch milieu),1912,Researched
+G1700,Nazi Party (NSDAP),G1897,Deutschvölkischer Schutz- und Trutzbund,"Drew members from (Streicher, Eckart, Feder)",1922,Researched
+G0084,Tannenbergbund,G1700,Nazi Party (NSDAP),Rival after Ludendorff's break with Hitler,1929,Researched
 G0339,Bund für Gotterkenntnis (Ludendorffers),G0084,Tannenbergbund,Successor,1937,Researched
 G0365,German Faith Movement,G0059,German Christians (Deutsche Christen),Rival völkisch religious project,1933,Researched
-G1941,Stille Hilfe,G1731,Schutzstaffel (SS),Aid network for former members,1951,Researched
-G1638,HIAG (Waffen-SS veterans' association),G1731,Schutzstaffel (SS),Veterans' lobby of the Waffen-SS,1951,Researched
-G1458,ODESSA (alleged SS escape network),G1731,Schutzstaffel (SS),Alleged escape network of former members,1946,Researched
+G1942,Stille Hilfe,G1732,Schutzstaffel (SS),Aid network for former members,1951,Researched
+G1639,HIAG (Waffen-SS veterans' association),G1732,Schutzstaffel (SS),Veterans' lobby of the Waffen-SS,1951,Researched
+G1458,ODESSA (alleged SS escape network),G1732,Schutzstaffel (SS),Alleged escape network of former members,1946,Researched
 G1476,Vatican ratlines (Hudal and Draganović networks),G0589,Catholic Church,Clerical networks within,1945,Researched
-G1476,Vatican ratlines (Hudal and Draganović networks),G1760,Ustaše,Smuggled members abroad,1945,Researched
-G1456,Naumann Circle,G1699,Nazi Party (NSDAP),Former officials regrouped,1950,Researched
-G1743,Socialist Reich Party,G1699,Nazi Party (NSDAP),Successor (Constitutional Court finding),1949,Researched
-G1618,European Social Movement (Malmö movement),G1655,Italian Social Movement (MSI),Co-founded with MSI participation,1951,Researched
-G1925,New European Order (Nouvel Ordre Européen),G1618,European Social Movement (Malmö movement),Schism (radical split),1951,Researched
-G1825,Bund Deutscher Jugend and Technischer Dienst (LCPROWL),G1704,Operation Gladio (stay-behind networks),Stay-behind unit in the same NATO-era scheme,1951,Researched
+G1476,Vatican ratlines (Hudal and Draganović networks),G1761,Ustaše,Smuggled members abroad,1945,Researched
+G1456,Naumann Circle,G1700,Nazi Party (NSDAP),Former officials regrouped,1950,Researched
+G1744,Socialist Reich Party,G1700,Nazi Party (NSDAP),Successor (Constitutional Court finding),1949,Researched
+G1619,European Social Movement (Malmö movement),G1656,Italian Social Movement (MSI),Co-founded with MSI participation,1951,Researched
+G1926,New European Order (Nouvel Ordre Européen),G1619,European Social Movement (Malmö movement),Schism (radical split),1951,Researched
+G1826,Bund Deutscher Jugend and Technischer Dienst (LCPROWL),G1705,Operation Gladio (stay-behind networks),Stay-behind unit in the same NATO-era scheme,1951,Researched
 G0231,Volksbund für Frieden und Freiheit,G0196,Anti-Komintern,Founded by its former head (Taubert),1950,Researched
 G1449,Interdoc (International Documentation and Information Centre),G0231,Volksbund für Frieden und Freiheit,Reported precursor network (Taubert),1950s,Researched
-G0196,Anti-Komintern,G1699,Nazi Party (NSDAP),Propaganda Ministry front,1933,Researched
-G0233,"Welt-Dienst (World Service, Erfurt)",G1699,Nazi Party (NSDAP),Party-controlled and financed propaganda service,1933,Researched
-G0202,Deutscher Fichte-Bund,G1699,Nazi Party (NSDAP),Propaganda auxiliary of,1933,Researched
-G0156,Ibero-American Institute (Berlin),G1699,Nazi Party (NSDAP),Put at the regime's service (Faupel),1934,Researched
-G0203,German Library of Information,G1699,Nazi Party (NSDAP),Reich-funded propaganda office,1930s,Researched
-G0228,Transocean News Service,G1699,Nazi Party (NSDAP),State-subsidised agency of the regime,1933,Researched
+G0196,Anti-Komintern,G1700,Nazi Party (NSDAP),Propaganda Ministry front,1933,Researched
+G0233,"Welt-Dienst (World Service, Erfurt)",G1700,Nazi Party (NSDAP),Party-controlled and financed propaganda service,1933,Researched
+G0202,Deutscher Fichte-Bund,G1700,Nazi Party (NSDAP),Propaganda auxiliary of,1933,Researched
+G0156,Ibero-American Institute (Berlin),G1700,Nazi Party (NSDAP),Put at the regime's service (Faupel),1934,Researched
+G0203,German Library of Information,G1700,Nazi Party (NSDAP),Reich-funded propaganda office,1930s,Researched
+G0228,Transocean News Service,G1700,Nazi Party (NSDAP),State-subsidised agency of the regime,1933,Researched
 G0195,American Fellowship Forum,G0203,German Library of Information,Parallel German propaganda front (Dies committee),1939,Researched
-G1438,Duquesne Spy Ring,G1900,German American Bund,Included former Bund officials,1939,Researched
-G0430,Soulcraft (Pelley),G1938,Silver Legion of America (Silver Shirts),Founder's postwar successor movement,1950,Researched
+G1438,Duquesne Spy Ring,G1901,German American Bund,Included former Bund officials,1939,Researched
+G0430,Soulcraft (Pelley),G1939,Silver Legion of America (Silver Shirts),Founder's postwar successor movement,1950,Researched
 G1251,Monastery of the Seven Rays,G0430,Soulcraft (Pelley),Founder had worked with Pelley (George Hunt Williamson),1950s,Researched
-G1885,Black Legion,G1915,Ku Klux Klan (second Klan),Offshoot,1925,Researched
-G1938,Silver Legion of America (Silver Shirts),G1748,Sturmabteilung (SA),Modelled on,1933,Researched
-G1888,Christian Front (United States),G1731,Schutzstaffel (SS),Boston branch cultivated by an SS officer-consul,1940,Researched
+G1886,Black Legion,G1916,Ku Klux Klan (second Klan),Offshoot,1925,Researched
+G1939,Silver Legion of America (Silver Shirts),G1749,Sturmabteilung (SA),Modelled on,1933,Researched
+G1889,Christian Front (United States),G1732,Schutzstaffel (SS),Boston branch cultivated by an SS officer-consul,1940,Researched
 G0250,Projects Bluebird and Artichoke (CIA),G0249,Project MKUltra (CIA),Absorbed into (1953),1953,Researched
 G0179,"Allan Memorial Institute (McGill, Ewen Cameron)",G0249,Project MKUltra (CIA),Funded by (Subproject 68),late 1950s,Researched
 G0186,Human Ecology Fund (Society for the Investigation of Human Ecology),G0249,Project MKUltra (CIA),Front for,1955–1965,Researched
@@ -1171,21 +1173,21 @@ G0236,Fort Detrick (Camp Detrick),G0249,Project MKUltra (CIA),Scientist was dose
 G0244,Operation Whitecoat,G0236,Fort Detrick (Camp Detrick),Program of,1954–1973,Researched
 G0244,Operation Whitecoat,G0771,Seventh-day Adventist Church,Volunteers drawn from (non-combatant Adventist medics),1954–1973,Researched
 G1323,Round Table Foundation (Puharich's Glen Cove laboratory),G0235,Edgewood Arsenal human experiments,Founder served at (Army Chemical Center),1953–1955,Researched
-G0243,Operation Paperclip,G1699,Nazi Party (NSDAP),Recruited former members (about half of early specialists),1945–1950s,Researched
+G0243,Operation Paperclip,G1700,Nazi Party (NSDAP),Recruited former members (about half of early specialists),1945–1950s,Researched
 G0246,Porton Down,G0235,Edgewood Arsenal human experiments,Counterpart (UK and US chemical human-trial programs),1950s,Researched
 G0155,Hudson Institute,G0166,RAND Corporation,Founder had been a member (Herman Kahn),1961,Researched
 G0155,Hudson Institute,G0106,Club of Rome,Rival (Kahn's rebuttal of The Limits to Growth),1976,Researched
 G0166,RAND Corporation,G0054,Effective altruism,Funded by EA philanthropy (Open Philanthropy grants),2023,Researched
 G0126,JASON advisory group,G0158,Institute for Defense Analyses,Worked through (studies for ARPA),1960s,Researched
 G0126,JASON advisory group,G0165,MITRE Corporation,Managed under contract by,to 2019,Researched
-G1766,Weather Underground,G0158,Institute for Defense Analyses,Founders' campaign target (Columbia 1968),1968,Researched
+G1767,Weather Underground,G0158,Institute for Defense Analyses,Founders' campaign target (Columbia 1968),1968,Researched
 G0133,Mont Pelerin Society,G0154,Hoover Institution,Records held at,1938–2022 records,Researched
 G0062,Heritage Foundation,G0133,Mont Pelerin Society,President also led the Society (Edwin Feulner),1978–1998,Researched
 G0184,Geschickter Fund for Medical Research,G0249,Project MKUltra (CIA),Front for (Subproject 35),1954,Researched
 G0186,Human Ecology Fund (Society for the Investigation of Human Ecology),G0184,Geschickter Fund for Medical Research,Sister conduit; moved into Geschickter's building,1965,Researched
 G0188,Josiah Macy Jr. Foundation conferences (cybernetics and consciousness),G0249,Project MKUltra (CIA),Briefly served as cut-out for CIA LSD funds,1950s,Researched
 G0219,Radio Free Europe/Radio Liberty,G0154,Hoover Institution,Corporate archive held at (acquired 2000),2000,Researched
-G1687,Muslim Brotherhood,G0219,Radio Free Europe/Radio Liberty,Reported rival courtship of Munich Muslim émigrés (contested),1950s,Researched
+G1688,Muslim Brotherhood,G0219,Radio Free Europe/Radio Liberty,Reported rival courtship of Munich Muslim émigrés (contested),1950s,Researched
 G0162,Institute for the Study of Conflict,G0118,Forum World Features,Successor,1970,Researched
 G0130,Le Cercle,G0162,Institute for the Study of Conflict,Shared leader (Brian Crozier),1971–1985,Researched
 G0118,Forum World Features,G0204,Information Research Department (UK Foreign Office),Head was a former IRD official (Crozier),1966,Researched
@@ -1208,62 +1210,62 @@ G0099,Asia Foundation (Committee for a Free Asia),G0219,Radio Free Europe/Radio 
 G0218,Psy-Group,G0199,Cambridge Analytica,Partnership memorandum (government contracts),2016,Researched
 G0150,Australian Institute of International Affairs,G0104,Chatham House (Royal Institute of International Affairs),Offshoot of,1924,Researched
 G0160,Institute for the Future,G0166,RAND Corporation,Spin-off (founders from RAND),1968,Researched
-G0219,Radio Free Europe/Radio Liberty,G1692,National Committee for a Free Europe,Broadcasting arm of,1949–1971,Researched
+G0219,Radio Free Europe/Radio Liberty,G1693,National Committee for a Free Europe,Broadcasting arm of,1949–1971,Researched
 G0236,Fort Detrick (Camp Detrick),G0771,Seventh-day Adventist Church,Hosted Adventist volunteer test subjects (Operation Whitecoat),1954–1973,Researched
-G0208,KGB Service A (active measures),G1914,Ku Klux Klan (modern factions),Impersonated in forged letters,1984,Researched
+G0208,KGB Service A (active measures),G1915,Ku Klux Klan (modern factions),Impersonated in forged letters,1984,Researched
 G0226,Sputnik (Rossiya Segodnya),G0222,RT (Russia Today),Sister state outlet (shared editor Simonyan),2013,Researched
-G0245,Peenemünde Army Research Center,G1699,Nazi Party (NSDAP),Weapons program of the Nazi state,1937,Researched
-G0189,"Kaiser Wilhelm Institute of Anthropology, Human Heredity, and Eugenics",G1699,Nazi Party (NSDAP),Supplied race science to,1933,Researched
+G0245,Peenemünde Army Research Center,G1700,Nazi Party (NSDAP),Weapons program of the Nazi state,1937,Researched
+G0189,"Kaiser Wilhelm Institute of Anthropology, Human Heredity, and Eugenics",G1700,Nazi Party (NSDAP),Supplied race science to,1933,Researched
 G0161,Institute for the Study and Elimination of Jewish Influence on German Church Life,G0680,Lutheranism,Founded by Protestant regional churches,1939,Researched
-G0161,Institute for the Study and Elimination of Jewish Influence on German Church Life,G1699,Nazi Party (NSDAP),Ideological ally of,1939,Researched
-G0167,Reichsleiter Rosenberg Taskforce (ERR),G1699,Nazi Party (NSDAP),Agency of Rosenberg's party office,1940,Researched
+G0161,Institute for the Study and Elimination of Jewish Influence on German Church Life,G1700,Nazi Party (NSDAP),Ideological ally of,1939,Researched
+G0167,Reichsleiter Rosenberg Taskforce (ERR),G1700,Nazi Party (NSDAP),Agency of Rosenberg's party office,1940,Researched
 G0167,Reichsleiter Rosenberg Taskforce (ERR),G1349,Freemasonry (worldwide),Looted lodge archives of,1940,Researched
 G0213,Nachrichtenstelle für den Orient (Intelligence Bureau for the East),G1472,Special Organization (Teşkilât-ı Mahsusa),Wartime propaganda partner,1914,Researched
-G0213,Nachrichtenstelle für den Orient (Intelligence Bureau for the East),G1631,Ghadar Party,Worked with Indian revolutionaries (Hindu-German Conspiracy),1914,Researched
-G1472,Special Organization (Teşkilât-ı Mahsusa),G1607,Committee of Union and Progress (Young Turks),Secret paramilitary arm of,1913,Researched
+G0213,Nachrichtenstelle für den Orient (Intelligence Bureau for the East),G1632,Ghadar Party,Worked with Indian revolutionaries (Hindu-German Conspiracy),1914,Researched
+G1472,Special Organization (Teşkilât-ı Mahsusa),G1608,Committee of Union and Progress (Young Turks),Secret paramilitary arm of,1913,Researched
 G0227,Stasi HV A Department X (disinformation),G0208,KGB Service A (active measures),Partner service in joint operations,1960s,Researched
 G0191,Stasi Law School (Juristische Hochschule Potsdam),G0227,Stasi HV A Department X (disinformation),Sister body of the Ministry for State Security,1960s,Researched
 G0193,610 Office,G0360,Falun Gong,Created to eradicate,1999,Researched
 G0200,China Anti-Cult Association,G0193,610 Office,Public arm of the anti-xie jiao campaign,2001,Researched
 G0360,Falun Gong,G0180,China Qigong Science Research Society,Registered as a branch of (1993–1996),1993,Researched
-G1606,China Zhi Gong Party,G1436,Chee Kung Tong (Chinese Freemasons),Grew out of,1925,Researched
-G1606,China Zhi Gong Party,G0229,United Front Work Department,Minor party supervised by,1949,Researched
+G1607,China Zhi Gong Party,G1436,Chee Kung Tong (Chinese Freemasons),Grew out of,1925,Researched
+G1607,China Zhi Gong Party,G0229,United Front Work Department,Minor party supervised by,1949,Researched
 G0239,Institute 507 psi research (Institute of Space Medico-Engineering),G1330,Stargate Project,Monitored as a foreign counterpart by,1984,Researched
 G0239,Institute 507 psi research (Institute of Space Medico-Engineering),G0180,China Qigong Science Research Society,Shared 'exceptional functions' research milieu,1985,Researched
-G1778,14K Triad,G0229,United Front Work Department,Leader co-opted into the CPPCC,2018,Researched
-G0192,Tōa Dōbunkai and Tōa Dōbun Shoin,G1597,Black Dragon Society (Kokuryūkai),Shared members (Uchida Ryōhei of the Tōakai),1898,Researched
+G1779,14K Triad,G0229,United Front Work Department,Leader co-opted into the CPPCC,2018,Researched
+G0192,Tōa Dōbunkai and Tōa Dōbun Shoin,G1598,Black Dragon Society (Kokuryūkai),Shared members (Uchida Ryōhei of the Tōakai),1898,Researched
 G0171,Shōwa Kenkyūkai (Shōwa Research Association),G0173,South Manchuria Railway Research Department,Shared staff (Ozaki Hotsumi),1939,Researched
 G0211,Ministry of Doctrine (Kyōbushō) and the Great Promulgation Campaign,G0792,State Shinto,Early instrument of,1872,Researched
 G0663,Jōdo Shinshū (Shin Buddhism),G0211,Ministry of Doctrine (Kyōbushō) and the Great Promulgation Campaign,Withdrew from and helped end,1875,Researched
-G1479,Yūzonsha,G1730,Sakurakai (Cherry Blossom Society),"Members plotted with (March Incident, 1931)",1931,Researched
-G1479,Yūzonsha,G1597,Black Dragon Society (Kokuryūkai),Overlapping pan-Asianist activists (Kita Ikki),1919,Researched
-G0446,Unification Church (Family Federation),G1768,World Anti-Communist League,Affiliated groups took part in,1970s,Researched
-G0090,Vivekananda Kendra,G1719,Rashtriya Swayamsevak Sangh (RSS),Founded by RSS leader Eknath Ranade,1972,Researched
+G1479,Yūzonsha,G1731,Sakurakai (Cherry Blossom Society),"Members plotted with (March Incident, 1931)",1931,Researched
+G1479,Yūzonsha,G1598,Black Dragon Society (Kokuryūkai),Overlapping pan-Asianist activists (Kita Ikki),1919,Researched
+G0446,Unification Church (Family Federation),G1769,World Anti-Communist League,Affiliated groups took part in,1970s,Researched
+G0090,Vivekananda Kendra,G1720,Rashtriya Swayamsevak Sangh (RSS),Founded by RSS leader Eknath Ranade,1972,Researched
 G0176,Vivekananda International Foundation,G0090,Vivekananda Kendra,Founded by,2009,Researched
-G0157,India Foundation,G1719,Rashtriya Swayamsevak Sangh (RSS),Run by RSS leader Ram Madhav,2009,Researched
+G0157,India Foundation,G1720,Rashtriya Swayamsevak Sangh (RSS),Run by RSS leader Ram Madhav,2009,Researched
 G0182,Darul Uloom Haqqania,G0611,Deobandi movement,Deobandi seminary,1947,Researched
-G1874,Taliban,G0182,Darul Uloom Haqqania,Leaders educated at,1980s,Researched
+G1875,Taliban,G0182,Darul Uloom Haqqania,Leaders educated at,1980s,Researched
 G0178,Al-Mustafa International University,G0813,Twelver Shia Islam,Clerical seminary network of,2007,Researched
 G0704,Neturei Karta,G0159,Institute for Political and International Studies (IPIS),Members attended its 2006 conference,2006,Researched
-G1914,Ku Klux Klan (modern factions),G0159,Institute for Political and International Studies (IPIS),Former leader David Duke attended its 2006 conference,2006,Researched
+G1915,Ku Klux Klan (modern factions),G0159,Institute for Political and International Studies (IPIS),Former leader David Duke attended its 2006 conference,2006,Researched
 G0333,Bahá'í Faith,G0206,Islamic Republic of Iran Broadcasting (IRIB),Targeted by propaganda of,2000s,Researched
 G0170,"SETA (Foundation for Political, Economic and Social Research)",G0633,Gülen movement (Hizmet),Produced reports against,2016,Researched
 G0177,Al-Azhar (state religious institution),G0796,Sunni Islam,Leading seat of learning of,972,Researched
-G0177,Al-Azhar (state religious institution),G1687,Muslim Brotherhood,Rival for religious authority,1950s,Researched
+G0177,Al-Azhar (state religious institution),G1688,Muslim Brotherhood,Rival for religious authority,1950s,Researched
 G0187,Islamic University of Madinah,G0829,Wahhabism,Missionary university of,1961,Researched
 G0187,Islamic University of Madinah,G0756,Salafism,Trained preachers of,1961,Researched
 G0551,Ahl-i Hadith,G0187,Islamic University of Madinah,Scholars trained at,1960s,Researched
 G0212,Muslim World League,G0829,Wahhabism,Saudi da'wa body of,1962,Researched
-G0212,Muslim World League,G1687,Muslim Brotherhood,Brotherhood figures held leadership posts,1962,Researched
-G0194,Al Jazeera,G1687,Muslim Brotherhood,Platform for Brotherhood scholar Yusuf al-Qaradawi,1996,Researched
+G0212,Muslim World League,G1688,Muslim Brotherhood,Brotherhood figures held leadership posts,1962,Researched
+G0194,Al Jazeera,G1688,Muslim Brotherhood,Platform for Brotherhood scholar Yusuf al-Qaradawi,1996,Researched
 G0251,Proyecto Andrea (DINA chemical weapons program),G0215,Operation Condor (Condortel intelligence network),Run by Condor's founding service (DINA),1975,Researched
 G0267,Colonia Dignidad,G0215,Operation Condor (Condortel intelligence network),Torture site of Condor's founding service (DINA),1975,Researched
 G0251,Proyecto Andrea (DINA chemical weapons program),G0267,Colonia Dignidad,Chemist Berríos shared weapons knowledge with,1970s,Researched
-G0183,ESMA (Navy School of Mechanics),G1717,Propaganda Due (P2),Commander Emilio Massera was a member,1970s,Researched
+G0183,ESMA (Navy School of Mechanics),G1718,Propaganda Due (P2),Commander Emilio Massera was a member,1970s,Researched
 G0183,ESMA (Navy School of Mechanics),G0215,Operation Condor (Condortel intelligence network),Argentine node of the Condor system,1976,Researched
 G0151,Centre for Strategic and International Studies (Jakarta),G0937,Society of Jesus (Jesuits),Founders trained by Jesuit Joop Beek,1966,Researched
 G0151,Centre for Strategic and International Studies (Jakarta),G0589,Catholic Church,Founded with Catholic lay activists,1971,Researched
-G1761,Village Scouts (Luk Suea Chao Ban),G0807,Theravada,Fused Buddhist ritual with royalist nationalism,1971,Researched
+G1762,Village Scouts (Luk Suea Chao Ban),G0807,Theravada,Fused Buddhist ritual with royalist nationalism,1971,Researched
 G0210,League of Militant Atheists,G0618,Eastern Orthodox Church,Campaigned to close churches of,1925,Researched
 G0201,Christian Peace Conference,G0750,Russian Orthodox Church (Moscow Patriarchate),Led by its hierarchs (Metropolitan Nikodim),1971,Researched
 G0201,Christian Peace Conference,G0743,Reformed / Presbyterian churches,Founded by Czech Reformed theologian Hromádka,1958,Researched
@@ -1281,193 +1283,193 @@ G0805,The Shouters,G0193,610 Office,Targeted in its wider campaign,2000s,Researc
 G0346,Church of Almighty God (Eastern Lightning),G0200,China Anti-Cult Association,Campaigned against by,2014,Researched
 G0181,Confucius Institutes,G1176,Confucianism,Named after (state soft power),2004,Researched
 G0222,RT (Russia Today),G0169,Russkiy Mir Foundation,Fellow Kremlin soft-power instrument,2007,Researched
-G1566,QAnon,G0222,RT (Russia Today),Amplified by,2020,Researched
-G1812,Al-Qaeda,G0212,Muslim World League,Funded via the League's IIRO branches (US Treasury),2006,Researched
+G1567,QAnon,G0222,RT (Russia Today),Amplified by,2020,Researched
+G1813,Al-Qaeda,G0212,Muslim World League,Funded via the League's IIRO branches (US Treasury),2006,Researched
 G0161,Institute for the Study and Elimination of Jewish Influence on German Church Life,G0059,German Christians (Deutsche Christen),Run by German Christian theologians,1939,Researched
-G0245,Peenemünde Army Research Center,G1731,Schutzstaffel (SS),V-2 production taken over by the SS,1944,Researched
+G0245,Peenemünde Army Research Center,G1732,Schutzstaffel (SS),V-2 production taken over by the SS,1944,Researched
 G0169,Russkiy Mir Foundation,G0750,Russian Orthodox Church (Moscow Patriarchate),Shares the 'Russian world' doctrine with,2007,Researched
-G0205,Internet Research Agency,G1806,Wagner Group,Shared financier (Yevgeny Prigozhin),2014,Researched
-G1479,Yūzonsha,G1673,Kōdōha (Imperial Way Faction),Co-founder Kita Ikki's ideas inspired,1936,Researched
-G1808,Abu Sayyaf,G0212,Muslim World League,Funded via the League's IIRO Philippine branches (US Treasury),2006,Researched
-G1857,Jemaah Islamiyah,G0212,Muslim World League,Supported via the League's IIRO Indonesia branch (US Treasury),2006,Researched
-G1838,Haqqani network,G0182,Darul Uloom Haqqania,Founder Jalaluddin Haqqani studied at and took its name,1960s,Researched
-G1629,General Jewish Labour Bund in Poland,G1628,General Jewish Labour Bund (Bund),Successor,1914-1917,Researched
-G1648,International Jewish Labor Bund (World Coordinating Committee),G1629,General Jewish Labour Bund in Poland,Successor,1947,Researched
-G1662,Jewish Social Democratic Party of Galicia (ZPS),G1628,General Jewish Labour Bund (Bund),Modeled on,1905,Researched
-G1629,General Jewish Labour Bund in Poland,G1662,Jewish Social Democratic Party of Galicia (ZPS),Absorbed by merger,1920,Researched
-G1729,Russian Social Democratic Labour Party (RSDLP),G1628,General Jewish Labour Bund (Bund),Co-founded by (Bund organized the Minsk congress),1898,Researched
-G1729,Russian Social Democratic Labour Party (RSDLP),G1615,Emancipation of Labour group,Grew out of,1898,Researched
-G1615,Emancipation of Labour group,G1774,Zemlya i Volya (Land and Liberty),Founders had been members (via Black Repartition),1879-1883,Researched
-G1683,Mensheviks,G1729,Russian Social Democratic Labour Party (RSDLP),Faction (split),1903,Researched
-G1600,Bolsheviks,G1729,Russian Social Democratic Labour Party (RSDLP),Faction (split),1903,Researched
-G1683,Mensheviks,G1628,General Jewish Labour Bund (Bund),Allied (Bund backed the Mensheviks against Lenin),1906-1917,Researched
-G1644,Independent Jewish Workers Party (Zubatov),G1628,General Jewish Labour Bund (Bund),Police-sponsored breakaway from,1901,Researched
-G1589,Assembly of Russian Factory and Mill Workers of St Petersburg (Gapon),G1644,Independent Jewish Workers Party (Zubatov),Same Zubatov police-union model,1903-1904,Researched
-G1624,Folkspartei (Jewish People's Party),G1628,General Jewish Labour Bund (Bund),Rival (non-socialist autonomism),1906,Researched
-G1424,Workmen's Circle (Arbeter Ring),G1628,General Jewish Labour Bund (Bund),Strengthened by Bundist emigres after 1905,1905-1910s,Researched
-G1769,Yevsektsiya (Jewish Sections of the Communist Party),G1600,Bolsheviks,Section of,1918,Researched
-G1769,Yevsektsiya (Jewish Sections of the Communist Party),G1628,General Jewish Labour Bund (Bund),Staffed by former members (Kombund merger),1921,Researched
-G1769,Yevsektsiya (Jewish Sections of the Communist Party),G1776,Zionist Socialist Workers Party (SS),Staffed by former members (via the Fareynikte),1919-1921,Researched
-G0207,Jewish Anti-Fascist Committee,G1629,General Jewish Labour Bund in Poland,Idea first put to Bund leaders Erlich and Alter,1941,Researched
+G0205,Internet Research Agency,G1807,Wagner Group,Shared financier (Yevgeny Prigozhin),2014,Researched
+G1479,Yūzonsha,G1674,Kōdōha (Imperial Way Faction),Co-founder Kita Ikki's ideas inspired,1936,Researched
+G1809,Abu Sayyaf,G0212,Muslim World League,Funded via the League's IIRO Philippine branches (US Treasury),2006,Researched
+G1858,Jemaah Islamiyah,G0212,Muslim World League,Supported via the League's IIRO Indonesia branch (US Treasury),2006,Researched
+G1839,Haqqani network,G0182,Darul Uloom Haqqania,Founder Jalaluddin Haqqani studied at and took its name,1960s,Researched
+G1630,General Jewish Labour Bund in Poland,G1629,General Jewish Labour Bund (Bund),Successor,1914-1917,Researched
+G1649,International Jewish Labor Bund (World Coordinating Committee),G1630,General Jewish Labour Bund in Poland,Successor,1947,Researched
+G1663,Jewish Social Democratic Party of Galicia (ZPS),G1629,General Jewish Labour Bund (Bund),Modeled on,1905,Researched
+G1630,General Jewish Labour Bund in Poland,G1663,Jewish Social Democratic Party of Galicia (ZPS),Absorbed by merger,1920,Researched
+G1730,Russian Social Democratic Labour Party (RSDLP),G1629,General Jewish Labour Bund (Bund),Co-founded by (Bund organized the Minsk congress),1898,Researched
+G1730,Russian Social Democratic Labour Party (RSDLP),G1616,Emancipation of Labour group,Grew out of,1898,Researched
+G1616,Emancipation of Labour group,G1775,Zemlya i Volya (Land and Liberty),Founders had been members (via Black Repartition),1879-1883,Researched
+G1684,Mensheviks,G1730,Russian Social Democratic Labour Party (RSDLP),Faction (split),1903,Researched
+G1601,Bolsheviks,G1730,Russian Social Democratic Labour Party (RSDLP),Faction (split),1903,Researched
+G1684,Mensheviks,G1629,General Jewish Labour Bund (Bund),Allied (Bund backed the Mensheviks against Lenin),1906-1917,Researched
+G1645,Independent Jewish Workers Party (Zubatov),G1629,General Jewish Labour Bund (Bund),Police-sponsored breakaway from,1901,Researched
+G1590,Assembly of Russian Factory and Mill Workers of St Petersburg (Gapon),G1645,Independent Jewish Workers Party (Zubatov),Same Zubatov police-union model,1903-1904,Researched
+G1625,Folkspartei (Jewish People's Party),G1629,General Jewish Labour Bund (Bund),Rival (non-socialist autonomism),1906,Researched
+G1424,Workmen's Circle (Arbeter Ring),G1629,General Jewish Labour Bund (Bund),Strengthened by Bundist emigres after 1905,1905-1910s,Researched
+G1770,Yevsektsiya (Jewish Sections of the Communist Party),G1601,Bolsheviks,Section of,1918,Researched
+G1770,Yevsektsiya (Jewish Sections of the Communist Party),G1629,General Jewish Labour Bund (Bund),Staffed by former members (Kombund merger),1921,Researched
+G1770,Yevsektsiya (Jewish Sections of the Communist Party),G1777,Zionist Socialist Workers Party (SS),Staffed by former members (via the Fareynikte),1919-1921,Researched
+G0207,Jewish Anti-Fascist Committee,G1630,General Jewish Labour Bund in Poland,Idea first put to Bund leaders Erlich and Alter,1941,Researched
 G0069,Jewish Labor Committee,G1424,Workmen's Circle (Arbeter Ring),Founded by (with unions and the Forward Association),1934,Researched
 G0069,Jewish Labor Committee,G0088,United Hebrew Trades (Fareynikte Yidishe Geverkshaftn),Founded by,1934,Researched
-G0069,Jewish Labor Committee,G1629,General Jewish Labour Bund in Poland,Funded and rescued members of,1934-1945,Researched
+G0069,Jewish Labor Committee,G1630,General Jewish Labour Bund in Poland,Funded and rescued members of,1934-1945,Researched
 G1373,International Workers Order (incl. Jewish People's Fraternal Order),G1424,Workmen's Circle (Arbeter Ring),Schism (communist secession),1930,Researched
-G1373,International Workers Order (incl. Jewish People's Fraternal Order),G1608,Communist International (Comintern),Communist-aligned leadership,1930-1954,Researched
+G1373,International Workers Order (incl. Jewish People's Fraternal Order),G1609,Communist International (Comintern),Communist-aligned leadership,1930-1954,Researched
 G0037,Am Olam,G0042,Bilu,Rival (America versus Palestine),1881-1882,Researched
-G1714,Pioneers of Liberty (Pionire der Frayhayt),G1649,International Working People's Association (Black International),Formed in solidarity with Haymarket defendants,1886,Researched
-G1715,Poale Zion (Workers of Zion),G1775,Zionist Organization (World Zionist Organization),Socialist faction within,1907,Researched
-G1677,Left Poale Zion,G1715,Poale Zion (Workers of Zion),Schism,1920,Researched
-G1677,Left Poale Zion,G1608,Communist International (Comintern),Applied to join; rejected,1920-1922,Researched
-G1708,Palestine Communist Party (PKP),G1677,Left Poale Zion,Grew out of,1919-1923,Researched
-G1708,Palestine Communist Party (PKP),G1608,Communist International (Comintern),Section of,1924,Researched
-G1776,Zionist Socialist Workers Party (SS),G1715,Poale Zion (Workers of Zion),Schism (territorialists),1905,Researched
-G1776,Zionist Socialist Workers Party (SS),G1664,Jewish Territorial Organization (ITO),Allied (territorialism),1905,Researched
-G1663,"Jewish Socialist Workers Party (SERP, Sejmists)",G1776,Zionist Socialist Workers Party (SS),Merged with (Fareynikte),1917,Researched
-G1775,Zionist Organization (World Zionist Organization),G0065,Hovevei Zion (Hibbat Zion),Grew out of,1897,Researched
+G1715,Pioneers of Liberty (Pionire der Frayhayt),G1650,International Working People's Association (Black International),Formed in solidarity with Haymarket defendants,1886,Researched
+G1716,Poale Zion (Workers of Zion),G1776,Zionist Organization (World Zionist Organization),Socialist faction within,1907,Researched
+G1678,Left Poale Zion,G1716,Poale Zion (Workers of Zion),Schism,1920,Researched
+G1678,Left Poale Zion,G1609,Communist International (Comintern),Applied to join; rejected,1920-1922,Researched
+G1709,Palestine Communist Party (PKP),G1678,Left Poale Zion,Grew out of,1919-1923,Researched
+G1709,Palestine Communist Party (PKP),G1609,Communist International (Comintern),Section of,1924,Researched
+G1777,Zionist Socialist Workers Party (SS),G1716,Poale Zion (Workers of Zion),Schism (territorialists),1905,Researched
+G1777,Zionist Socialist Workers Party (SS),G1665,Jewish Territorial Organization (ITO),Allied (territorialism),1905,Researched
+G1664,"Jewish Socialist Workers Party (SERP, Sejmists)",G1777,Zionist Socialist Workers Party (SS),Merged with (Fareynikte),1917,Researched
+G1776,Zionist Organization (World Zionist Organization),G0065,Hovevei Zion (Hibbat Zion),Grew out of,1897,Researched
 G0042,Bilu,G0065,Hovevei Zion (Hibbat Zion),Allied offshoot,1882,Researched
-G1664,Jewish Territorial Organization (ITO),G1775,Zionist Organization (World Zionist Organization),Schism (East Africa dispute),1905,Researched
-G1627,Freeland League (Frayland-lige),G1664,Jewish Territorial Organization (ITO),Successor,1935,Researched
-G1685,Mizrachi (religious Zionism),G1775,Zionist Organization (World Zionist Organization),Religious faction within,1902,Researched
-G1574,Agudat Yisrael,G0636,Haredi Judaism,Political organization of,1912,Researched
-G1574,Agudat Yisrael,G0631,Ger (Gur),Backed by the Gerer rebbe,1916-1939,Researched
-G0704,Neturei Karta,G1574,Agudat Yisrael,Schism,1938,Researched
-G1724,Revisionist Zionism (Hatzohar and New Zionist Organization),G1775,Zionist Organization (World Zionist Organization),Schism (1925 faction; 1935 secession),1925-1935,Researched
-G1594,Betar,G1724,Revisionist Zionism (Hatzohar and New Zionist Organization),Youth movement of,1925,Researched
-G1603,Brit HaBirionim,G1724,Revisionist Zionism (Hatzohar and New Zionist Organization),Maximalist faction of,1930,Researched
-G0043,Brit Shalom (and its successor Ichud),G1775,Zionist Organization (World Zionist Organization),Dissenting faction within,1925,Researched
-G1429,Bar-Giora,G1715,Poale Zion (Workers of Zion),Founded by members,1907,Researched
-G1636,Hashomer (1909),G1429,Bar-Giora,Successor (public arm),1909,Researched
-G1457,Nili,G1636,Hashomer (1909),Rival,1915-1917,Researched
-G1635,Haganah,G1636,Hashomer (1909),Successor,1920,Researched
-G1635,Haganah,G1659,Jewish Legion (incl. Zion Mule Corps),Veterans helped found,1920,Researched
-G1635,Haganah,G0063,Histadrut (General Federation of Labour),Under authority of,1920-1948,Researched
-G0063,Histadrut (General Federation of Labour),G1715,Poale Zion (Workers of Zion),Founded by (via Ahdut HaAvoda),1920,Researched
+G1665,Jewish Territorial Organization (ITO),G1776,Zionist Organization (World Zionist Organization),Schism (East Africa dispute),1905,Researched
+G1628,Freeland League (Frayland-lige),G1665,Jewish Territorial Organization (ITO),Successor,1935,Researched
+G1686,Mizrachi (religious Zionism),G1776,Zionist Organization (World Zionist Organization),Religious faction within,1902,Researched
+G1575,Agudat Yisrael,G0636,Haredi Judaism,Political organization of,1912,Researched
+G1575,Agudat Yisrael,G0631,Ger (Gur),Backed by the Gerer rebbe,1916-1939,Researched
+G0704,Neturei Karta,G1575,Agudat Yisrael,Schism,1938,Researched
+G1725,Revisionist Zionism (Hatzohar and New Zionist Organization),G1776,Zionist Organization (World Zionist Organization),Schism (1925 faction; 1935 secession),1925-1935,Researched
+G1595,Betar,G1725,Revisionist Zionism (Hatzohar and New Zionist Organization),Youth movement of,1925,Researched
+G1604,Brit HaBirionim,G1725,Revisionist Zionism (Hatzohar and New Zionist Organization),Maximalist faction of,1930,Researched
+G0043,Brit Shalom (and its successor Ichud),G1776,Zionist Organization (World Zionist Organization),Dissenting faction within,1925,Researched
+G1429,Bar-Giora,G1716,Poale Zion (Workers of Zion),Founded by members,1907,Researched
+G1637,Hashomer (1909),G1429,Bar-Giora,Successor (public arm),1909,Researched
+G1457,Nili,G1637,Hashomer (1909),Rival,1915-1917,Researched
+G1636,Haganah,G1637,Hashomer (1909),Successor,1920,Researched
+G1636,Haganah,G1660,Jewish Legion (incl. Zion Mule Corps),Veterans helped found,1920,Researched
+G1636,Haganah,G0063,Histadrut (General Federation of Labour),Under authority of,1920-1948,Researched
+G0063,Histadrut (General Federation of Labour),G1716,Poale Zion (Workers of Zion),Founded by (via Ahdut HaAvoda),1920,Researched
 G0058,Gdud HaAvoda (Joseph Trumpeldor Labor Battalion),G0063,Histadrut (General Federation of Labour),Communal labor body within; left faction split,1920-1927,Researched
-G1651,"Irgun (Irgun Zvai Leumi, Etzel)",G1635,Haganah,Schism (Haganah Bet),1931,Researched
-G1651,"Irgun (Irgun Zvai Leumi, Etzel)",G1724,Revisionist Zionism (Hatzohar and New Zionist Organization),Armed wing of,1937,Researched
-G1678,Lehi (Stern Gang),G1651,"Irgun (Irgun Zvai Leumi, Etzel)",Schism,1940,Researched
-G1678,Lehi (Stern Gang),G1603,Brit HaBirionim,Ideological forerunner (Ahimeir's maximalism),1930s,Researched
-G1661,"Jewish self-defense groups (Russian Empire, 1903-1906)",G1628,General Jewish Labour Bund (Bund),Organized by,1903-1905,Researched
-G1661,"Jewish self-defense groups (Russian Empire, 1903-1906)",G1715,Poale Zion (Workers of Zion),Organized by,1903-1905,Researched
-G1661,"Jewish self-defense groups (Russian Empire, 1903-1906)",G1884,Black Hundreds,Rival (fought pogromists),1905,Researched
-G1658,Jewish Combat Organization (ZOB),G0060,Hashomer Hatzair,Formed by members,1942,Researched
-G1658,Jewish Combat Organization (ZOB),G1629,General Jewish Labour Bund in Poland,Joined by,1942,Researched
-G1658,Jewish Combat Organization (ZOB),G1677,Left Poale Zion,Joined by,1942,Researched
-G1660,Jewish Military Union (ZZW),G1594,Betar,Formed by members,1942,Researched
-G1660,Jewish Military Union (ZZW),G1658,Jewish Combat Organization (ZOB),Rival parallel force,1943,Researched
-G1758,"United Partisan Organization (FPO, Vilna)",G0060,Hashomer Hatzair,Formed by members (Kovner),1942,Researched
-G1758,"United Partisan Organization (FPO, Vilna)",G1594,Betar,Joined by members (Glazman),1942,Researched
-G1463,Oyneg Shabes (Oneg Shabbat archive group),G1677,Left Poale Zion,Founded by member (Ringelblum),1940,Researched
-G1480,Zegota (Council to Aid Jews),G1716,Polish Socialist Party (PPS),Council members from,1942,Researched
-G1480,Zegota (Council to Aid Jews),G1629,General Jewish Labour Bund in Poland,Council member (Leon Feiner),1942,Researched
-G1480,Zegota (Council to Aid Jews),G1677,Left Poale Zion,Council member (Adolf Berman),1942,Researched
-G1455,Nakam (the Avengers),G1758,"United Partisan Organization (FPO, Vilna)",Founded by veterans,1945,Researched
-G1433,Bricha (Brihah),G1758,"United Partisan Organization (FPO, Vilna)",Founded by veterans,1944-1945,Researched
-G1433,Bricha (Brihah),G1635,Haganah,Taken over by emissaries,1945-1946,Researched
-G1629,General Jewish Labour Bund in Poland,G1716,Polish Socialist Party (PPS),Allied,1930s,Researched
-G1716,Polish Socialist Party (PPS),G1628,General Jewish Labour Bund (Bund),Rival (independence versus autonomy),1890s-1905,Researched
-G1739,Social Democracy of the Kingdom of Poland and Lithuania (SDKPiL),G1716,Polish Socialist Party (PPS),Rival (anti-independence Marxists),1893,Researched
-G1739,Social Democracy of the Kingdom of Poland and Lithuania (SDKPiL),G1729,Russian Social Democratic Labour Party (RSDLP),Autonomous section of,1906,Researched
-G1744,Socialist Revolutionary Party,G1690,Narodnaya Volya,Successor (neo-populist heir),1901,Researched
-G1473,SR Combat Organization,G1744,Socialist Revolutionary Party,Armed wing of,1902,Researched
-G1609,Communist League (Marx and Engels),G1452,League of the Just (Bund der Gerechten),Successor,1847,Researched
-G1650,International Workingmen's Association (First International),G1609,Communist League (Marx and Engels),Founders had been members (Marx),1864,Researched
-G1733,Second International (1889-1916),G1650,International Workingmen's Association (First International),Successor,1889,Researched
-G1675,Labour and Socialist International,G1733,Second International (1889-1916),Successor,1923,Researched
-G1608,Communist International (Comintern),G1733,Second International (1889-1916),Schism,1919,Researched
-G1625,Fourth International (Trotskyist),G1608,Communist International (Comintern),Schism (Left Opposition),1938,Researched
-G1649,International Working People's Association (Black International),G1650,International Workingmen's Association (First International),Anarchist successor,1881,Researched
-G1683,Mensheviks,G1675,Labour and Socialist International,Member party in exile,1923,Researched
-G1629,General Jewish Labour Bund in Poland,G1675,Labour and Socialist International,Member party,1930,Researched
-G1586,Armenian Revolutionary Federation (Dashnaktsutyun),G1733,Second International (1889-1916),Member party,1907,Researched
-G1741,Social Democratic Party of Germany (SPD),G1650,International Workingmen's Association (First International),Eisenach founders affiliated with,1869,Researched
-G1747,Spartacus League (Spartakusbund),G1741,Social Democratic Party of Germany (SPD),Faction (expelled),1914-1917,Researched
-G1645,Independent Social Democratic Party of Germany (USPD),G1741,Social Democratic Party of Germany (SPD),Schism,1917,Researched
-G1747,Spartacus League (Spartakusbund),G1645,Independent Social Democratic Party of Germany (USPD),Affiliated within,1917-1918,Researched
-G1608,Communist International (Comintern),G1645,Independent Social Democratic Party of Germany (USPD),Absorbed the USPD majority (Halle congress),1920,Researched
-G0066,Industrial Workers of the World (IWW),G1742,Socialist Party of America,"Shared founders (Debs, Haywood)",1905,Researched
-G0066,Industrial Workers of the World (IWW),G1649,International Working People's Association (Black International),Reported influence ('Chicago idea'; Lucy Parsons),1905,Researched
-G1586,Armenian Revolutionary Federation (Dashnaktsutyun),G1740,Social Democrat Hunchakian Party,"Founded as federation that included Hunchaks, who withdrew",1890,Researched
-G1586,Armenian Revolutionary Federation (Dashnaktsutyun),G1607,Committee of Union and Progress (Young Turks),"Allied around 1908, then victim",1907-1915,Researched
+G1652,"Irgun (Irgun Zvai Leumi, Etzel)",G1636,Haganah,Schism (Haganah Bet),1931,Researched
+G1652,"Irgun (Irgun Zvai Leumi, Etzel)",G1725,Revisionist Zionism (Hatzohar and New Zionist Organization),Armed wing of,1937,Researched
+G1679,Lehi (Stern Gang),G1652,"Irgun (Irgun Zvai Leumi, Etzel)",Schism,1940,Researched
+G1679,Lehi (Stern Gang),G1604,Brit HaBirionim,Ideological forerunner (Ahimeir's maximalism),1930s,Researched
+G1662,"Jewish self-defense groups (Russian Empire, 1903-1906)",G1629,General Jewish Labour Bund (Bund),Organized by,1903-1905,Researched
+G1662,"Jewish self-defense groups (Russian Empire, 1903-1906)",G1716,Poale Zion (Workers of Zion),Organized by,1903-1905,Researched
+G1662,"Jewish self-defense groups (Russian Empire, 1903-1906)",G1885,Black Hundreds,Rival (fought pogromists),1905,Researched
+G1659,Jewish Combat Organization (ZOB),G0060,Hashomer Hatzair,Formed by members,1942,Researched
+G1659,Jewish Combat Organization (ZOB),G1630,General Jewish Labour Bund in Poland,Joined by,1942,Researched
+G1659,Jewish Combat Organization (ZOB),G1678,Left Poale Zion,Joined by,1942,Researched
+G1661,Jewish Military Union (ZZW),G1595,Betar,Formed by members,1942,Researched
+G1661,Jewish Military Union (ZZW),G1659,Jewish Combat Organization (ZOB),Rival parallel force,1943,Researched
+G1759,"United Partisan Organization (FPO, Vilna)",G0060,Hashomer Hatzair,Formed by members (Kovner),1942,Researched
+G1759,"United Partisan Organization (FPO, Vilna)",G1595,Betar,Joined by members (Glazman),1942,Researched
+G1463,Oyneg Shabes (Oneg Shabbat archive group),G1678,Left Poale Zion,Founded by member (Ringelblum),1940,Researched
+G1480,Zegota (Council to Aid Jews),G1717,Polish Socialist Party (PPS),Council members from,1942,Researched
+G1480,Zegota (Council to Aid Jews),G1630,General Jewish Labour Bund in Poland,Council member (Leon Feiner),1942,Researched
+G1480,Zegota (Council to Aid Jews),G1678,Left Poale Zion,Council member (Adolf Berman),1942,Researched
+G1455,Nakam (the Avengers),G1759,"United Partisan Organization (FPO, Vilna)",Founded by veterans,1945,Researched
+G1433,Bricha (Brihah),G1759,"United Partisan Organization (FPO, Vilna)",Founded by veterans,1944-1945,Researched
+G1433,Bricha (Brihah),G1636,Haganah,Taken over by emissaries,1945-1946,Researched
+G1630,General Jewish Labour Bund in Poland,G1717,Polish Socialist Party (PPS),Allied,1930s,Researched
+G1717,Polish Socialist Party (PPS),G1629,General Jewish Labour Bund (Bund),Rival (independence versus autonomy),1890s-1905,Researched
+G1740,Social Democracy of the Kingdom of Poland and Lithuania (SDKPiL),G1717,Polish Socialist Party (PPS),Rival (anti-independence Marxists),1893,Researched
+G1740,Social Democracy of the Kingdom of Poland and Lithuania (SDKPiL),G1730,Russian Social Democratic Labour Party (RSDLP),Autonomous section of,1906,Researched
+G1745,Socialist Revolutionary Party,G1691,Narodnaya Volya,Successor (neo-populist heir),1901,Researched
+G1473,SR Combat Organization,G1745,Socialist Revolutionary Party,Armed wing of,1902,Researched
+G1610,Communist League (Marx and Engels),G1452,League of the Just (Bund der Gerechten),Successor,1847,Researched
+G1651,International Workingmen's Association (First International),G1610,Communist League (Marx and Engels),Founders had been members (Marx),1864,Researched
+G1734,Second International (1889-1916),G1651,International Workingmen's Association (First International),Successor,1889,Researched
+G1676,Labour and Socialist International,G1734,Second International (1889-1916),Successor,1923,Researched
+G1609,Communist International (Comintern),G1734,Second International (1889-1916),Schism,1919,Researched
+G1626,Fourth International (Trotskyist),G1609,Communist International (Comintern),Schism (Left Opposition),1938,Researched
+G1650,International Working People's Association (Black International),G1651,International Workingmen's Association (First International),Anarchist successor,1881,Researched
+G1684,Mensheviks,G1676,Labour and Socialist International,Member party in exile,1923,Researched
+G1630,General Jewish Labour Bund in Poland,G1676,Labour and Socialist International,Member party,1930,Researched
+G1587,Armenian Revolutionary Federation (Dashnaktsutyun),G1734,Second International (1889-1916),Member party,1907,Researched
+G1742,Social Democratic Party of Germany (SPD),G1651,International Workingmen's Association (First International),Eisenach founders affiliated with,1869,Researched
+G1748,Spartacus League (Spartakusbund),G1742,Social Democratic Party of Germany (SPD),Faction (expelled),1914-1917,Researched
+G1646,Independent Social Democratic Party of Germany (USPD),G1742,Social Democratic Party of Germany (SPD),Schism,1917,Researched
+G1748,Spartacus League (Spartakusbund),G1646,Independent Social Democratic Party of Germany (USPD),Affiliated within,1917-1918,Researched
+G1609,Communist International (Comintern),G1646,Independent Social Democratic Party of Germany (USPD),Absorbed the USPD majority (Halle congress),1920,Researched
+G0066,Industrial Workers of the World (IWW),G1743,Socialist Party of America,"Shared founders (Debs, Haywood)",1905,Researched
+G0066,Industrial Workers of the World (IWW),G1650,International Working People's Association (Black International),Reported influence ('Chicago idea'; Lucy Parsons),1905,Researched
+G1587,Armenian Revolutionary Federation (Dashnaktsutyun),G1741,Social Democrat Hunchakian Party,"Founded as federation that included Hunchaks, who withdrew",1890,Researched
+G1587,Armenian Revolutionary Federation (Dashnaktsutyun),G1608,Committee of Union and Progress (Young Turks),"Allied around 1908, then victim",1907-1915,Researched
 G0082,Sokol movement,G0087,Turnverein (Turner movement),Modeled on,1862,Researched
-G1889,Christian Identity,G0584,British Israelism,Grew out of,1930s–1940s,Researched
-G1881,Aryan Nations,G1889,Christian Identity,Identity church base (Church of Jesus Christ–Christian),1970s,Researched
-G1945,The Order (Brüder Schweigen),G1881,Aryan Nations,Founder recruited at its compound,1983,Researched
-G1945,The Order (Brüder Schweigen),G1920,National Alliance,Founder had been a member; modelled on The Turner Diaries,1983,Researched
-G1951,Wotansvolk,G1945,The Order (Brüder Schweigen),Co-founder had been a member (David Lane),1995,Researched
-G1931,Phineas Priesthood,G1889,Christian Identity,Offshoot concept,1990,Researched
-G1944,"The Covenant, the Sword, and the Arm of the Lord",G1889,Christian Identity,Identity militant offshoot,1971,Researched
-G1892,Church of Israel,G1889,Christian Identity,Adopted Identity theology,1970s,Researched
-G1932,Posse Comitatus,G1889,Christian Identity,Co-founder was an Identity minister (William Potter Gale),1969,Researched
-G1569,Sovereign citizen movement,G1932,Posse Comitatus,Grew out of,1970s–1980s,Researched
-G1564,Montana Freemen,G1569,Sovereign citizen movement,Branch,1990s,Researched
-G1564,Montana Freemen,G1932,Posse Comitatus,Grew out of,1990s,Researched
-G1561,Militia movement (United States),G1932,Posse Comitatus,Grew out of,1990s,Researched
+G1890,Christian Identity,G0584,British Israelism,Grew out of,1930s–1940s,Researched
+G1882,Aryan Nations,G1890,Christian Identity,Identity church base (Church of Jesus Christ–Christian),1970s,Researched
+G1946,The Order (Brüder Schweigen),G1882,Aryan Nations,Founder recruited at its compound,1983,Researched
+G1946,The Order (Brüder Schweigen),G1921,National Alliance,Founder had been a member; modelled on The Turner Diaries,1983,Researched
+G1952,Wotansvolk,G1946,The Order (Brüder Schweigen),Co-founder had been a member (David Lane),1995,Researched
+G1932,Phineas Priesthood,G1890,Christian Identity,Offshoot concept,1990,Researched
+G1945,"The Covenant, the Sword, and the Arm of the Lord",G1890,Christian Identity,Identity militant offshoot,1971,Researched
+G1893,Church of Israel,G1890,Christian Identity,Adopted Identity theology,1970s,Researched
+G1933,Posse Comitatus,G1890,Christian Identity,Co-founder was an Identity minister (William Potter Gale),1969,Researched
+G1570,Sovereign citizen movement,G1933,Posse Comitatus,Grew out of,1970s–1980s,Researched
+G1564,Montana Freemen,G1570,Sovereign citizen movement,Branch,1990s,Researched
+G1564,Montana Freemen,G1933,Posse Comitatus,Grew out of,1990s,Researched
+G1561,Militia movement (United States),G1933,Posse Comitatus,Grew out of,1990s,Researched
 G1561,Militia movement (United States),G1562,Minutemen (anti-communist militia),Precursor,1960s,Researched
 G1561,Militia movement (United States),G1559,John Birch Society,Reported influence (New World Order conspiracism),1990s,Researched
 G1565,Oath Keepers,G1561,Militia movement (United States),Part of,2009,Researched
-G1570,Three Percenters,G1561,Militia movement (United States),Part of,2008,Researched
+G1571,Three Percenters,G1561,Militia movement (United States),Part of,2008,Researched
 G1558,Boogaloo movement,G1561,Militia movement (United States),Online offshoot,2019,Researched
-G1567,Reichsbürger movement,G1569,Sovereign citizen movement,Parallel movement (pseudo-legal sovereigntism),1980s,Researched
-G1567,Reichsbürger movement,G1566,QAnon,Reported influence,2020,Researched
-G1566,QAnon,G1568,Satanic Panic-era 'ritual abuse cults' (alleged),Revived narratives of,2017,Researched
-G1566,QAnon,G1559,John Birch Society,Reported influence (deep-state conspiracism),2017,Researched
-G1907,Institute for Historical Review,G1917,Liberty Lobby,Shared founder (Willis Carto),1978,Researched
-G1930,Patriot Front,G1946,Vanguard America,Schism,2017,Researched
-G1883,Atomwaffen Division,G1908,Iron March (forum),Grew out of,2015,Researched
-G1919,National Action,G1908,Iron March (forum),Founded by forum users,2013,Researched
-G1883,Atomwaffen Division,G1928,Order of Nine Angles,Reported influence,2017,Researched
-G1940,Sonnenkrieg Division,G1883,Atomwaffen Division,UK offshoot,2018,Researched
-G1940,Sonnenkrieg Division,G1928,Order of Nine Angles,Reported influence,2018,Researched
-G1942,Terrorgram Collective,G1883,Atomwaffen Division,Reported influence ('Siege' culture),2019,Researched
-G1894,Combat 18,G1886,Blood & Honour,Armed wing,1992,Researched
-G1923,National Socialist Underground (NSU),G1886,Blood & Honour,Support network,1998,Researched
-G1905,Identity Evropa / American Identity Movement,G1904,Identitarian movement (Génération Identitaire),Modelled on,2016,Researched
-G1935,Rise Above Movement,G1904,Identitarian movement (Génération Identitaire),Reported influence,2017,Researched
-G1904,Identitarian movement (Génération Identitaire),G0073,Nouvelle Droite (GRECE),Reported influence,2002,Researched
+G1568,Reichsbürger movement,G1570,Sovereign citizen movement,Parallel movement (pseudo-legal sovereigntism),1980s,Researched
+G1568,Reichsbürger movement,G1567,QAnon,Reported influence,2020,Researched
+G1567,QAnon,G1569,Satanic Panic-era 'ritual abuse cults' (alleged),Revived narratives of,2017,Researched
+G1567,QAnon,G1559,John Birch Society,Reported influence (deep-state conspiracism),2017,Researched
+G1908,Institute for Historical Review,G1918,Liberty Lobby,Shared founder (Willis Carto),1978,Researched
+G1931,Patriot Front,G1947,Vanguard America,Schism,2017,Researched
+G1884,Atomwaffen Division,G1909,Iron March (forum),Grew out of,2015,Researched
+G1920,National Action,G1909,Iron March (forum),Founded by forum users,2013,Researched
+G1884,Atomwaffen Division,G1929,Order of Nine Angles,Reported influence,2017,Researched
+G1941,Sonnenkrieg Division,G1884,Atomwaffen Division,UK offshoot,2018,Researched
+G1941,Sonnenkrieg Division,G1929,Order of Nine Angles,Reported influence,2018,Researched
+G1943,Terrorgram Collective,G1884,Atomwaffen Division,Reported influence ('Siege' culture),2019,Researched
+G1895,Combat 18,G1887,Blood & Honour,Armed wing,1992,Researched
+G1924,National Socialist Underground (NSU),G1887,Blood & Honour,Support network,1998,Researched
+G1906,Identity Evropa / American Identity Movement,G1905,Identitarian movement (Génération Identitaire),Modelled on,2016,Researched
+G1936,Rise Above Movement,G1905,Identitarian movement (Génération Identitaire),Reported influence,2017,Researched
+G1905,Identitarian movement (Génération Identitaire),G0073,Nouvelle Droite (GRECE),Reported influence,2002,Researched
 G0071,Neo-Eurasianism (Dugin),G0073,Nouvelle Droite (GRECE),Reported influence (Alain de Benoist),1990s,Researched
-G1228,Esoteric Hitlerism,G1731,Schutzstaffel (SS),Drew on SS symbolism (Wewelsburg 'Black Sun'),1960s,Researched
+G1228,Esoteric Hitlerism,G1732,Schutzstaffel (SS),Drew on SS symbolism (Wewelsburg 'Black Sun'),1960s,Researched
 G1228,Esoteric Hitlerism,G1298,Theosophical Society,Reported influence (Ariosophy),1950s,Researched
-G1928,Order of Nine Angles,G1228,Esoteric Hitlerism,Reported influence,1970s,Researched
-G1228,Esoteric Hitlerism,G1879,American Nazi Party (and successors),Savitri Devi co-founded WUNS with George Lincoln Rockwell,1962,Researched
-G1731,Schutzstaffel (SS),G1699,Nazi Party (NSDAP),Paramilitary order of,1925,Researched
-G1748,Sturmabteilung (SA),G1699,Nazi Party (NSDAP),Paramilitary wing of,1921,Researched
-G1731,Schutzstaffel (SS),G1748,Sturmabteilung (SA),Began as a sub-unit of,1925,Researched
-G1575,Ahnenerbe,G1731,Schutzstaffel (SS),Research institute of,1935,Researched
-G1748,Sturmabteilung (SA),G1462,Organisation Consul,Early SA trained by Ehrhardt Brigade men,1921,Researched
-G1900,German American Bund,G1699,Nazi Party (NSDAP),US offshoot modelled on,1936,Researched
-G1587,Arrow Cross Party,G1699,Nazi Party (NSDAP),Modelled on; installed by German coup,1944,Researched
-G1674,La Cagoule,G1572,Action Française,Founded by expelled members,1935,Researched
-G1610,Croix-de-Feu,G1572,Action Française,Rival league,1930s,Researched
-G1726,Rexism (Rexist Party),G0589,Catholic Church,Grew out of Catholic Action (Christus Rex),1935,Researched
-G1602,Brazilian Integralist Action,G1572,Action Française,Reported influence,1932,Researched
-G1620,Falange (Falange Española de las JONS),G0718,Opus Dei,Rival (Franco-era factions),1957,Researched
-G1760,Ustaše,G1646,Internal Macedonian Revolutionary Organization (IMRO),Allied (Marseille 1934),1934,Researched
-G1653,Iron Guard (Legion of the Archangel Michael),G0618,Eastern Orthodox Church,Orthodox-mystical nationalism,1927,Researched
-G1706,Ordine Nuovo,G1704,Operation Gladio (stay-behind networks),Alleged links (parliamentary inquiry),1960s,Researched
-G1703,Nuclei Armati Rivoluzionari (NAR),G1706,Ordine Nuovo,Successor milieu,1977,Researched
-G1703,Nuclei Armati Rivoluzionari (NAR),G1717,Propaganda Due (P2),Financing attributed by Bologna courts (Gelli),1980,Researched
-G1736,Sinarquism (Unión Nacional Sinarquista),G1827,Cristero movement (Cristiada),Successor,1937,Researched
-G1440,El Yunque,G1827,Cristero movement (Cristiada),Grew out of Cristero-era milieu,1953,Researched
-G1827,Cristero movement (Cristiada),G0589,Catholic Church,Catholic militant uprising,1926,Researched
-G0890,Heralds of the Gospel,G1753,"Tradition, Family, Property",Founder had been a leader (João Clá Dias),1999,Researched
-G1600,Bolsheviks,G1774,Zemlya i Volya (Land and Liberty),Revolutionary lineage (via Plekhanov),1903,Researched
-G1600,Bolsheviks,G1690,Narodnaya Volya,Founder's brother executed as a member of its Terrorist Faction,1887,Researched
-G1608,Communist International (Comintern),G1600,Bolsheviks,Founded by,1919,Researched
-G1667,Khmer Rouge (Communist Party of Kampuchea),G1608,Communist International (Comintern),Grew out of Comintern-founded Indochinese Communist Party,1951,Researched
-G1759,United Self-Defense Forces of Colombia (AUC),G1621,FARC (Revolutionary Armed Forces of Colombia),Rival,1997,Researched
-G1718,Provisional Irish Republican Army,G1652,Irish Republican Brotherhood,Successor tradition,1969,Researched
-G1755,Ulster Volunteer Force,G1385,Loyal Orange Institution (Orange Order),Took name of 1912 Orange-backed force; shared members,1966,Researched
-G1719,Rashtriya Swayamsevak Sangh (RSS),G1639,Hindu Mahasabha,Founder had been a member (K. B. Hedgewar),1925,Researched
-G1929,Pamyat,G1884,Black Hundreds,Revived ideology of,1980s,Researched
-G1937,Russian Imperial Movement,G1884,Black Hundreds,Monarchist heir,2002,Researched
-G1884,Black Hundreds,G0618,Eastern Orthodox Church,Orthodox monarchist movement,1905,Researched
-G1936,Rusich (Task Force Rusich),G1806,Wagner Group,Affiliated unit,2014,Researched
+G1929,Order of Nine Angles,G1228,Esoteric Hitlerism,Reported influence,1970s,Researched
+G1228,Esoteric Hitlerism,G1880,American Nazi Party (and successors),Savitri Devi co-founded WUNS with George Lincoln Rockwell,1962,Researched
+G1732,Schutzstaffel (SS),G1700,Nazi Party (NSDAP),Paramilitary order of,1925,Researched
+G1749,Sturmabteilung (SA),G1700,Nazi Party (NSDAP),Paramilitary wing of,1921,Researched
+G1732,Schutzstaffel (SS),G1749,Sturmabteilung (SA),Began as a sub-unit of,1925,Researched
+G1576,Ahnenerbe,G1732,Schutzstaffel (SS),Research institute of,1935,Researched
+G1749,Sturmabteilung (SA),G1462,Organisation Consul,Early SA trained by Ehrhardt Brigade men,1921,Researched
+G1901,German American Bund,G1700,Nazi Party (NSDAP),US offshoot modelled on,1936,Researched
+G1588,Arrow Cross Party,G1700,Nazi Party (NSDAP),Modelled on; installed by German coup,1944,Researched
+G1675,La Cagoule,G1573,Action Française,Founded by expelled members,1935,Researched
+G1611,Croix-de-Feu,G1573,Action Française,Rival league,1930s,Researched
+G1727,Rexism (Rexist Party),G0589,Catholic Church,Grew out of Catholic Action (Christus Rex),1935,Researched
+G1603,Brazilian Integralist Action,G1573,Action Française,Reported influence,1932,Researched
+G1621,Falange (Falange Española de las JONS),G0718,Opus Dei,Rival (Franco-era factions),1957,Researched
+G1761,Ustaše,G1647,Internal Macedonian Revolutionary Organization (IMRO),Allied (Marseille 1934),1934,Researched
+G1654,Iron Guard (Legion of the Archangel Michael),G0618,Eastern Orthodox Church,Orthodox-mystical nationalism,1927,Researched
+G1707,Ordine Nuovo,G1705,Operation Gladio (stay-behind networks),Alleged links (parliamentary inquiry),1960s,Researched
+G1704,Nuclei Armati Rivoluzionari (NAR),G1707,Ordine Nuovo,Successor milieu,1977,Researched
+G1704,Nuclei Armati Rivoluzionari (NAR),G1718,Propaganda Due (P2),Financing attributed by Bologna courts (Gelli),1980,Researched
+G1737,Sinarquism (Unión Nacional Sinarquista),G1828,Cristero movement (Cristiada),Successor,1937,Researched
+G1440,El Yunque,G1828,Cristero movement (Cristiada),Grew out of Cristero-era milieu,1953,Researched
+G1828,Cristero movement (Cristiada),G0589,Catholic Church,Catholic militant uprising,1926,Researched
+G0890,Heralds of the Gospel,G1754,"Tradition, Family, Property",Founder had been a leader (João Clá Dias),1999,Researched
+G1601,Bolsheviks,G1775,Zemlya i Volya (Land and Liberty),Revolutionary lineage (via Plekhanov),1903,Researched
+G1601,Bolsheviks,G1691,Narodnaya Volya,Founder's brother executed as a member of its Terrorist Faction,1887,Researched
+G1609,Communist International (Comintern),G1601,Bolsheviks,Founded by,1919,Researched
+G1668,Khmer Rouge (Communist Party of Kampuchea),G1609,Communist International (Comintern),Grew out of Comintern-founded Indochinese Communist Party,1951,Researched
+G1760,United Self-Defense Forces of Colombia (AUC),G1622,FARC (Revolutionary Armed Forces of Colombia),Rival,1997,Researched
+G1719,Provisional Irish Republican Army,G1653,Irish Republican Brotherhood,Successor tradition,1969,Researched
+G1756,Ulster Volunteer Force,G1385,Loyal Orange Institution (Orange Order),Took name of 1912 Orange-backed force; shared members,1966,Researched
+G1720,Rashtriya Swayamsevak Sangh (RSS),G1640,Hindu Mahasabha,Founder had been a member (K. B. Hedgewar),1925,Researched
+G1930,Pamyat,G1885,Black Hundreds,Revived ideology of,1980s,Researched
+G1938,Russian Imperial Movement,G1885,Black Hundreds,Monarchist heir,2002,Researched
+G1885,Black Hundreds,G0618,Eastern Orthodox Church,Orthodox monarchist movement,1905,Researched
+G1937,Rusich (Task Force Rusich),G1807,Wagner Group,Affiliated unit,2014,Researched
 G1441,Ergenekon (alleged network),G0633,Gülen movement (Hizmet),Rival (prosecutions and counter-claims),2008,Researched
-G1672,Kurdistan Workers' Party (PKK),G1634,Grey Wolves (Ülkü Ocakları),Rival,1970s,Researched
-G1926,Nordic Resistance Movement,G1937,Russian Imperial Movement,Members trained by,2016,Researched
-G1912,Knights of the White Camelia,G1913,Ku Klux Klan (first Klan),Contemporary parallel,1867,Researched
+G1673,Kurdistan Workers' Party (PKK),G1635,Grey Wolves (Ülkü Ocakları),Rival,1970s,Researched
+G1927,Nordic Resistance Movement,G1938,Russian Imperial Movement,Members trained by,2016,Researched
+G1913,Knights of the White Camelia,G1914,Ku Klux Klan (first Klan),Contemporary parallel,1867,Researched
 G0003,Cypherpunks,G0005,Extropianism (Extropy Institute),"Overlapping membership (Hal Finney, Tim May, Nick Szabo)",1992,Researched
 G0015,Alcor Life Extension Foundation,G0005,Extropianism (Extropy Institute),Extropy founder Max More became Alcor CEO,2011,Researched
 G0010,Próspera (Honduras charter city),G0081,Seasteading Institute,"Funded via Pronomos Capital, founded by seasteading co-founder Patri Friedman",2019,Researched
@@ -1508,7 +1510,7 @@ G0039,Ape movement (Superstonk and AMC 'apes'),G0091,WallStreetBets,Offshoot (Su
 G0030,Terra–Luna community ('Lunatics'),G0016,Bitcoin maximalism,Rival creed; Terra's reserve fund bought bitcoin (2022),2022,Researched
 G0728,Positivist Church of Brazil (Religion of Humanity),G1027,Saint-Simonians,Comte had been Saint-Simon's secretary,1881,Researched
 G0074,Owenites (Rational Religionists),G0486,Harmony Society,"Bought its town (New Harmony, Indiana)",1825,Researched
-G1194,Kindred of the Kibbo Kift,G1738,Social Credit movement,Adopted its economics (became the Green Shirts),1931,Researched
+G1194,Kindred of the Kibbo Kift,G1739,Social Credit movement,Adopted its economics (became the Green Shirts),1931,Researched
 G0374,International Peace Mission movement (Father Divine),G0397,New Thought,Reported influence (New Thought teachings),1920s,Researched
 G0546,ACTS 17 Collective,G0135,PayPal Mafia,Founded by wife of Founders Fund partner Trae Stephens; Thiel headlined its first event,2024,Researched
 G0123,Hill and Valley Forum,G0135,PayPal Mafia,"Reported overlap (Palantir, SpaceX and Founders Fund circle)",2023,Researched
@@ -1761,16 +1763,16 @@ G1419,Tall Cedars of Lebanon,G1349,Freemasonry (worldwide),Part of tradition (by
 G1445,Gormogons,G1349,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
 G1550,Order of the Holy Sepulchre,G0589,Catholic Church,Part of tradition (by family),,Auto (tradition match)
 G1555,Sovereign Military Order of Malta,G0589,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1585,"Arbeter Fraynd group (Worker's Friend, London)",G0737,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G1595,Bielski partisans,G0737,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G1612,Defenders,G0589,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1628,General Jewish Labour Bund (Bund),G0737,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G1639,Hindu Mahasabha,G0641,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G1641,Hizb ut-Tahrir,G0653,Islam,Part of tradition (by family),,Auto (tradition match)
-G1643,ICOR (Organization for Jewish Colonization in Russia),G0737,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G1654,Islamic Courts Union,G0653,Islam,Part of tradition (by family),,Auto (tradition match)
-G1656,Jamaat-e-Islami,G0653,Islam,Part of tradition (by family),,Auto (tradition match)
-G1700,Night Wolves,G0618,Eastern Orthodox Church,Part of tradition (by family),,Auto (tradition match)
-G1727,Ribbonism,G0589,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1753,"Tradition, Family, Property",G0589,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1835,God's Army (Karen),G0980,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G1586,"Arbeter Fraynd group (Worker's Friend, London)",G0737,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G1596,Bielski partisans,G0737,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G1613,Defenders,G0589,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1629,General Jewish Labour Bund (Bund),G0737,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G1640,Hindu Mahasabha,G0641,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G1642,Hizb ut-Tahrir,G0653,Islam,Part of tradition (by family),,Auto (tradition match)
+G1644,ICOR (Organization for Jewish Colonization in Russia),G0737,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G1655,Islamic Courts Union,G0653,Islam,Part of tradition (by family),,Auto (tradition match)
+G1657,Jamaat-e-Islami,G0653,Islam,Part of tradition (by family),,Auto (tradition match)
+G1701,Night Wolves,G0618,Eastern Orthodox Church,Part of tradition (by family),,Auto (tradition match)
+G1728,Ribbonism,G0589,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1754,"Tradition, Family, Property",G0589,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1836,God's Army (Karen),G0980,Early Christianity,Part of tradition (by family),,Auto (tradition match)
