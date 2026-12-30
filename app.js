@@ -209,8 +209,12 @@ function linkBase(l){
   if (isHubKind(k)) return [...rgb(TH.ctx), 0.35];
   return [...rgb(TH.conn), 0.4];
 }
+let DEGV = null;
+function degreeInView(){ DEGV = new Map(); for (const l of EN.links) { DEGV.set(l.s, (DEGV.get(l.s) || 0) + 1); DEGV.set(l.t, (DEGV.get(l.t) || 0) + 1); } }
+const hubThin = l => { const d = Math.max(DEGV.get(l.s) || 1, DEGV.get(l.t) || 1); return Math.max(0.18, Math.min(1, 2.6 / Math.sqrt(d))); };
 function refreshStyles(full){
   if (!EN) return;
+  if (full || !DEGV) degreeInView();
   if (DYN.has(S.mode) && DYNS.active) { refreshHighlight(); updateLabels(); return; } // dynamics own the colors
   const c = S.sel || S.hover; FOCUS = c ? neighborhood(c) : null;
   const dimRGB = rgb(TH.dim), bg = rgb(TH.bg);
@@ -225,7 +229,7 @@ function refreshStyles(full){
     if (!linkShown(r)) col = [0, 0, 0, 0];
     else if (FOCUS) col = (r.s === c || r.t === c) ? [0, 0, 0, 0] : [...dimRGB, 0.22];
     else if (S.hl && (!hlMatch(r.s) || !hlMatch(r.t))) col = [...dimRGB, 0.3];
-    else col = linkBase(r);
+    else { col = linkBase(r); col[3] *= hubThin(l); }
     l.color = col;
   }
   EN.restyle(); refreshHighlight(); updateLabels();
@@ -233,9 +237,15 @@ function refreshStyles(full){
 function refreshHighlight(){ // fat lines for the focus node's links and the hovered link
   if (!EN) return; const c = S.sel || S.hover; const list = [];
   if (!(DYN.has(S.mode) && DYNS.active && S.mode === "circuit")) {
-    for (const l of EN.links) { const r = l.ref; if (c && (r.s === c || r.t === c) && linkShown(r)) list.push({ s:l.s, t:l.t, color: rgb(r.kind === "P" ? TH.person : r.kind === "M" || r.kind === "W" ? TH.ment : TH.hi) }); }
+    const bgc = rgb(TH.bg), soft = h => mix(rgb(h), bgc, 0.35);
+    const mine = []; for (const l of EN.links) { const r = l.ref; if (c && (r.s === c || r.t === c) && linkShown(r)) mine.push(l); }
+    const busy = mine.length > 36;
+    for (const l of mine) { const r = l.ref; const col = soft(r.kind === "P" ? TH.person : r.kind === "M" || r.kind === "W" ? TH.ment : TH.hi);
+      if (busy && isHubKind(r.kind)) { l.color = [...col, 0.22]; continue; } // many hub links: keep them as faint hairlines
+      list.push({ s:l.s, t:l.t, color: col }); }
+    if (busy) EN.restyle();
     if (S.hoverLink) { const k = EN.links.findIndex(l => l.ref === S.hoverLink); if (k >= 0) list.push({ s:EN.links[k].s, t:EN.links[k].t, color: rgb(TH.hi) }); }
-    EN.setHighlight(list.slice(0, 400));
+    EN.hiMat.linewidth = list.length > 60 ? 0.8 : 1.0; EN.setHighlight(list.slice(0, 120));
   }
   setFlow(list);
 }
@@ -244,7 +254,7 @@ let flowState = null;
 function setFlow(list){
   if (DYN.has(S.mode) && DYNS.active) return;
   if (!list.length) { if (flowState) { EN.setParticles(0); flowState = null; } return; }
-  const per = 2, n = Math.min(600, list.length * per); const P = EN.setParticles(n, 3.6);
+  const per = list.length > 40 ? 1 : 2, n = Math.min(160, list.length * per); const P = EN.setParticles(n, 3.2);
   const c = S.sel || S.hover, ci = c ? EN.idx.get(c) : -1;
   flowState = { P, segs: list.slice(0, Math.ceil(n / per)).map(l => l.s === ci ? [l.s, l.t, l.color] : [l.t, l.s, l.color]), t0: performance.now() };
 }
