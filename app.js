@@ -8,8 +8,8 @@ const root = document.documentElement;
 const dark = () => root.getAttribute("data-theme") === "dark";
 const FAMC = { tech:["#257de0","#338ced"], nrm:["#f47230","#e76624"], rel:["#00b894","#00a888"], anc:["#f2a600","#d28e05"], eso:["#ee7fac","#e24d8b"], fra:["#008a17","#0aac23"], pol:["#6a4ce2","#9887ef"], hate:["#ec4647","#eb6263"] };
 function T(){ return dark()
-  ? { mode:"dark", bg:"#000000", ink:"#f2f1ed", ink2:"#a9a7a0", dim:"#3a3936", ev:"#6d6b65", theme:"#a9a7a0", agency:"#d9d7d0", lin:"#8a8880", auto:"#4a4945", conn:"#4a4945", person:"#d8b46a", ment:"#6f8aa8", ctx:"#3b3a37", hi:"#f2f1ed", hot:"#ffb347", cold:"#5aa9ff", warm:"#ff7a45" }
-  : { mode:"light", bg:"#ffffff", ink:"#111110", ink2:"#6b6b67", dim:"#dedcd5", ev:"#b4b1a9", theme:"#6b6b67", agency:"#2b2a28", lin:"#7d7b75", auto:"#c9c7c0", conn:"#c9c7c0", person:"#a87a1e", ment:"#4f6d8f", ctx:"#d7d5cf", hi:"#111110", hot:"#d9480f", cold:"#1c6fd1", warm:"#e8590c" }; }
+  ? { mode:"dark", bg:"#000000", ink:"#f2f1ed", ink2:"#a9a7a0", dim:"#3a3936", ev:"#6d6b65", theme:"#a9a7a0", agency:"#d9d7d0", lin:"#8a8880", auto:"#4a4945", conn:"#4a4945", person:"#d8b46a", ment:"#6f8aa8", ctx:"#3b3a37", hi:"#f2f1ed", hot:"#ffb347", cold:"#5aa9ff", warm:"#ff7a45", hState:"#4cc9f0", hTheme:"#c9a074", hAgency:"#b5e48c" }
+  : { mode:"light", bg:"#ffffff", ink:"#111110", ink2:"#6b6b67", dim:"#dedcd5", ev:"#b4b1a9", theme:"#6b6b67", agency:"#2b2a28", lin:"#7d7b75", auto:"#c9c7c0", conn:"#c9c7c0", person:"#a87a1e", ment:"#4f6d8f", ctx:"#d7d5cf", hi:"#111110", hot:"#d9480f", cold:"#1c6fd1", warm:"#e8590c", hState:"#0b84a5", hTheme:"#8a5a2b", hAgency:"#5c8a1f" }; }
 let TH = T();
 const famColor = f => FAMC[f] ? FAMC[f][dark() ? 1 : 0] : TH.ink2;
 const TYPE_LABEL = { GOV:"Government / state", WAR:"War / conflict", LAW:"Policy / law", ECON:"Economy / investment", MKT:"Market swing / anomaly", TECH:"Technology / science", CULT:"Culture / society", SOC:"Society / social movements" };
@@ -197,7 +197,7 @@ function startPhysics(alpha){
 function pinSel(id){ if (!EN || !PHYS.has(S.mode)) return; EN.simUnpinAll(); if (id && EN.idx.has(id)) EN.simPin(EN.idx.get(id), true); }
 
 // ---------------- styles ----------------
-function hubColor(n){ return n.sub === "state" ? TH.ink : n.sub === "agency" ? TH.agency : TH.theme; }
+function hubColor(n){ return n.sub === "state" ? TH.hState : n.sub === "agency" ? TH.hAgency : TH.hTheme; }
 function baseColor(n){ return n.kind === "g" ? famColor(n.sub) : n.kind === "h" ? hubColor(n) : TH.ev; }
 function hlMatch(id){ const n = NODE[id]; if (!S.hl || n.kind !== "g") return true; if (S.hl === "bay") return !!(n.flags & 2); if (S.hl === "machine") return !!(n.flags & 1); if (S.hl === "intel") return intelGroups.has(id); if (S.hl === "people") return !!byGroupPeople[id]; return true; }
 function linkBase(l){
@@ -279,8 +279,11 @@ function updateLabels(){
   }
   if (S.hl && !FOCUS) groups.filter(([n]) => hlMatch(n.id)).slice(0, 60).forEach(([n, i]) => list.push({ i, text:n.label, kind:"g", prio: 300 }));
   if (S.mode === "cones" && CONE.past) for (const id of [...CONE.past, ...CONE.future]) { const i = EN.idx.get(id); if (i !== undefined) list.push({ i, text: NODE[id].label, kind:"g", prio: 2000, color: CONE.past.has(id) ? TH.cold : TH.warm }); }
-  if (c) { for (const id of neighborhood(c)) { const i = EN.idx.get(id); if (i !== undefined) list.push({ i, text: NODE[id].label, kind: NODE[id].kind === "h" ? "h" : "g", prio: id === c ? 1e7 : 1e4 + NODE[id].size }); } const i = EN.idx.get(c); if (i !== undefined) list.push({ i, text: NODE[c].label, kind:"hi", prio:1e7, force:true }); }
-  for (const x of EXTRA_LABELS) list.push(x);
+  if (c) { for (const id of neighborhood(c)) { if (id === c) continue; const i = EN.idx.get(id); if (i !== undefined) list.push({ i, text: NODE[id].label, kind: NODE[id].kind === "h" ? "h" : "g", prio: 1e4 + NODE[id].size }); } const i = EN.idx.get(c); if (i !== undefined) list.push({ i, text: NODE[c].label, kind:"hi", prio:1e7, force:true }); }
+  // one label per node: keep the highest-priority entry
+  const best = new Map(); for (const L of list) { if (L.i === undefined) continue; const b = best.get(L.i); if (!b || L.prio > b.prio) best.set(L.i, L); }
+  const dedup = [...best.values()]; for (const x of EXTRA_LABELS) dedup.push(x);
+  list.length = 0; list.push(...dedup);
   $("#labN").textContent = topN ? String(topN) : "off";
   EN.setLabels(list);
 }
@@ -818,7 +821,7 @@ function renderConns(){
 function buildLegend(){
   const lg = $("#legend"); lg.replaceChildren();
   const r1 = el("div", { class:"row" }); for (const [f, name] of D.fam) r1.append(el("span", null, el("span", { class:"sq", style:"background:" + famColor(f) }), name.split(",")[0].split(" &")[0]));
-  const r2 = el("div", { class:"row" }, el("span", null, el("span", { class:"sw", style:"background:" + TH.lin }), "Lineage"), el("span", null, el("span", { class:"sw", style:"background:" + TH.person }), "Person"), el("span", null, el("span", { class:"sw", style:"background:" + TH.ment }), "Cross-reference"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.ink }), "State / region"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.theme }), "Theme"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.agency }), "Agency"), el("span", { class:"muted" }, "Hover anything to read it"));
+  const r2 = el("div", { class:"row" }, el("span", null, el("span", { class:"sw", style:"background:" + TH.lin }), "Lineage"), el("span", null, el("span", { class:"sw", style:"background:" + TH.person }), "Person"), el("span", null, el("span", { class:"sw", style:"background:" + TH.ment }), "Cross-reference"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.hState }), "State / region"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.hTheme }), "Theme"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.hAgency }), "Agency"), el("span", { class:"muted" }, "Hover anything to read it"));
   lg.append(r1, r2);
 }
 // ---------------- theme ----------------
