@@ -79,8 +79,8 @@ function init(){
     const [id, label, kind, sub, st, yr, x2, y2, tx, ty, size, flags, cat, p3, sp, depth, endYear] = n;
     const o = { id, label, kind, sub, st, yr, size, flags, cat, era: kind === "g" ? eraOf(yr) : null, p3, sp, depth: depth === undefined ? -1 : depth, endYear: endYear === undefined ? null : endYear, x: p3[0], y: p3[1], z: p3[2], color:[1,1,1,1] };
     o.val = kind === "g" ? Math.pow(size, 2.2) / 6 : kind === "h" ? Math.pow(size, 2.2) / 5 : Math.pow(size, 2) / 8;
-    o.baseSize = kind === "g" ? 4.6 * Math.cbrt(o.val) : kind === "h" ? 7.2 * Math.cbrt(o.val) : 3.4 * Math.cbrt(o.val);
-    o.shape = kind === "g" ? 0 : kind === "h" ? 1 : 2; o.size = o.baseSize;
+    o.baseSize = kind === "g" ? 4.6 * Math.cbrt(o.val) : kind === "h" ? 9.5 * Math.cbrt(o.val) : 3.4 * Math.cbrt(o.val);
+    o.shape = kind === "e" ? 2 : 0; o.size = o.baseSize;
     NODE[id] = o; NODES.push(o); ADJ[id] = [];
   }
   let k = 0;
@@ -202,12 +202,12 @@ function baseColor(n){ return n.kind === "g" ? famColor(n.sub) : n.kind === "h" 
 function hlMatch(id){ const n = NODE[id]; if (!S.hl || n.kind !== "g") return true; if (S.hl === "bay") return !!(n.flags & 2); if (S.hl === "machine") return !!(n.flags & 1); if (S.hl === "intel") return intelGroups.has(id); if (S.hl === "people") return !!byGroupPeople[id]; return true; }
 function linkBase(l){
   const k = l.kind; const bg = rgb(TH.bg);
-  if (k === "L") return [...rgb(TH.lin), 0.62];
-  if (k === "l") return [...rgb(TH.auto), 0.42];
-  if (k === "P") return [...rgb(TH.person), 0.72];
-  if (k === "M" || k === "W") return [...rgb(TH.ment), 0.5];
-  if (isHubKind(k)) return [...rgb(TH.ctx), 0.55];
-  return [...rgb(TH.conn), 0.6];
+  if (k === "L") return [...rgb(TH.lin), 0.38];
+  if (k === "l") return [...rgb(TH.auto), 0.26];
+  if (k === "P") return [...rgb(TH.person), 0.5];
+  if (k === "M" || k === "W") return [...rgb(TH.ment), 0.32];
+  if (isHubKind(k)) return [...rgb(TH.ctx), 0.35];
+  return [...rgb(TH.conn), 0.4];
 }
 function refreshStyles(full){
   if (!EN) return;
@@ -223,7 +223,7 @@ function refreshStyles(full){
   for (const l of EN.links) {
     const r = l.ref; let col;
     if (!linkShown(r)) col = [0, 0, 0, 0];
-    else if (FOCUS) col = (r.s === c || r.t === c) ? [0, 0, 0, 0] : [...dimRGB, 0.35];
+    else if (FOCUS) col = (r.s === c || r.t === c) ? [0, 0, 0, 0] : [...dimRGB, 0.22];
     else if (S.hl && (!hlMatch(r.s) || !hlMatch(r.t))) col = [...dimRGB, 0.3];
     else col = linkBase(r);
     l.color = col;
@@ -244,7 +244,7 @@ let flowState = null;
 function setFlow(list){
   if (DYN.has(S.mode) && DYNS.active) return;
   if (!list.length) { if (flowState) { EN.setParticles(0); flowState = null; } return; }
-  const per = 2, n = Math.min(600, list.length * per); const P = EN.setParticles(n, 5.5);
+  const per = 2, n = Math.min(600, list.length * per); const P = EN.setParticles(n, 3.6);
   const c = S.sel || S.hover, ci = c ? EN.idx.get(c) : -1;
   flowState = { P, segs: list.slice(0, Math.ceil(n / per)).map(l => l.s === ci ? [l.s, l.t, l.color] : [l.t, l.s, l.color]), t0: performance.now() };
 }
@@ -808,7 +808,7 @@ function renderConns(){
 function buildLegend(){
   const lg = $("#legend"); lg.replaceChildren();
   const r1 = el("div", { class:"row" }); for (const [f, name] of D.fam) r1.append(el("span", null, el("span", { class:"sq", style:"background:" + famColor(f) }), name.split(",")[0].split(" &")[0]));
-  const r2 = el("div", { class:"row" }, el("span", null, el("span", { class:"sw", style:"background:" + TH.lin }), "Lineage"), el("span", null, el("span", { class:"sw", style:"background:" + TH.person }), "Person"), el("span", null, el("span", { class:"sw", style:"background:" + TH.ment }), "Cross-reference"), el("span", null, el("span", { class:"ring", style:"border-color:" + TH.ink }), "State / region"), el("span", null, el("span", { class:"ring", style:"border-color:" + TH.theme }), "Theme"), el("span", null, el("span", { class:"ring", style:"border-color:" + TH.agency }), "Agency"), el("span", { class:"muted" }, "Hover anything to read it"));
+  const r2 = el("div", { class:"row" }, el("span", null, el("span", { class:"sw", style:"background:" + TH.lin }), "Lineage"), el("span", null, el("span", { class:"sw", style:"background:" + TH.person }), "Person"), el("span", null, el("span", { class:"sw", style:"background:" + TH.ment }), "Cross-reference"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.ink }), "State / region"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.theme }), "Theme"), el("span", null, el("span", { class:"sq big", style:"background:" + TH.agency }), "Agency"), el("span", { class:"muted" }, "Hover anything to read it"));
   lg.append(r1, r2);
 }
 // ---------------- theme ----------------

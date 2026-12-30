@@ -185,7 +185,7 @@ class Engine {
     this.uniforms = { uScale:{ value:1 }, uPx:{ value:R.getPixelRatio() }, uFogNear:{ value:600 }, uFogFar:{ value:3000 }, uFogOn:{ value:1 }, uBg:{ value:new THREE.Color(0,0,0) }, uDark:{ value:1 } };
     this.nodeMat = new THREE.ShaderMaterial({ uniforms:this.uniforms, vertexShader:NODE_VS, fragmentShader:NODE_FS, transparent:true, depthWrite:true, depthTest:true });
     this.lineMat = new THREE.ShaderMaterial({ uniforms:this.uniforms, vertexShader:LINE_VS, fragmentShader:LINE_FS, transparent:true, depthWrite:false });
-    this.hiMat = new THREE.LineMaterial({ color:0xffffff, linewidth:2.0, vertexColors:true, transparent:true, depthWrite:false, worldUnits:false });
+    this.hiMat = new THREE.LineMaterial({ color:0xffffff, linewidth:1.25, vertexColors:true, transparent:true, depthWrite:false, worldUnits:false });
     this.partMat = new THREE.ShaderMaterial({ uniforms:this.uniforms, vertexShader:NODE_VS, fragmentShader:NODE_FS, transparent:true, depthWrite:false, blending:THREE.AdditiveBlending });
     this.points = null; this.lineObj = null; this.hiObj = null; this.partObj = null; this.extras = [];
     this.screen = new Float32Array(0); this.sdepth = new Float32Array(0); this.sr = new Float32Array(0);
