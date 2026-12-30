@@ -140,21 +140,22 @@ window.ATLAS_EXTRACT = function(){
       for (const g of gids) if (leadRefs.length) gref[g] = leadRefs.slice(0, 4);
     }
     // pool of 6
-    let qi = 0; await Promise.all(Array.from({ length:2 }, async () => { while (qi < titles.length) { const t = titles[qi++]; try { await one(t); } catch (e) { st.errors++; } await sleep(120); } }));
+    let qi = 0; await Promise.all(Array.from({ length:3 }, async () => { while (qi < titles.length) { const t = titles[qi++]; try { await one(t); } catch (e) { st.errors++; } await sleep(120); } }));
     st.status = "resolving link targets";
     // resolve link targets: redirects → canonical titles, and short descriptions (to tell people apart)
-    const targets = [...new Set(linkUse.map(x => x[2]).concat(acts.flatMap(a => a[4].map(l => l[0]))))];
+    const targets = [...new Set(linkUse.filter(x => x[3]).map(x => x[2]).concat(acts.flatMap(a => a[4].map(l => l[0]))))];
     const resolved = new Map(), desc = new Map();
-    for (let i = 0; i < targets.length; i += 50) {
-      await sleep(150); const j = await api({ action:"query", titles: targets.slice(i, i + 50).join("|"), redirects:"1", prop:"description" });
-      if (!j || !j.query) continue;
+    const batches = []; for (let i = 0; i < targets.length; i += 50) batches.push(i); let bi = 0, bdone = 0;
+    await Promise.all(Array.from({ length:3 }, async () => { while (bi < batches.length) { const i = batches[bi++];
+      await sleep(100); const j = await api({ action:"query", titles: targets.slice(i, i + 50).join("|"), redirects:"1", prop:"description" });
+      if (!j || !j.query) { bdone++; continue; }
       const map = new Map(targets.slice(i, i + 50).map(t => [t, t]));
       for (const n of (j.query.normalized || [])) for (const [k, v] of map) if (v === n.from) map.set(k, n.to);
       for (const r of (j.query.redirects || [])) for (const [k, v] of map) if (v === r.from) map.set(k, r.to);
       for (const [k, v] of map) resolved.set(k, v);
       for (const pg of (j.query.pages || [])) if (pg.description) desc.set(pg.title, pg.description);
-      st.status = "resolving link targets " + Math.min(targets.length, i + 50) + "/" + targets.length;
-    }
+      bdone++; st.status = "resolving link targets " + Math.min(targets.length, bdone * 50) + "/" + targets.length;
+    } }));
     const gidOf = t => { const r = resolved.get(t) || t; return canon.get(norm(r)) || byTitle.get(norm(r)) || null; };
     const isPerson = t => { const d = desc.get(resolved.get(t) || t) || ""; return /\((?:c\.\s*|born |b\. )?\d{1,4}(?:\s*(?:BC|BCE|AD|CE))?\s*[–-]\s*(?:c\.\s*)?\d{0,4}|\(born \d{4}\)|\(born [A-Z][a-z]+ \d{1,2}, \d{4}\)|\(died \d{4}\)|\b(?:\d{1,2}(?:st|nd|rd|th)|\d{4}s)[ -]century (?:[A-Z][a-z]+ )?(?:[a-z]+ )?(?:philosopher|occultist|mystic|theologian|writer|poet|monk|saint|prophet|preacher|king|emperor|priest|bishop|rabbi|scholar|politician|leader|guru)/.test(d); };
     // relations between groups
