@@ -175,7 +175,8 @@ window.ATLAS_EXTRACT = function(){
     const people = []; for (const [pt, m] of ppl) if (m.size >= 2) people.push([pt, desc.get(pt) || "", [...m].map(([g, v]) => [g, v[0], v[1]])]);
     const acts2 = acts.map(a => [a[0], a[1], a[2], a[3], a[4].map(([t, txt]) => [resolved.get(t) || t, txt, gidOf(t) ? 1 : 0, isPerson(t) ? 1 : 0]), a[5]]);
     st.out = { refs, rel, people, acts: acts2, cref, gref, missing, stats:{ articles: titles.length, refs: refs.length, rel: rel.length, people: people.length, acts: acts.length } };
-    st.status = "done";
+    st.status = "saving";
+    try { await window.ATLAS_SAVE(st.out); st.status = "done (saved in this site's browser storage)"; } catch (e) { st.status = "done (not saved: " + e + ")"; }
   }
   run().catch(e => { st.status = "failed: " + e; });
   return st;
@@ -192,3 +193,11 @@ window.ATLAS_PACK = async function(obj){
     b.onclick = async () => { try { await navigator.clipboard.writeText(window.__packed); b.textContent = "Copied " + window.__packed.length + " chars"; } catch (e) { b.textContent = "Copy failed: " + e; } }; }
   return window.__packed.length;
 };
+
+/* Keep the result in this origin's IndexedDB, so it survives the tab navigating away; and offer it as a file download. */
+window.ATLAS_DB = () => new Promise((res, rej) => { const r = indexedDB.open("atlas-extract", 1); r.onupgradeneeded = () => r.result.createObjectStore("kv"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+window.ATLAS_SAVE = async obj => { const db = await window.ATLAS_DB(); await new Promise((res, rej) => { const tx = db.transaction("kv", "readwrite"); tx.objectStore("kv").put(JSON.stringify(obj), "extract_out"); tx.oncomplete = res; tx.onerror = () => rej(tx.error); }); return true; };
+window.ATLAS_LOAD = async () => { const db = await window.ATLAS_DB(); return await new Promise((res, rej) => { const tx = db.transaction("kv", "readonly"); const q = tx.objectStore("kv").get("extract_out"); q.onsuccess = () => res(q.result ? JSON.parse(q.result) : null); q.onerror = () => rej(q.error); }); };
+window.ATLAS_DOWNLOAD = async () => { const obj = (window.__X && window.__X.out) || await window.ATLAS_LOAD(); if (!obj) return "nothing saved";
+  const bytes = new TextEncoder().encode(JSON.stringify(obj)); const gz = new Blob([bytes]).stream().pipeThrough(new CompressionStream("gzip")); const blob = await new Response(gz).blob();
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "atlas_extract_out.json.gz"; document.body.append(a); a.click(); a.remove(); return "download started, " + blob.size + " bytes"; };
