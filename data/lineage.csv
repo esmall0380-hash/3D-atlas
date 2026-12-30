@@ -1,679 +1,743 @@
 ﻿Child ID,Child,Parent ID,Parent,Relationship,Year,Link type
-G0942,Societas Rosicruciana in Anglia,G1005,Freemasonry (worldwide),Masonic offshoot,1865,Researched
-G0943,Societas Rosicruciana in Civitatibus Foederatis,G0942,Societas Rosicruciana in Anglia,Offshoot,1880,Researched
-G0903,Hermetic Order of the Golden Dawn,G0942,Societas Rosicruciana in Anglia,Founded by members,1888,Researched
-G0903,Hermetic Order of the Golden Dawn,G0937,Rosicrucian Brotherhood (manifestos),Inspired by,1888,Researched
-G0948,Stella Matutina,G0903,Hermetic Order of the Golden Dawn,Schism,1903,Researched
-G0875,Alpha et Omega,G0903,Hermetic Order of the Golden Dawn,Schism,1903,Researched
-G0880,A∴A∴,G0903,Hermetic Order of the Golden Dawn,Derived from,1907,Researched
-G0933,Ordo Templi Orientis (O.T.O.),G1005,Freemasonry (worldwide),Fringe-Masonic origin,1904,Researched
-G0933,Ordo Templi Orientis (O.T.O.),G0880,A∴A∴,Adopted Thelema (Crowley),1912,Researched
-G0891,Ecclesia Gnostica Catholica,G0933,Ordo Templi Orientis (O.T.O.),Ecclesiastical arm,1913,Researched
-G0961,Typhonian Order (Typhonian O.T.O.),G0933,Ordo Templi Orientis (O.T.O.),Schism,1955,Researched
-G0945,Society Ordo Templi Orientis (S.O.T.O.),G0933,Ordo Templi Orientis (O.T.O.),Schism,1975,Researched
-G0898,Fraternitas Saturni,G0933,Ordo Templi Orientis (O.T.O.),Influenced by (Thelema),1928,Researched
-G0882,Builders of the Adytum,G0875,Alpha et Omega,Founder trained in,1922,Researched
-G0896,Fraternitas L.V.X. Occulta,G0882,Builders of the Adytum,Founded by former members,1982,Researched
-G0944,Society of the Inner Light,G0875,Alpha et Omega,Founder trained in,1924,Researched
-G0940,Servants of the Light,G0944,Society of the Inner Light,Founded by former member,1965,Researched
-G0886,College and Temple of Thelema (T.O.T.),G0880,A∴A∴,Lineage (Jane Wolfe → Seckler),1973,Researched
-G0931,Ordo Templi Astarte,G0903,Hermetic Order of the Golden Dawn,Influenced by,1970,Researched
-G0879,Astrum Sophia,G0928,Ordo Aurum Solis,Chartered by,2002,Researched
-G0918,Open Source Order of the Golden Dawn,G0903,Hermetic Order of the Golden Dawn,Revival,2001,Researched
-G0905,"Hermetic Order of the Golden Dawn, Inc. (revival)",G0903,Hermetic Order of the Golden Dawn,Revival,1977,Researched
-G0904,Hermetic Order of the Golden Dawn (A.O.),G0875,Alpha et Omega,Revival,1990s,Researched
-G0906,Hermetic Order of the Morning Star International,G0903,Hermetic Order of the Golden Dawn,Revival,,Researched
-G0956,Thelemic Order and Temple of the Golden Dawn,G0903,Hermetic Order of the Golden Dawn,Thelemic revival,1989,Researched
-G0956,Thelemic Order and Temple of the Golden Dawn,G0880,A∴A∴,Influenced by,1989,Researched
-G0908,Holy Order of Ra-Hoor-Khuit (H.O.O.R.),G0880,A∴A∴,Thelemic lineage,1991,Researched
-G0872,Abbey of Thelema,G0880,A∴A∴,Teaches curriculum of,,Researched
-G0925,Order of Thelemic Knights (O.T.K.),G0933,Ordo Templi Orientis (O.T.O.),Founded by former member,1999,Researched
-G0955,Thelemic Gnostic Church of Alexandria (TGCA),G0925,Order of Thelemic Knights (O.T.K.),Religious arm,1999,Researched
-G0892,Ecclesia Gnostica Universalis,G0891,Ecclesia Gnostica Catholica,Influenced by,2000,Researched
-G0917,Neo-Pythagorean Gnostic Church,G0915,Monastery of the Seven Rays,Affiliate,,Researched
-G0916,Neo-Luciferian Church,G0915,Monastery of the Seven Rays,Co-founded by its head,2005,Researched
-G0915,Monastery of the Seven Rays,G0271,Haitian Vodou,Syncretic borrowing,,Researched
-G0926,Ordo Adeptorum Invisiblum (O.A.I.),G0961,Typhonian Order (Typhonian O.T.O.),Influenced by,1979,Researched
-G0900,Gnostic Alchemical Church of Typhon-Christ,G0961,Typhonian Order (Typhonian O.T.O.),Influenced by,,Researched
-G0941,Servants of the Star and the Snake (Societas Stella Serpentis),G0932,Ordo Templi Baphe-Metis (O.T.B.),Founded by members,1994,Researched
-G0932,Ordo Templi Baphe-Metis (O.T.B.),G0880,A∴A∴,Thelemic lineage,1985,Researched
-G0930,Ordo Stella Matutina (modern revival),G0948,Stella Matutina,Revival,,Researched
-G0936,"R.R. et A.C. (Rosae Rubeae et Aureae Crucis, modern)",G0903,Hermetic Order of the Golden Dawn,Inner-order revival,,Researched
-G0890,Druidical Order of the Golden Dawn,G0903,Hermetic Order of the Golden Dawn,Derived from,,Researched
-G0912,Magical Order of the Aurora Aurea,G0903,Hermetic Order of the Golden Dawn,Derived from,,Researched
-G0939,"Rosicrucian Order, AMORC",G0937,Rosicrucian Brotherhood (manifestos),Inspired by,1915,Researched
-G0921,Order of the Golden and Rosy Cross,G0937,Rosicrucian Brotherhood (manifestos),Inspired by,1750s,Researched
-G0897,Fraternitas Rosae Crucis,G0937,Rosicrucian Brotherhood (manifestos),Inspired by,1858,Researched
-G0946,Sodalitas Rosae Crucis et Solis Alati,G0937,Rosicrucian Brotherhood (manifestos),Inspired by,,Researched
-G0938,Rosicrucian Fellowship,G0958,Theosophical Society,Founder came from,1909,Researched
-G0911,Lectorium Rosicrucianum,G0938,Rosicrucian Fellowship,Schism (Dutch branch),1935,Researched
-G0096,Anthroposophy,G0958,Theosophical Society,Schism,1913,Researched
-G0962,United Lodge of Theosophists,G0958,Theosophical Society,Offshoot,1909,Researched
-G0959,Theosophical Society Pasadena,G0958,Theosophical Society,Split (Judge faction),1895,Researched
-G0952,Temple of the People,G0958,Theosophical Society,Offshoot,1898,Researched
-G0399,Liberal Catholic Church,G0435,Old Catholic Church (Union of Utrecht),Episcopal succession via,1916,Researched
-G0399,Liberal Catholic Church,G0958,Theosophical Society,Founded by Theosophists,1916,Researched
-G0053,Fellowship of Friends,G0894,Fourth Way (Gurdjieff Work),Offshoot,1970,Researched
-G1044,Scottish Rite (Southern Jurisdiction),G1005,Freemasonry (worldwide),Appendant body,1801,Researched
-G1052,"York Rite (Royal Arch, Cryptic, Knights Templar)",G1005,Freemasonry (worldwide),Appendant body,,Researched
-G1021,Knights Templar (Masonic),G1052,"York Rite (Royal Arch, Cryptic, Knights Templar)",Part of,,Researched
-G1021,Knights Templar (Masonic),G1124,Knights Templar (medieval),Claimed (legendary) descent,,Researched
-G1045,Shriners International,G1005,Freemasonry (worldwide),Appendant body,1870,Researched
-G1032,Order of the Eastern Star,G1005,Freemasonry (worldwide),Appendant body,1850,Researched
-G1035,Prince Hall Freemasonry,G1005,Freemasonry (worldwide),Branch,1784,Researched
-G1007,Grand Lodge of California (Freemasons),G1005,Freemasonry (worldwide),Grand lodge,1850,Researched
-G1034,Order of Women Freemasons,G1005,Freemasonry (worldwide),Branch,1908,Researched
-G1191,Propaganda Due (P2),G1005,Freemasonry (worldwide),Lodge of the Grand Orient of Italy,1877,Researched
-G1159,Carbonari,G1005,Freemasonry (worldwide),Modeled on,,Researched
-G1154,Bavarian Illuminati,G1005,Freemasonry (worldwide),Recruited through lodges,1777,Researched
-G0913,Martinism,G1005,Freemasonry (worldwide),Grew out of,1880s,Researched
-G0934,Ordre Kabbalistique de la Rose-Croix,G0913,Martinism,Linked (Papus),1888,Researched
-G0077,Order of the Solar Temple,G1124,Knights Templar (medieval),Claimed descent,1984,Researched
-G1128,Order of Christ (Portugal),G1124,Knights Templar (medieval),Successor,1319,Researched
-G0960,Thule Society,G0899,Germanenorden,Offshoot,1918,Researched
-G1184,Nazi Party (NSDAP),G0960,Thule Society,Members sponsored the DAP,1919,Researched
-G0870,Wicca,G0933,Ordo Templi Orientis (O.T.O.),Founder drew on (Gardner),1950s,Researched
-G0861,Gardnerian Wicca,G0870,Wicca,Original line,1950s,Researched
-G0854,Alexandrian Wicca,G0861,Gardnerian Wicca,Offshoot,1960s,Researched
-G0858,Dianic Wicca,G0870,Wicca,Offshoot,1971,Researched
-G0949,Temple of Set,G0119,Church of Satan,Schism,1975,Researched
-G0132,First Satanic Church,G0119,Church of Satan,Offshoot,1999,Researched
-G0329,Catholic Church,G0659,Early Christianity,Continuation,,Researched
-G0354,Eastern Orthodox Church,G0659,Early Christianity,East–West Schism,1054,Researched
-G0437,Oriental Orthodox Churches,G0659,Early Christianity,Chalcedonian schism,451,Researched
-G0343,Coptic Orthodox Church,G0437,Oriental Orthodox Churches,Member church,,Researched
-G0355,Ethiopian Orthodox Tewahedo Church,G0437,Oriental Orthodox Churches,Member church,,Researched
-G0669,Gnosticism,G0659,Early Christianity,Heterodox offshoot,2nd c.,Researched
-G0705,Sethianism,G0669,Gnosticism,School of,,Researched
-G0680,Manichaeism,G0669,Gnosticism,Influenced by,3rd c.,Researched
-G0680,Manichaeism,G0534,Zoroastrianism,Influenced by,3rd c.,Researched
-G0645,Arianism,G0659,Early Christianity,Heterodox offshoot,4th c.,Researched
-G0313,Assyrian Church of the East,G0659,Early Christianity,Split after Ephesus,431,Researched
-G0693,Paulicians,G0659,Early Christianity,Dualist offshoot,7th c.,Researched
-G0647,Bogomils,G0693,Paulicians,Influenced by,10th c.,Researched
-G0650,Cathars (Albigensians),G0647,Bogomils,Influenced by,12th c.,Researched
-G0443,Protestantism,G0329,Catholic Church,Reformation,1517,Researched
-G0403,Lutheranism,G0443,Protestantism,Branch,1517,Researched
-G0454,Reformed / Presbyterian churches,G0443,Protestantism,Branch,1520s,Researched
-G0671,Huguenots,G0454,Reformed / Presbyterian churches,French Calvinists,1530s,Researched
-G0309,Anglican Communion,G0329,Catholic Church,Break with Rome,1534,Researched
-G0642,Anabaptists,G0443,Protestantism,Radical Reformation,1525,Researched
-G0410,Mennonites,G0642,Anabaptists,Branch,1530s,Researched
-G0308,Amish,G0410,Mennonites,Schism,1693,Researched
-G0371,Hutterites,G0642,Anabaptists,Branch,1528,Researched
-G0412,Methodism,G0309,Anglican Communion,Revival movement,1739,Researched
-G0446,Quakers (Religious Society of Friends),G0443,Protestantism,Dissenting offshoot,1650s,Researched
-G0316,Baptists,G0443,Protestantism,Separatist offshoot,1609,Researched
-G0440,Pentecostalism,G0412,Methodism,Holiness roots,1906,Researched
-G0223,Millerites,G0316,Baptists,Founder from,1830s,Researched
-G0477,Seventh-day Adventist Church,G0223,Millerites,Successor,1863,Researched
-G0297,Advent Christian Church,G0223,Millerites,Successor,1860,Researched
-G0336,Church of God (Seventh Day),G0223,Millerites,Successor,1858,Researched
-G0475,Seventh Day Adventist Reform Movement,G0477,Seventh-day Adventist Church,Schism,1914,Researched
-G0484,Shepherd's Rod (Davidian SDA),G0477,Seventh-day Adventist Church,Schism,1935,Researched
-G0044,Branch Davidians,G0484,Shepherd's Rod (Davidian SDA),Schism,1955,Researched
-G0528,Worldwide Church of God (now Grace Communion International),G0336,Church of God (Seventh Day),Founder from,1934,Researched
-G0441,Philadelphia Church of God,G0528,Worldwide Church of God (now Grace Communion International),Schism,1989,Researched
-G0516,United Church of God,G0528,Worldwide Church of God (now Grace Communion International),Schism,1995,Researched
-G0401,Living Church of God,G0528,Worldwide Church of God (now Grace Communion International),Schism,1998,Researched
-G0458,Restored Church of God,G0528,Worldwide Church of God (now Grace Communion International),Schism,1999,Researched
-G0320,Bible Student movement,G0223,Millerites,Adventist influence,1870s,Researched
-G0384,Jehovah's Witnesses,G0320,Bible Student movement,Schism (Rutherford),1931,Researched
-G0345,Dawn Bible Students Association,G0320,Bible Student movement,Branch,1929,Researched
-G0398,Laymen's Home Missionary Movement,G0320,Bible Student movement,Branch,1919,Researched
-G0495,Strangite Church (Latter Day Saints),G0338,Church of Jesus Christ of Latter-day Saints,Succession crisis,1844,Researched
-G0335,Church of Christ (Temple Lot),G0338,Church of Jesus Christ of Latter-day Saints,Succession crisis,1863,Researched
-G0505,The Church of Jesus Christ (Bickertonite),G0338,Church of Jesus Christ of Latter-day Saints,Succession crisis (Rigdonite),1862,Researched
-G0341,Community of Christ,G0338,Church of Jesus Christ of Latter-day Saints,Succession crisis (RLDS),1860,Researched
-G0456,Remnant Church of Jesus Christ of Latter Day Saints,G0341,Community of Christ,Schism,2000,Researched
-G0457,Restoration Branches,G0341,Community of Christ,Schism,1980s,Researched
-G0055,Fundamentalist Church of Jesus Christ of Latter-Day Saints (FLDS),G0338,Church of Jesus Christ of Latter-day Saints,Polygamist split,1930s,Researched
-G0330,Centennial Park group,G0055,Fundamentalist Church of Jesus Christ of Latter-Day Saints (FLDS),Schism,1986,Researched
-G0310,Apostolic United Brethren,G0338,Church of Jesus Christ of Latter-day Saints,Polygamist split,1954,Researched
-G0397,Latter Day Church of Christ (Kingston clan),G0338,Church of Jesus Christ of Latter-day Saints,Polygamist split,1935,Researched
-G0006,Mormon Transhumanist Association,G0338,Church of Jesus Christ of Latter-day Saints,Members' movement,2006,Researched
-G0436,Opus Dei,G0329,Catholic Church,Personal prelature,1928,Researched
-G0618,Society of Jesus (Jesuits),G0329,Catholic Church,Religious order,1540,Researched
-G0250,Jesuit reductions,G0618,Society of Jesus (Jesuits),Missions run by,1609,Researched
-G0582,Jesuit Refugee Service,G0618,Society of Jesus (Jesuits),Work of,1980,Researched
-G0583,Jesuit Volunteer Corps,G0618,Society of Jesus (Jesuits),Work of,1956,Researched
-G0607,Pope's Worldwide Prayer Network (Apostleship of Prayer),G0618,Society of Jesus (Jesuits),Work of,1844,Researched
-G1146,Monita Secreta (alleged Jesuit secret instructions),G0618,Society of Jesus (Jesuits),Forgery attributed to,1614,Researched
-G0585,Legion of Christ / Regnum Christi,G0329,Catholic Church,Congregation,1941,Researched
-G0438,Palmarian Catholic Church,G0329,Catholic Church,Schism,1978,Researched
-G0435,Old Catholic Church (Union of Utrecht),G0329,Catholic Church,Schism,1724 / 1870s,Researched
-G0492,Society of Saint Pius X,G0329,Catholic Church,Traditionalist split,1970,Researched
-G1018,Knights of Columbus,G0329,Catholic Church,Catholic fraternal order,1882,Researched
-G0217,World Peace and Unification Sanctuary (Rod of Iron),G0210,Unification Church (Family Federation),Schism,2013,Researched
-G0115,Christian Science,G0443,Protestantism,New religious offshoot,1879,Researched
-G0164,New Thought,G0115,Christian Science,Parallel (Quimby roots),1880s,Researched
-G0519,Unity Church,G0164,New Thought,Branch,1889,Researched
-G0078,Peoples Temple,G0334,Christian Church (Disciples of Christ),Affiliated congregation,1960s,Researched
-G0498,Sunni Islam,G0381,Islam,Branch,632,Researched
-G0485,Shia Islam,G0381,Islam,Branch,632,Researched
-G0511,Twelver Shia Islam,G0485,Shia Islam,Branch,874,Researched
-G0382,Ismailism,G0485,Shia Islam,Branch,765,Researched
-G0531,Zaydism,G0485,Shia Islam,Branch,740,Researched
-G0431,Nizari Ismailis,G0382,Ismailism,Schism,1094,Researched
-G0692,Order of Assassins (Nizari state),G0431,Nizari Ismailis,Military arm,1090,Researched
-G0353,Druze,G0382,Ismailism,Offshoot,1017,Researched
-G0303,Alawites,G0485,Shia Islam,Offshoot,9th c.,Researched
-G0677,Kharijites,G0381,Islam,Secession,657,Researched
-G0373,Ibadism,G0677,Kharijites,Moderate successor,7th c.,Researched
-G0318,Bektashi order,G0496,Sufism,Sufi order,13th c.,Researched
-G0496,Sufism,G0381,Islam,Mystical tradition,8th c.,Researched
-G0524,Wahhabism,G0498,Sunni Islam,Reform movement,1740s,Researched
-G0463,Salafism,G0498,Sunni Islam,Reform movement,19th c.,Researched
-G0347,Deobandi movement,G0498,Sunni Islam,Revivalist school,1867,Researched
-G1181,Muslim Brotherhood,G0498,Sunni Islam,Islamist movement,1928,Researched
-G1234,Hamas,G1181,Muslim Brotherhood,Palestinian branch,1987,Researched
-G0301,Ahmadiyya,G0498,Sunni Islam,Messianic offshoot,1889,Researched
-G0112,Bábism,G0511,Twelver Shia Islam,Messianic offshoot,1844,Researched
-G0106,Bahá'í Faith,G0112,Bábism,Successor,1863,Researched
-G0157,Moorish Science Temple of America,G0381,Islam,Syncretic borrowing,1913,Researched
-G0161,Nation of Islam,G0157,Moorish Science Temple of America,Founder influenced by,1930,Researched
-G0133,Five-Percent Nation,G0161,Nation of Islam,Offshoot,1964,Researched
-G0307,American Society of Muslims (W. D. Mohammed),G0161,Nation of Islam,Transformed into Sunni body,1975,Researched
-G0363,Gülen movement (Hizmet),G0498,Sunni Islam,Nurcu-derived movement,1970s,Researched
-G1235,Hezbollah,G0511,Twelver Shia Islam,Militant movement,1982,Researched
-G1236,Houthis (Ansar Allah),G0531,Zaydism,Zaydi revivalist movement,1990s,Researched
-G1248,Taliban,G0347,Deobandi movement,Madrasa roots,1994,Researched
-G1233,Al-Qaeda,G0463,Salafism,Salafi-jihadist,1988,Researched
-G1239,Islamic State (ISIS),G1233,Al-Qaeda,Split from (AQI),2014,Researched
-G0091,Ahmadi Religion of Peace and Light,G0511,Twelver Shia Islam,Offshoot,1999,Researched
-G0107,Bawa Muhaiyaddeen Fellowship,G0496,Sufism,Sufi community,1971,Researched
-G0198,Sufi Ruhaniat International,G0496,Sufism,Sufi order (Inayati line),1977,Researched
-G0695,Pharisees,G0449,Rabbinic Judaism,Predecessor of,,Researched
-G0367,Hasidic Judaism,G0449,Rabbinic Judaism,Revival movement,1740s,Researched
-G0331,Chabad-Lubavitch,G0367,Hasidic Judaism,Dynasty,1775,Researched
-G0366,Haredi Judaism,G0449,Rabbinic Judaism,Ultra-Orthodox,19th c.,Researched
-G0414,Modern Orthodox Judaism,G0449,Rabbinic Judaism,Movement,19th c.,Researched
-G0453,Reform Judaism,G0449,Rabbinic Judaism,Movement,1810s,Researched
-G0342,Conservative (Masorti) Judaism,G0453,Reform Judaism,Positive-Historical reaction,1880s,Researched
-G0452,Reconstructionist Judaism,G0342,Conservative (Masorti) Judaism,Offshoot,1922,Researched
-G0370,Humanistic Judaism,G0453,Reform Judaism,Offshoot,1963,Researched
-G0392,Karaite Judaism,G0449,Rabbinic Judaism,Rejected Talmud,8th c.,Researched
-G0701,Sabbateans,G0449,Rabbinic Judaism,Messianic movement,1665,Researched
-G0667,Frankists,G0701,Sabbateans,Offshoot,1750s,Researched
-G0658,Dönmeh,G0701,Sabbateans,Offshoot,1683,Researched
-G0146,Kabbalah Centre,G0449,Rabbinic Judaism,Popularized Kabbalah,1965,Researched
-G0508,Theravada,G0328,Buddhism,School,,Researched
-G0404,Mahayana,G0328,Buddhism,School,,Researched
-G0523,Vajrayana (Tibetan Buddhism),G0404,Mahayana,Tantric development,7th c.,Researched
-G0532,Zen (Chan),G0404,Mahayana,School,6th c. (Chan),Researched
-G0389,Jōdo Shinshū (Shin Buddhism),G0404,Mahayana,Pure Land school,1224,Researched
-G0428,Nichiren Shōshū,G0404,Mahayana,School,1253,Researched
-G0194,Soka Gakkai,G0428,Nichiren Shōshū,Lay organization (split 1991),1930,Researched
-G0043,Aum Shinrikyo,G0523,Vajrayana (Tibetan Buddhism),Borrowed doctrine,1984,Researched
-G0092,Aleph,G0043,Aum Shinrikyo,Successor,2000,Researched
-G0137,Hikari no Wa,G0043,Aum Shinrikyo,Splinter,2007,Researched
-G0510,Triratna Buddhist Community,G0328,Buddhism,Western order,1967,Researched
-G0349,Diamond Way Buddhism,G0523,Vajrayana (Tibetan Buddhism),Karma Kagyu lay network,1972,Researched
-G0208,True Buddha School,G0523,Vajrayana (Tibetan Buddhism),Syncretic school,1975,Researched
-G0421,Navayana (Dalit Buddhism),G0328,Buddhism,Ambedkarite revival,1956,Researched
-G0483,Shambhala International,G0523,Vajrayana (Tibetan Buddhism),Western organization,1970s,Researched
-G0598,Order of Buddhist Contemplatives,G0532,Zen (Chan),Sōtō offshoot,1978,Researched
-G0570,Dharma Realm Buddhist Association,G0404,Mahayana,Chan / Pure Land,1959,Researched
-G0359,Gaudiya Math,G0369,Hinduism,Gaudiya Vaishnava mission,1920,Researched
-G0380,ISKCON (Hare Krishna movement),G0359,Gaudiya Math,Founder's lineage,1966,Researched
-G0188,Self-Realization Fellowship,G0369,Hinduism,Kriya Yoga mission,1920,Researched
-G0207,Transcendental Meditation movement,G0369,Hinduism,Advaita-derived technique,1955,Researched
-G0173,Rajneesh movement (Osho),G0369,Hinduism,Neo-sannyas,1970,Researched
-G0108,Brahma Kumaris,G0369,Hinduism,Offshoot,1936,Researched
-G0094,Ananda Marga,G0369,Hinduism,Tantric movement,1955,Researched
-G0489,Sikhism,G0369,Hinduism,Emerged in a Hindu / Sant milieu,1499,Researched
-G0789,Mithraic Mysteries,G0534,Zoroastrianism,Took name of Mithra,1st c.,Researched
-G0768,Druids (ancient),G0994,Ancient Order of Druids,Romantic revival claimed descent,,Researched
-G0864,"Order of Bards, Ovates and Druids",G0994,Ancient Order of Druids,Revival lineage,1964,Researched
-G1048,United Ancient Order of Druids,G0994,Ancient Order of Druids,Split,1833,Researched
-G0793,Neoplatonist theurgists,G0801,Pythagoreans,Influenced by,3rd c.,Researched
-G0907,Hermeticism,G0749,Cult of Isis,Greco-Egyptian milieu,,Researched
-G1214,American Mafia,G1227,Sicilian Mafia (Cosa Nostra),Offshoot,1890s,Researched
-G1230,Triads (Hongmen criminal groups),G1071,Tiandihui (Heaven and Earth Society),Descendants,1760s,Researched
-G1213,14K Triad,G1230,Triads (Hongmen criminal groups),Faction,1945,Researched
-G1055,Chee Kung Tong (Chinese Freemasons),G1071,Tiandihui (Heaven and Earth Society),Overseas branch,1860s,Researched
-G1218,Chinese American tongs,G1055,Chee Kung Tong (Chinese Freemasons),Offshoots,1850s,Researched
-G1204,Tongmenghui,G1071,Tiandihui (Heaven and Earth Society),Allied with Hongmen,1905,Researched
-G1270,Ku Klux Klan (second Klan),G1268,Ku Klux Klan (first Klan),Revival,1915,Researched
-G1269,Ku Klux Klan (modern factions),G1270,Ku Klux Klan (second Klan),Successors,1950s,Researched
-G1158,Boxers (Righteous and Harmonious Fists),G1073,White Lotus,Sectarian roots,1890s,Researched
-G1157,Black Hand (Unification or Death),G1182,Narodna Odbrana,Radical offshoot,1911,Researched
-G1210,Young Italy,G1159,Carbonari,Founder from,1831,Researched
-G0120,Church of Scientology,G0125,Dianetics (Hubbard Dianetic Research Foundation),Successor,1954,Researched
-G0134,Free Zone (independent Scientology),G0120,Church of Scientology,Breakaway,1982,Researched
-G0180,Ron's Org,G0134,Free Zone (independent Scientology),Network within,1984,Researched
-G0234,Landmark Worldwide,G0232,Erhard Seminars Training (est),Successor,1991,Researched
-G0232,Erhard Seminars Training (est),G0236,Mind Dynamics,Founder trained in,1971,Researched
-G0235,Lifespring,G0236,Mind Dynamics,Founder trained in,1974,Researched
-G0122,Church Universal and Triumphant,G0140,I AM Activity,Ascended Master lineage,1975,Researched
-G0140,I AM Activity,G0958,Theosophical Society,Ascended Master borrowing,1930s,Researched
-G0876,Arcane School / Lucis Trust,G0958,Theosophical Society,Alice Bailey offshoot,1922,Researched
+G0964,Societas Rosicruciana in Anglia,G1027,Freemasonry (worldwide),Masonic offshoot,1865,Researched
+G0965,Societas Rosicruciana in Civitatibus Foederatis,G0964,Societas Rosicruciana in Anglia,Offshoot,1880,Researched
+G0925,Hermetic Order of the Golden Dawn,G0964,Societas Rosicruciana in Anglia,Founded by members,1888,Researched
+G0925,Hermetic Order of the Golden Dawn,G0959,Rosicrucian Brotherhood (manifestos),Inspired by,1888,Researched
+G0970,Stella Matutina,G0925,Hermetic Order of the Golden Dawn,Schism,1903,Researched
+G0896,Alpha et Omega,G0925,Hermetic Order of the Golden Dawn,Schism,1903,Researched
+G0901,A∴A∴,G0925,Hermetic Order of the Golden Dawn,Derived from,1907,Researched
+G0955,Ordo Templi Orientis (O.T.O.),G1027,Freemasonry (worldwide),Fringe-Masonic origin,1904,Researched
+G0955,Ordo Templi Orientis (O.T.O.),G0901,A∴A∴,Adopted Thelema (Crowley),1912,Researched
+G0912,Ecclesia Gnostica Catholica,G0955,Ordo Templi Orientis (O.T.O.),Ecclesiastical arm,1913,Researched
+G0983,Typhonian Order (Typhonian O.T.O.),G0955,Ordo Templi Orientis (O.T.O.),Schism,1955,Researched
+G0967,Society Ordo Templi Orientis (S.O.T.O.),G0955,Ordo Templi Orientis (O.T.O.),Schism,1975,Researched
+G0919,Fraternitas Saturni,G0955,Ordo Templi Orientis (O.T.O.),Influenced by (Thelema),1928,Researched
+G0903,Builders of the Adytum,G0896,Alpha et Omega,Founder trained in,1922,Researched
+G0917,Fraternitas L.V.X. Occulta,G0903,Builders of the Adytum,Founded by former members,1982,Researched
+G0966,Society of the Inner Light,G0896,Alpha et Omega,Founder trained in,1924,Researched
+G0962,Servants of the Light,G0966,Society of the Inner Light,Founded by former member,1965,Researched
+G0907,College and Temple of Thelema (T.O.T.),G0901,A∴A∴,Lineage (Jane Wolfe → Seckler),1973,Researched
+G0953,Ordo Templi Astarte,G0925,Hermetic Order of the Golden Dawn,Influenced by,1970,Researched
+G0900,Astrum Sophia,G0950,Ordo Aurum Solis,Chartered by,2002,Researched
+G0940,Open Source Order of the Golden Dawn,G0925,Hermetic Order of the Golden Dawn,Revival,2001,Researched
+G0927,"Hermetic Order of the Golden Dawn, Inc. (revival)",G0925,Hermetic Order of the Golden Dawn,Revival,1977,Researched
+G0926,Hermetic Order of the Golden Dawn (A.O.),G0896,Alpha et Omega,Revival,1990s,Researched
+G0928,Hermetic Order of the Morning Star International,G0925,Hermetic Order of the Golden Dawn,Revival,,Researched
+G0978,Thelemic Order and Temple of the Golden Dawn,G0925,Hermetic Order of the Golden Dawn,Thelemic revival,1989,Researched
+G0978,Thelemic Order and Temple of the Golden Dawn,G0901,A∴A∴,Influenced by,1989,Researched
+G0930,Holy Order of Ra-Hoor-Khuit (H.O.O.R.),G0901,A∴A∴,Thelemic lineage,1991,Researched
+G0893,Abbey of Thelema,G0901,A∴A∴,Teaches curriculum of,,Researched
+G0947,Order of Thelemic Knights (O.T.K.),G0955,Ordo Templi Orientis (O.T.O.),Founded by former member,1999,Researched
+G0977,Thelemic Gnostic Church of Alexandria (TGCA),G0947,Order of Thelemic Knights (O.T.K.),Religious arm,1999,Researched
+G0913,Ecclesia Gnostica Universalis,G0912,Ecclesia Gnostica Catholica,Influenced by,2000,Researched
+G0939,Neo-Pythagorean Gnostic Church,G0937,Monastery of the Seven Rays,Affiliate,,Researched
+G0938,Neo-Luciferian Church,G0937,Monastery of the Seven Rays,Co-founded by its head,2005,Researched
+G0937,Monastery of the Seven Rays,G0277,Haitian Vodou,Syncretic borrowing,,Researched
+G0948,Ordo Adeptorum Invisiblum (O.A.I.),G0983,Typhonian Order (Typhonian O.T.O.),Influenced by,1979,Researched
+G0921,Gnostic Alchemical Church of Typhon-Christ,G0983,Typhonian Order (Typhonian O.T.O.),Influenced by,,Researched
+G0963,Servants of the Star and the Snake (Societas Stella Serpentis),G0954,Ordo Templi Baphe-Metis (O.T.B.),Founded by members,1994,Researched
+G0954,Ordo Templi Baphe-Metis (O.T.B.),G0901,A∴A∴,Thelemic lineage,1985,Researched
+G0952,Ordo Stella Matutina (modern revival),G0970,Stella Matutina,Revival,,Researched
+G0958,"R.R. et A.C. (Rosae Rubeae et Aureae Crucis, modern)",G0925,Hermetic Order of the Golden Dawn,Inner-order revival,,Researched
+G0911,Druidical Order of the Golden Dawn,G0925,Hermetic Order of the Golden Dawn,Derived from,,Researched
+G0934,Magical Order of the Aurora Aurea,G0925,Hermetic Order of the Golden Dawn,Derived from,,Researched
+G0961,"Rosicrucian Order, AMORC",G0959,Rosicrucian Brotherhood (manifestos),Inspired by,1915,Researched
+G0943,Order of the Golden and Rosy Cross,G0959,Rosicrucian Brotherhood (manifestos),Inspired by,1750s,Researched
+G0918,Fraternitas Rosae Crucis,G0959,Rosicrucian Brotherhood (manifestos),Inspired by,1858,Researched
+G0968,Sodalitas Rosae Crucis et Solis Alati,G0959,Rosicrucian Brotherhood (manifestos),Inspired by,,Researched
+G0960,Rosicrucian Fellowship,G0980,Theosophical Society,Founder came from,1909,Researched
+G0933,Lectorium Rosicrucianum,G0960,Rosicrucian Fellowship,Schism (Dutch branch),1935,Researched
+G0099,Anthroposophy,G0980,Theosophical Society,Schism,1913,Researched
+G0984,United Lodge of Theosophists,G0980,Theosophical Society,Offshoot,1909,Researched
+G0981,Theosophical Society Pasadena,G0980,Theosophical Society,Split (Judge faction),1895,Researched
+G0974,Temple of the People,G0980,Theosophical Society,Offshoot,1898,Researched
+G0411,Liberal Catholic Church,G0447,Old Catholic Church (Union of Utrecht),Episcopal succession via,1916,Researched
+G0411,Liberal Catholic Church,G0980,Theosophical Society,Founded by Theosophists,1916,Researched
+G0054,Fellowship of Friends,G0915,Fourth Way (Gurdjieff Work),Offshoot,1970,Researched
+G1066,Scottish Rite (Southern Jurisdiction),G1027,Freemasonry (worldwide),Appendant body,1801,Researched
+G1074,"York Rite (Royal Arch, Cryptic, Knights Templar)",G1027,Freemasonry (worldwide),Appendant body,,Researched
+G1043,Knights Templar (Masonic),G1074,"York Rite (Royal Arch, Cryptic, Knights Templar)",Part of,,Researched
+G1043,Knights Templar (Masonic),G1146,Knights Templar (medieval),Claimed (legendary) descent,,Researched
+G1067,Shriners International,G1027,Freemasonry (worldwide),Appendant body,1870,Researched
+G1054,Order of the Eastern Star,G1027,Freemasonry (worldwide),Appendant body,1850,Researched
+G1057,Prince Hall Freemasonry,G1027,Freemasonry (worldwide),Branch,1784,Researched
+G1029,Grand Lodge of California (Freemasons),G1027,Freemasonry (worldwide),Grand lodge,1850,Researched
+G1056,Order of Women Freemasons,G1027,Freemasonry (worldwide),Branch,1908,Researched
+G1214,Propaganda Due (P2),G1027,Freemasonry (worldwide),Lodge of the Grand Orient of Italy,1877,Researched
+G1181,Carbonari,G1027,Freemasonry (worldwide),Modeled on,,Researched
+G1176,Bavarian Illuminati,G1027,Freemasonry (worldwide),Recruited through lodges,1777,Researched
+G0935,Martinism,G1027,Freemasonry (worldwide),Grew out of,1880s,Researched
+G0956,Ordre Kabbalistique de la Rose-Croix,G0935,Martinism,Linked (Papus),1888,Researched
+G0079,Order of the Solar Temple,G1146,Knights Templar (medieval),Claimed descent,1984,Researched
+G1150,Order of Christ (Portugal),G1146,Knights Templar (medieval),Successor,1319,Researched
+G0982,Thule Society,G0920,Germanenorden,Offshoot,1918,Researched
+G1207,Nazi Party (NSDAP),G0982,Thule Society,Members sponsored the DAP,1919,Researched
+G0891,Wicca,G0955,Ordo Templi Orientis (O.T.O.),Founder drew on (Gardner),1950s,Researched
+G0882,Gardnerian Wicca,G0891,Wicca,Original line,1950s,Researched
+G0875,Alexandrian Wicca,G0882,Gardnerian Wicca,Offshoot,1960s,Researched
+G0879,Dianic Wicca,G0891,Wicca,Offshoot,1971,Researched
+G0971,Temple of Set,G0122,Church of Satan,Schism,1975,Researched
+G0135,First Satanic Church,G0122,Church of Satan,Offshoot,1999,Researched
+G0339,Catholic Church,G0680,Early Christianity,Continuation,,Researched
+G0364,Eastern Orthodox Church,G0680,Early Christianity,East–West Schism,1054,Researched
+G0450,Oriental Orthodox Churches,G0680,Early Christianity,Chalcedonian schism,451,Researched
+G0353,Coptic Orthodox Church,G0450,Oriental Orthodox Churches,Member church,,Researched
+G0366,Ethiopian Orthodox Tewahedo Church,G0450,Oriental Orthodox Churches,Member church,,Researched
+G0690,Gnosticism,G0680,Early Christianity,Heterodox offshoot,2nd c.,Researched
+G0726,Sethianism,G0690,Gnosticism,School of,,Researched
+G0701,Manichaeism,G0690,Gnosticism,Influenced by,3rd c.,Researched
+G0701,Manichaeism,G0549,Zoroastrianism,Influenced by,3rd c.,Researched
+G0666,Arianism,G0680,Early Christianity,Heterodox offshoot,4th c.,Researched
+G0322,Assyrian Church of the East,G0680,Early Christianity,Split after Ephesus,431,Researched
+G0714,Paulicians,G0680,Early Christianity,Dualist offshoot,7th c.,Researched
+G0668,Bogomils,G0714,Paulicians,Influenced by,10th c.,Researched
+G0671,Cathars (Albigensians),G0668,Bogomils,Influenced by,12th c.,Researched
+G0457,Protestantism,G0339,Catholic Church,Reformation,1517,Researched
+G0415,Lutheranism,G0457,Protestantism,Branch,1517,Researched
+G0468,Reformed / Presbyterian churches,G0457,Protestantism,Branch,1520s,Researched
+G0692,Huguenots,G0468,Reformed / Presbyterian churches,French Calvinists,1530s,Researched
+G0317,Anglican Communion,G0339,Catholic Church,Break with Rome,1534,Researched
+G0663,Anabaptists,G0457,Protestantism,Radical Reformation,1525,Researched
+G0422,Mennonites,G0663,Anabaptists,Branch,1530s,Researched
+G0316,Amish,G0422,Mennonites,Schism,1693,Researched
+G0382,Hutterites,G0663,Anabaptists,Branch,1528,Researched
+G0424,Methodism,G0317,Anglican Communion,Revival movement,1739,Researched
+G0460,Quakers (Religious Society of Friends),G0457,Protestantism,Dissenting offshoot,1650s,Researched
+G0325,Baptists,G0457,Protestantism,Separatist offshoot,1609,Researched
+G0454,Pentecostalism,G0424,Methodism,Holiness roots,1906,Researched
+G0226,Millerites,G0325,Baptists,Founder from,1830s,Researched
+G0491,Seventh-day Adventist Church,G0226,Millerites,Successor,1863,Researched
+G0304,Advent Christian Church,G0226,Millerites,Successor,1860,Researched
+G0346,Church of God (Seventh Day),G0226,Millerites,Successor,1858,Researched
+G0489,Seventh Day Adventist Reform Movement,G0491,Seventh-day Adventist Church,Schism,1914,Researched
+G0498,Shepherd's Rod (Davidian SDA),G0491,Seventh-day Adventist Church,Schism,1935,Researched
+G0045,Branch Davidians,G0498,Shepherd's Rod (Davidian SDA),Schism,1955,Researched
+G0543,Worldwide Church of God (now Grace Communion International),G0346,Church of God (Seventh Day),Founder from,1934,Researched
+G0455,Philadelphia Church of God,G0543,Worldwide Church of God (now Grace Communion International),Schism,1989,Researched
+G0531,United Church of God,G0543,Worldwide Church of God (now Grace Communion International),Schism,1995,Researched
+G0413,Living Church of God,G0543,Worldwide Church of God (now Grace Communion International),Schism,1998,Researched
+G0472,Restored Church of God,G0543,Worldwide Church of God (now Grace Communion International),Schism,1999,Researched
+G0329,Bible Student movement,G0226,Millerites,Adventist influence,1870s,Researched
+G0396,Jehovah's Witnesses,G0329,Bible Student movement,Schism (Rutherford),1931,Researched
+G0355,Dawn Bible Students Association,G0329,Bible Student movement,Branch,1929,Researched
+G0410,Laymen's Home Missionary Movement,G0329,Bible Student movement,Branch,1919,Researched
+G0509,Strangite Church (Latter Day Saints),G0348,Church of Jesus Christ of Latter-day Saints,Succession crisis,1844,Researched
+G0345,Church of Christ (Temple Lot),G0348,Church of Jesus Christ of Latter-day Saints,Succession crisis,1863,Researched
+G0519,The Church of Jesus Christ (Bickertonite),G0348,Church of Jesus Christ of Latter-day Saints,Succession crisis (Rigdonite),1862,Researched
+G0351,Community of Christ,G0348,Church of Jesus Christ of Latter-day Saints,Succession crisis (RLDS),1860,Researched
+G0470,Remnant Church of Jesus Christ of Latter Day Saints,G0351,Community of Christ,Schism,2000,Researched
+G0471,Restoration Branches,G0351,Community of Christ,Schism,1980s,Researched
+G0056,Fundamentalist Church of Jesus Christ of Latter-Day Saints (FLDS),G0348,Church of Jesus Christ of Latter-day Saints,Polygamist split,1930s,Researched
+G0340,Centennial Park group,G0056,Fundamentalist Church of Jesus Christ of Latter-Day Saints (FLDS),Schism,1986,Researched
+G0319,Apostolic United Brethren,G0348,Church of Jesus Christ of Latter-day Saints,Polygamist split,1954,Researched
+G0409,Latter Day Church of Christ (Kingston clan),G0348,Church of Jesus Christ of Latter-day Saints,Polygamist split,1935,Researched
+G0006,Mormon Transhumanist Association,G0348,Church of Jesus Christ of Latter-day Saints,Members' movement,2006,Researched
+G0449,Opus Dei,G0339,Catholic Church,Personal prelature,1928,Researched
+G0639,Society of Jesus (Jesuits),G0339,Catholic Church,Religious order,1540,Researched
+G0254,Jesuit reductions,G0639,Society of Jesus (Jesuits),Missions run by,1609,Researched
+G0600,Jesuit Refugee Service,G0639,Society of Jesus (Jesuits),Work of,1980,Researched
+G0601,Jesuit Volunteer Corps,G0639,Society of Jesus (Jesuits),Work of,1956,Researched
+G0628,Pope's Worldwide Prayer Network (Apostleship of Prayer),G0639,Society of Jesus (Jesuits),Work of,1844,Researched
+G1168,Monita Secreta (alleged Jesuit secret instructions),G0639,Society of Jesus (Jesuits),Forgery attributed to,1614,Researched
+G0605,Legion of Christ / Regnum Christi,G0339,Catholic Church,Congregation,1941,Researched
+G0452,Palmarian Catholic Church,G0339,Catholic Church,Schism,1978,Researched
+G0447,Old Catholic Church (Union of Utrecht),G0339,Catholic Church,Schism,1724 / 1870s,Researched
+G0506,Society of Saint Pius X,G0339,Catholic Church,Traditionalist split,1970,Researched
+G1040,Knights of Columbus,G0339,Catholic Church,Catholic fraternal order,1882,Researched
+G0220,World Peace and Unification Sanctuary (Rod of Iron),G0213,Unification Church (Family Federation),Schism,2013,Researched
+G0118,Christian Science,G0457,Protestantism,New religious offshoot,1879,Researched
+G0167,New Thought,G0118,Christian Science,Parallel (Quimby roots),1880s,Researched
+G0534,Unity Church,G0167,New Thought,Branch,1889,Researched
+G0080,Peoples Temple,G0344,Christian Church (Disciples of Christ),Affiliated congregation,1960s,Researched
+G0512,Sunni Islam,G0392,Islam,Branch,632,Researched
+G0499,Shia Islam,G0392,Islam,Branch,632,Researched
+G0526,Twelver Shia Islam,G0499,Shia Islam,Branch,874,Researched
+G0393,Ismailism,G0499,Shia Islam,Branch,765,Researched
+G0546,Zaydism,G0499,Shia Islam,Branch,740,Researched
+G0443,Nizari Ismailis,G0393,Ismailism,Schism,1094,Researched
+G0713,Order of Assassins (Nizari state),G0443,Nizari Ismailis,Military arm,1090,Researched
+G0363,Druze,G0393,Ismailism,Offshoot,1017,Researched
+G0310,Alawites,G0499,Shia Islam,Offshoot,9th c.,Researched
+G0698,Kharijites,G0392,Islam,Secession,657,Researched
+G0384,Ibadism,G0698,Kharijites,Moderate successor,7th c.,Researched
+G0327,Bektashi order,G0510,Sufism,Sufi order,13th c.,Researched
+G0510,Sufism,G0392,Islam,Mystical tradition,8th c.,Researched
+G0539,Wahhabism,G0512,Sunni Islam,Reform movement,1740s,Researched
+G0477,Salafism,G0512,Sunni Islam,Reform movement,19th c.,Researched
+G0357,Deobandi movement,G0512,Sunni Islam,Revivalist school,1867,Researched
+G1204,Muslim Brotherhood,G0512,Sunni Islam,Islamist movement,1928,Researched
+G1268,Hamas,G1204,Muslim Brotherhood,Palestinian branch,1987,Researched
+G0308,Ahmadiyya,G0512,Sunni Islam,Messianic offshoot,1889,Researched
+G0115,Bábism,G0526,Twelver Shia Islam,Messianic offshoot,1844,Researched
+G0109,Bahá'í Faith,G0115,Bábism,Successor,1863,Researched
+G0160,Moorish Science Temple of America,G0392,Islam,Syncretic borrowing,1913,Researched
+G0164,Nation of Islam,G0160,Moorish Science Temple of America,Founder influenced by,1930,Researched
+G0136,Five-Percent Nation,G0164,Nation of Islam,Offshoot,1964,Researched
+G0315,American Society of Muslims (W. D. Mohammed),G0164,Nation of Islam,Transformed into Sunni body,1975,Researched
+G0374,Gülen movement (Hizmet),G0512,Sunni Islam,Nurcu-derived movement,1970s,Researched
+G1269,Hezbollah,G0526,Twelver Shia Islam,Militant movement,1982,Researched
+G1271,Houthis (Ansar Allah),G0546,Zaydism,Zaydi revivalist movement,1990s,Researched
+G1287,Taliban,G0357,Deobandi movement,Madrasa roots,1994,Researched
+G1257,Al-Qaeda,G0477,Salafism,Salafi-jihadist,1988,Researched
+G1275,Islamic State (ISIS),G1257,Al-Qaeda,Split from (AQI),2014,Researched
+G0094,Ahmadi Religion of Peace and Light,G0526,Twelver Shia Islam,Offshoot,1999,Researched
+G0110,Bawa Muhaiyaddeen Fellowship,G0510,Sufism,Sufi community,1971,Researched
+G0201,Sufi Ruhaniat International,G0510,Sufism,Sufi order (Inayati line),1977,Researched
+G0716,Pharisees,G0463,Rabbinic Judaism,Predecessor of,,Researched
+G0378,Hasidic Judaism,G0463,Rabbinic Judaism,Revival movement,1740s,Researched
+G0341,Chabad-Lubavitch,G0378,Hasidic Judaism,Dynasty,1775,Researched
+G0377,Haredi Judaism,G0463,Rabbinic Judaism,Ultra-Orthodox,19th c.,Researched
+G0426,Modern Orthodox Judaism,G0463,Rabbinic Judaism,Movement,19th c.,Researched
+G0467,Reform Judaism,G0463,Rabbinic Judaism,Movement,1810s,Researched
+G0352,Conservative (Masorti) Judaism,G0467,Reform Judaism,Positive-Historical reaction,1880s,Researched
+G0466,Reconstructionist Judaism,G0352,Conservative (Masorti) Judaism,Offshoot,1922,Researched
+G0381,Humanistic Judaism,G0467,Reform Judaism,Offshoot,1963,Researched
+G0404,Karaite Judaism,G0463,Rabbinic Judaism,Rejected Talmud,8th c.,Researched
+G0722,Sabbateans,G0463,Rabbinic Judaism,Messianic movement,1665,Researched
+G0688,Frankists,G0722,Sabbateans,Offshoot,1750s,Researched
+G0679,Dönmeh,G0722,Sabbateans,Offshoot,1683,Researched
+G0149,Kabbalah Centre,G0463,Rabbinic Judaism,Popularized Kabbalah,1965,Researched
+G0522,Theravada,G0338,Buddhism,School,,Researched
+G0416,Mahayana,G0338,Buddhism,School,,Researched
+G0538,Vajrayana (Tibetan Buddhism),G0416,Mahayana,Tantric development,7th c.,Researched
+G0547,Zen (Chan),G0416,Mahayana,School,6th c. (Chan),Researched
+G0401,Jōdo Shinshū (Shin Buddhism),G0416,Mahayana,Pure Land school,1224,Researched
+G0440,Nichiren Shōshū,G0416,Mahayana,School,1253,Researched
+G0197,Soka Gakkai,G0440,Nichiren Shōshū,Lay organization (split 1991),1930,Researched
+G0044,Aum Shinrikyo,G0538,Vajrayana (Tibetan Buddhism),Borrowed doctrine,1984,Researched
+G0095,Aleph,G0044,Aum Shinrikyo,Successor,2000,Researched
+G0140,Hikari no Wa,G0044,Aum Shinrikyo,Splinter,2007,Researched
+G0525,Triratna Buddhist Community,G0338,Buddhism,Western order,1967,Researched
+G0359,Diamond Way Buddhism,G0538,Vajrayana (Tibetan Buddhism),Karma Kagyu lay network,1972,Researched
+G0211,True Buddha School,G0538,Vajrayana (Tibetan Buddhism),Syncretic school,1975,Researched
+G0433,Navayana (Dalit Buddhism),G0338,Buddhism,Ambedkarite revival,1956,Researched
+G0497,Shambhala International,G0538,Vajrayana (Tibetan Buddhism),Western organization,1970s,Researched
+G0619,Order of Buddhist Contemplatives,G0547,Zen (Chan),Sōtō offshoot,1978,Researched
+G0586,Dharma Realm Buddhist Association,G0416,Mahayana,Chan / Pure Land,1959,Researched
+G0370,Gaudiya Math,G0380,Hinduism,Gaudiya Vaishnava mission,1920,Researched
+G0391,ISKCON (Hare Krishna movement),G0370,Gaudiya Math,Founder's lineage,1966,Researched
+G0191,Self-Realization Fellowship,G0380,Hinduism,Kriya Yoga mission,1920,Researched
+G0210,Transcendental Meditation movement,G0380,Hinduism,Advaita-derived technique,1955,Researched
+G0176,Rajneesh movement (Osho),G0380,Hinduism,Neo-sannyas,1970,Researched
+G0111,Brahma Kumaris,G0380,Hinduism,Offshoot,1936,Researched
+G0097,Ananda Marga,G0380,Hinduism,Tantric movement,1955,Researched
+G0503,Sikhism,G0380,Hinduism,Emerged in a Hindu / Sant milieu,1499,Researched
+G0810,Mithraic Mysteries,G0549,Zoroastrianism,Took name of Mithra,1st c.,Researched
+G0789,Druids (ancient),G1016,Ancient Order of Druids,Romantic revival claimed descent,,Researched
+G0885,"Order of Bards, Ovates and Druids",G1016,Ancient Order of Druids,Revival lineage,1964,Researched
+G1070,United Ancient Order of Druids,G1016,Ancient Order of Druids,Split,1833,Researched
+G0814,Neoplatonist theurgists,G0822,Pythagoreans,Influenced by,3rd c.,Researched
+G0929,Hermeticism,G0770,Cult of Isis,Greco-Egyptian milieu,,Researched
+G1237,American Mafia,G1250,Sicilian Mafia (Cosa Nostra),Offshoot,1890s,Researched
+G1253,Triads (Hongmen criminal groups),G1093,Tiandihui (Heaven and Earth Society),Descendants,1760s,Researched
+G1236,14K Triad,G1253,Triads (Hongmen criminal groups),Faction,1945,Researched
+G1077,Chee Kung Tong (Chinese Freemasons),G1093,Tiandihui (Heaven and Earth Society),Overseas branch,1860s,Researched
+G1241,Chinese American tongs,G1077,Chee Kung Tong (Chinese Freemasons),Offshoots,1850s,Researched
+G1227,Tongmenghui,G1093,Tiandihui (Heaven and Earth Society),Allied with Hongmen,1905,Researched
+G1309,Ku Klux Klan (second Klan),G1307,Ku Klux Klan (first Klan),Revival,1915,Researched
+G1308,Ku Klux Klan (modern factions),G1309,Ku Klux Klan (second Klan),Successors,1950s,Researched
+G1180,Boxers (Righteous and Harmonious Fists),G1095,White Lotus,Sectarian roots,1890s,Researched
+G1179,Black Hand (Unification or Death),G1205,Narodna Odbrana,Radical offshoot,1911,Researched
+G1233,Young Italy,G1181,Carbonari,Founder from,1831,Researched
+G0123,Church of Scientology,G0128,Dianetics (Hubbard Dianetic Research Foundation),Successor,1954,Researched
+G0137,Free Zone (independent Scientology),G0123,Church of Scientology,Breakaway,1982,Researched
+G0183,Ron's Org,G0137,Free Zone (independent Scientology),Network within,1984,Researched
+G0238,Landmark Worldwide,G0236,Erhard Seminars Training (est),Successor,1991,Researched
+G0236,Erhard Seminars Training (est),G0240,Mind Dynamics,Founder trained in,1971,Researched
+G0239,Lifespring,G0240,Mind Dynamics,Founder trained in,1974,Researched
+G0125,Church Universal and Triumphant,G0143,I AM Activity,Ascended Master lineage,1975,Researched
+G0143,I AM Activity,G0980,Theosophical Society,Ascended Master borrowing,1930s,Researched
+G0897,Arcane School / Lucis Trust,G0980,Theosophical Society,Alice Bailey offshoot,1922,Researched
 G0012,Effective altruism,G0015,Rationalist community (LessWrong),Overlapping roots,2010s,Researched
 G0005,Zizians,G0015,Rationalist community (LessWrong),Splinter,2010s,Researched
 G0002,Effective accelerationism (e/acc),G0012,Effective altruism,Reaction against,2022,Researched
-G0025,Dialog,G0035,PayPal Mafia,Co-founder in common (Thiel),2006,Researched
-G0016,Seasteading Institute,G0035,PayPal Mafia,Early funding (Thiel),2008,Researched
-G0013,Network State movement,G0016,Seasteading Institute,Successor idea,2022,Researched
-G0040,Trilateral Commission,G0023,Council on Foreign Relations,Same founder (David Rockefeller),1973,Researched
-G0040,Trilateral Commission,G0018,Bilderberg Meetings,Modeled on,1973,Researched
-G0824,Göbekli Tepe builders,G0831,Natufian burial cult,Successor culture,c. 9500 BCE,Researched
-G0827,Jericho plastered-skull cult,G0831,Natufian burial cult,Successor culture,c. 7000 BCE,Researched
-G0742,Cult of Enki / Ea (Eridu),G0847,"Sumerian temple economy (Eanna, Uruk)",Temple institution,,Researched
-G0747,Cult of Inanna / Ishtar,G0847,"Sumerian temple economy (Eanna, Uruk)",Temple institution (Eanna),,Researched
-G0717,Assinnu and Kurgarrû (cult of Inanna),G0747,Cult of Inanna / Ishtar,Cult personnel of,,Researched
-G0775,Gala / Kalû lamentation priests,G0747,Cult of Inanna / Ishtar,Cult personnel,,Researched
-G0733,Cult of Astarte (Ashtart),G0747,Cult of Inanna / Ishtar,Syncretic descendant,,Researched
-G0739,Cult of Dumuzi / Tammuz,G0747,Cult of Inanna / Ishtar,Consort cult,,Researched
-G0728,Cult of Adonis,G0739,Cult of Dumuzi / Tammuz,Derived from (dying-god cult),,Researched
-G0841,Edubba (Sumerian scribal schools),G0847,"Sumerian temple economy (Eanna, Uruk)",Trained scribes for,,Researched
-G0791,Naditu,G0763,Cult of Shamash,Cloistered women of Shamash (Sippar),,Researched
-G0751,Cult of Marduk (Esagila),G0742,Cult of Enki / Ea (Eridu),Son of Ea (theology),,Researched
-G0725,Chaldean astrologer-priests,G0723,Bārû (Mesopotamian diviners),Successor tradition,,Researched
-G0816,Yahwism (early Israelite religion),G0740,Cult of El,Emerged from Canaanite religion,,Researched
-G0816,Yahwism (early Israelite religion),G0731,Cult of Asherah,Asherah worshipped alongside Yahweh,,Researched
-G0783,Levites and the Aaronide priesthood,G0816,Yahwism (early Israelite religion),Priesthood of,,Researched
-G0792,Nazirites,G0816,Yahwism (early Israelite religion),Vow practice within,,Researched
-G0808,Sons of the prophets (prophetic guilds),G0816,Yahwism (early Israelite religion),Prophetic guilds within,,Researched
-G0700,Rechabites,G0816,Yahwism (early Israelite religion),Ascetic clan within,,Researched
-G0449,Rabbinic Judaism,G0695,Pharisees,Successor,c. 70 CE,Researched
-G0695,Pharisees,G0670,Hasideans,Successor,2nd c. BCE,Researched
-G0663,Essenes,G0670,Hasideans,Successor (likely),2nd c. BCE,Researched
-G0703,Sadducees,G0783,Levites and the Aaronide priesthood,Priestly party,2nd c. BCE,Researched
-G0465,Samaritans,G0816,Yahwism (early Israelite religion),Northern Israelite branch,,Researched
-G0659,Early Christianity,G0704,Second Temple Judaism,Emerged from,c. 30 CE,Researched
-G0704,Second Temple Judaism,G0816,Yahwism (early Israelite religion),Developed from,516 BCE,Researched
-G0695,Pharisees,G0704,Second Temple Judaism,Party within,2nd c. BCE,Researched
-G0712,Zealots,G0704,Second Temple Judaism,Party within,6 CE,Researched
-G0670,Hasideans,G0704,Second Temple Judaism,Party within,2nd c. BCE,Researched
-G0381,Islam,G0659,Early Christianity,Abrahamic tradition (shared prophets),610,Researched
-G0381,Islam,G0449,Rabbinic Judaism,Abrahamic tradition (shared prophets),610,Researched
-G0843,Marzeah (Levantine feasting brotherhoods),G0740,Cult of El,Rites honored El (Ugarit),,Researched
-G0718,Atenism,G0760,Cult of Ra (Heliopolis),Solar theology developed from,,Researched
-G0776,God's Wife of Amun,G0800,Priesthood of Amun (Karnak),Office within,,Researched
-G0782,Kushite cult of Amun (Napata and Meroë),G0800,Priesthood of Amun (Karnak),Adopted from,,Researched
-G0749,Cult of Isis,G0757,Cult of Osiris (Abydos mysteries),Consort cult,,Researched
-G0761,Cult of Serapis,G0715,Apis bull cult,Osiris-Apis fusion,3rd c. BCE,Researched
-G0949,Temple of Set,G0762,Cult of Set (ancient Egypt),Modern revival claims,,Researched
-G0863,Kemetic Orthodoxy,G0760,Cult of Ra (Heliopolis),Revival of Egyptian religion,1988,Researched
-G0812,Vedic priesthood (Śrauta tradition),G0788,Mitanni Indo-Aryan cult,Shared Indo-Aryan gods,,Researched
-G0369,Hinduism,G0812,Vedic priesthood (Śrauta tradition),Developed from,,Researched
-G0814,Vrātya brotherhoods,G0812,Vedic priesthood (Śrauta tradition),Fringe of,,Researched
-G0328,Buddhism,G0819,Śramaṇa movement,Arose from,5th c. BCE,Researched
-G0383,Jainism,G0819,Śramaṇa movement,Arose from,6th c. BCE,Researched
-G0640,Ajivika,G0819,Śramaṇa movement,Arose from,5th c. BCE,Researched
-G0817,Zhou Mandate of Heaven state cult,G0806,Shang royal divination (oracle bones),Successor state cult,c. 1046 BCE,Researched
-G0848,Confucianism,G0817,Zhou Mandate of Heaven state cult,Systematized ritual of,,Researched
-G0850,Legalism,G0848,Confucianism,Rival school,,Researched
-G0684,Mohists,G0848,Confucianism,Rival school,,Researched
-G0502,Taoism,G0772,Fangshi (masters of methods),Absorbed practices of,,Researched
-G0526,Way of the Celestial Masters (Zhengyi Daoism),G0502,Taoism,First organized Daoist church,142,Researched
-G1249,Yellow Turbans,G0502,Taoism,Daoist millenarian sect (Way of Great Peace),184,Researched
-G0494,State Shinto,G0487,Shinto,State form of,1868,Researched
-G0488,Shugendō (yamabushi),G0487,Shinto,Syncretic with Buddhism,,Researched
-G1185,Nippon Kaigi,G0187,Seicho-no-Ie,Founded partly by veterans of,1997,Researched
-G1176,Komeito,G0194,Soka Gakkai,Political party of,1964,Researched
-G0769,Eleusinian Mysteries,G0810,Thesmophoria,Shared Demeter cult,,Researched
-G0799,Orphism,G0767,Dionysian Mysteries,Reformed Dionysian theology,,Researched
-G0811,Thiasos (Dionysian associations),G0767,Dionysian Mysteries,Worshipper associations of,,Researched
-G0851,Platonic Academy,G0801,Pythagoreans,Influenced by,c. 387 BCE,Researched
-G0793,Neoplatonist theurgists,G0851,Platonic Academy,Successor,3rd c.,Researched
-G0852,Stoicism,G0849,Cynicism (Greek philosophy),Grew out of,c. 300 BCE,Researched
-G0840,Delphic Amphictyony,G0796,Oracle of Delphi (cult of Apollo),Protected sanctuary of,,Researched
-G0773,Fetial priests (Fetiales),G0727,College of Pontiffs,Roman priestly college,,Researched
-G0802,Quindecimviri sacris faciundis,G0727,College of Pontiffs,Roman priestly college,,Researched
-G0737,Cult of Cybele (Magna Mater),G0802,Quindecimviri sacris faciundis,Imported on their advice,204 BCE,Researched
-G0803,Roman imperial cult,G0727,College of Pontiffs,Emperor as pontifex maximus,27 BCE,Researched
-G0329,Catholic Church,G0727,College of Pontiffs,Borrowed title 'pontifex maximus',4th–5th c.,Researched
-G0721,Berserkers / Úlfheðnar,G0794,Old Norse religion,Warrior cult of Odin,,Researched
-G0868,Slavic Native Faith (Rodnovery),G0807,Slavic paganism (Arkona),Modern revival,,Researched
-G0869,The Troth,G0794,Old Norse religion,Modern revival,1987,Researched
-G0809,Teotihuacan state cult,G0795,Olmec religion,Mesoamerican successor,,Researched
-G0759,Cult of Quetzalcoatl,G0809,Teotihuacan state cult,Feathered Serpent cult from,,Researched
-G0786,Maya divine kingship (k'uhul ajaw),G0795,Olmec religion,Mesoamerican successor,,Researched
-G0779,Inca sun cult (Virgins of the Sun),G0726,Chavín cult,Andean successor,,Researched
-G0726,Chavín cult,G0833,Norte Chico (Caral) ceremonial centers,Andean successor,,Researched
-G0790,Moche priest-warrior cult,G0726,Chavín cult,Andean successor,,Researched
-G0274,Santería (Lucumí),G0272,Ifá divination priesthood (babalawo),Yoruba roots,,Researched
-G0270,Candomblé,G0272,Ifá divination priesthood (babalawo),Yoruba roots,,Researched
-G1063,Ogboni,G0272,Ifá divination priesthood (babalawo),Yoruba religious society,,Researched
-G1054,Brethren of Purity (Ikhwān al-Ṣafāʾ),G0382,Ismailism,Associated with,,Researched
-G1006,Futuwwa brotherhoods,G0496,Sufism,Sufi-linked chivalry,,Researched
-G0993,Akhi brotherhoods,G1006,Futuwwa brotherhoods,Anatolian form of,,Researched
-G1240,Janissaries,G0318,Bektashi order,Chaplaincy and patron order,,Researched
-G0460,Safavid order,G0496,Sufism,Sufi order,1301,Researched
-G1244,Qizilbash,G0460,Safavid order,Militant followers,15th c.,Researched
-G0511,Twelver Shia Islam,G0460,Safavid order,Imposed as Iran's state religion,1501,Researched
-G0672,Hurufism,G0496,Sufism,Sufi offshoot,1370s,Researched
-G0318,Bektashi order,G0672,Hurufism,Absorbed Hurufi ideas,,Researched
-G1237,Ikkō-ikki,G0389,Jōdo Shinshū (Shin Buddhism),Militant leagues of,15th c.,Researched
-G1246,Sōhei (warrior monks),G0404,Mahayana,Monastic armies,,Researched
-G0238,Beguines and Beghards,G0329,Catholic Church,Lay movement within,12th c.,Researched
-G0239,Brethren of the Common Life,G0329,Catholic Church,Devotio Moderna,1370s,Researched
-G0668,Fraticelli (Spiritual Franciscans),G0577,Franciscans (OFM),Radical wing,13th c.,Researched
-G0368,Hesychasm,G0354,Eastern Orthodox Church,Mystical tradition,,Researched
-G0641,Alumbrados,G0329,Catholic Church,Mystical dissent,1511,Researched
-G0655,Crypto-Jews (Conversos / Marranos),G0449,Rabbinic Judaism,Secret practice,1391,Researched
-G0675,Kakure Kirishitan (hidden Christians),G0329,Catholic Church,Jesuit-era converts went underground,1614,Researched
-G0710,Unitas Fratrum (Bohemian Brethren),G0673,Hussites,Offshoot,1457,Researched
-G0416,Moravian Church,G0710,Unitas Fratrum (Bohemian Brethren),Renewed,1722,Researched
-G1065,Order of Mustard Seed,G0416,Moravian Church,Founded by its leader (Zinzendorf),1715,Researched
-G0014,Pietism,G0403,Lutheranism,Movement within,1670s,Researched
-G0412,Methodism,G0014,Pietism,Influenced by (Moravians),1738,Researched
-G0654,Convulsionnaires of Saint-Médard,G0674,Jansenism,Offshoot,1731,Researched
-G0277,Antonian movement (Kongo),G0329,Catholic Church,Kongolese Catholic offshoot,1704,Researched
-G1242,Mahdist state (Mahdiyya),G0498,Sunni Islam,Millenarian movement,1881,Researched
-G0474,Senussi order (Sanusiyya),G0496,Sufism,Sufi order,1837,Researched
-G1245,Sokoto Caliphate (Qadiriyya jihad),G0445,Qadiriyya order,Led by Qadiri scholar,1804,Researched
-G1238,Imamate of the Caucasus (Naqshbandi muridism),G0419,Naqshbandi order,Led by Naqshbandi imams,1828,Researched
-G0294,Ringatū,G0292,Pai Mārire (Hauhau),Successor,1868,Researched
-G0661,Eight Trigrams sect,G1073,White Lotus,Branch of,18th c.,Researched
-G1158,Boxers (Righteous and Harmonious Fists),G0661,Eight Trigrams sect,Drew on,1890s,Researched
-G1192,Rashtriya Swayamsevak Sangh (RSS),G0369,Hinduism,Hindu nationalist,1925,Researched
-G1247,Taiping Heavenly Kingdom,G0443,Protestantism,Founder read missionary tracts,1851,Researched
-G0974,"Lab Nine (Puharich, Ossining)",G0982,Round Table Foundation (Puharich's Glen Cove laboratory),Successor of founder,1970s,Researched
-G0972,Institute for the Study of Consciousness (Arthur M. Young),G0982,Round Table Foundation (Puharich's Glen Cove laboratory),Founder was core member,1972,Researched
-G0982,Round Table Foundation (Puharich's Glen Cove laboratory),G0979,Parapsychology Foundation,Shared medium (Eileen Garrett),1951,Researched
-G0967,American Society for Psychical Research,G0983,Society for Psychical Research,Modeled on,1885,Researched
-G0971,Institut Métapsychique International,G0983,Society for Psychical Research,Parallel (French metapsychics),1919,Researched
-G0968,Duke Parapsychology Laboratory,G0967,American Society for Psychical Research,Grew from psychical research,1930,Researched
-G0981,Rhine Research Center,G0968,Duke Parapsychology Laboratory,Successor,1962,Researched
-G0978,Parapsychological Association,G0968,Duke Parapsychology Laboratory,Founded on Rhine's proposal,1957,Researched
-G0975,Maimonides dream telepathy laboratory,G0979,Parapsychology Foundation,Funded in part by,,Researched
-G0988,SRI remote viewing program,G0120,Church of Scientology,"Researchers' Scientology background (Puthoff, Swann, Price)",1972,Researched
-G0989,Stargate Project,G0988,SRI remote viewing program,Military continuation,1978,Researched
-G0989,Stargate Project,G0987,Soviet psychotronics research (incl. Military Unit 10003),Created in response to,1970s,Researched
-G0969,Global Consciousness Project,G0980,Princeton Engineering Anomalies Research (PEAR),Spun out of,1998,Researched
-G0991,To The Stars Academy of Arts and Science,G0988,SRI remote viewing program,Co-founder Hal Puthoff led SRI program,2017,Researched
-G0991,To The Stars Academy of Arts and Science,G0977,National Institute for Discovery Science (NIDS),Shared personnel (Puthoff advised NIDS),2017,Researched
-G0973,Institute of Noetic Sciences,G0988,SRI remote viewing program,Founder helped arrange SRI tests of Uri Geller,1972,Researched
-G1151,Ahnenerbe,G0960,Thule Society,Völkisch esoteric milieu,1935,Researched
-G0985,Société de l'Harmonie (Mesmerists),G1005,Freemasonry (worldwide),Modeled on Masonic lodges,1783,Researched
-G0195,Spiritualism,G0985,Société de l'Harmonie (Mesmerists),Mesmerism led into Spiritualism,1848,Researched
-G0983,Society for Psychical Research,G0195,Spiritualism,Founded to test claims of,1882,Researched
-G0990,The Ghost Club,G0195,Spiritualism,Investigated séances,1862,Researched
-G0970,Institut Général Psychologique,G0195,Spiritualism,Tested mediums,1900,Researched
-G1061,Invisible College (Boyle circle),G0937,Rosicrucian Brotherhood (manifestos),Utopian 'invisible' brotherhood ideal (debated),,Researched
-G0914,Martinist orders (incl. Traditional Martinist Order),G0913,Martinism,Orders of,,Researched
-G0873,Agape Lodge (O.T.O.),G0933,Ordo Templi Orientis (O.T.O.),Lodge of,1935,Researched
-G0466,San Francisco Zen Center,G0532,Zen (Chan),Sōtō Zen center,1962,Researched
-G0447,Quanzhen Daoism,G0502,Taoism,School,12th c.,Researched
-G0120,Church of Scientology,G0933,Ordo Templi Orientis (O.T.O.),Founder took part in Agape Lodge working,1946,Researched
-G0359,Gaudiya Math,G0360,Gaudiya Vaishnavism,Mission of,1920,Researched
-G0360,Gaudiya Vaishnavism,G0369,Hinduism,Tradition within,16th c.,Researched
-G0039,The Fellowship ('The Family'),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0042,Ant Hill Kids,G0477,Seventh-day Adventist Church,Part of tradition (by family),,Auto (tradition match)
-G0047,Christian Gospel Mission (JMS / Providence),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0048,Church of the Lamb of God (LeBaron),G0338,Church of Jesus Christ of Latter-day Saints,Part of tradition (by family),,Auto (tradition match)
-G0051,Community Chapel and Bible Training Center,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0052,Ecclesia Athletic Association,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0058,Good News International Church (Shakahola),G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G0059,Grace Road Church,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0060,Heaven's Gate,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0065,Lev Tahor,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0068,Manmin Central Church,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0070,Movement for the Restoration of the Ten Commandments of God,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0075,Ogyen Kunzang Chöling,G0523,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
-G0079,Sodalitium Christianae Vitae,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0080,"Synagogue, Church of All Nations",G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0082,The Family (Anne Hamilton-Byrne),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0084,Tony Alamo Christian Ministries,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0087,Word of Faith Fellowship,G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G0088,"3HO (Healthy, Happy, Holy Organization)",G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0089,Adidam,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0090,Agonshu,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0095,Ananda Sangha,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0098,Apostles of Infinite Love,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0100,Art of Living Foundation,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0101,Arya Samaj,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0102,Asaram Bapu ashrams,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0109,Brahmo Samaj,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0110,Brotherhood of the Cross and Star,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0117,Church of Almighty God (Eastern Lightning),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0118,Church of Bible Understanding,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0125,Dianetics (Hubbard Dianetic Research Foundation),G0120,Church of Scientology,Part of tradition (by family),,Auto (tradition match)
-G0129,Emissaries of Divine Light,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0131,Fiat Lux,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0135,Grail Movement,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0138,Himalayan Institute,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0139,Holy Order of MANS,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0141,Integral Yoga,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0142,Isha Foundation,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0144,Jesus Army,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0145,Jesus Christians,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0147,Kailasa (Nithyananda),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0149,Kripalu Center,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0150,Living Word Fellowship,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0152,Maranatha Campus Ministries,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0153,Mata Amritanandamayi Math (Amma),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0154,Meher Baba movement,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0155,Mentuhui (Disciples Society),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0158,Moral Re-Armament (Initiatives of Change),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0163,New Kadampa Tradition,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0165,Olive Tree (Cheonbugyo),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0166,Oneness Movement (Kalki Bhagavan),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0168,Order of the Star in the East,G0958,Theosophical Society,Part of tradition (by family),,Auto (tradition match)
-G0176,Reiyūkai,G0404,Mahayana,Part of tradition (by family),,Auto (tradition match)
-G0177,Remnant Fellowship,G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G0179,Risshō Kōsei Kai,G0404,Mahayana,Part of tradition (by family),,Auto (tradition match)
-G0182,Sahaja Yoga,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0185,Sathya Sai Baba movement,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0186,Science of Identity Foundation,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0187,Seicho-no-Ie,G0164,New Thought,Part of tradition (by family),,Auto (tradition match)
-G0189,Shincheonji Church of Jesus,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0191,Shinnyo-en,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0192,Shri Ram Chandra Mission (Heartfulness),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0193,Siddha Yoga (SYDA),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0196,Sri Chinmoy Centre,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0200,Summum,G0669,Gnosticism,Part of tradition (by family),,Auto (tradition match)
-G0204,The Brethren (Jim Roberts group),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0206,The Satanic Temple,G0119,Church of Satan,Part of tradition (by family),,Auto (tradition match)
-G0210,Unification Church (Family Federation),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0211,Universal Life (Universelles Leben),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0212,Universal White Brotherhood,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0216,World Mission Society Church of God,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0220,Concerned Christians,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0222,Family Radio,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0227,Aetherius Society,G0958,Theosophical Society,Part of tradition (by family),,Auto (tradition match)
-G0237,Auroville,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0242,Bruderhof,G0316,Baptists,Part of tradition (by family),,Auto (tradition match)
-G0249,House of David,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0256,Oneida Community,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0261,Sri Aurobindo Ashram,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0271,Haitian Vodou,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0285,Indian Shaker Church,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0289,Lumpa Church,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0300,Ahl-i Hadith,G0498,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
-G0304,Alevism,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0312,Assemblies of God,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0314,Ba 'Alawi order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0315,Badawiyya order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0317,Barelvi movement,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0319,Beta Israel,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0321,Bishnoi,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0323,Bon,G0523,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
-G0324,Branhamism (Message believers),G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0325,Breslov,G0367,Hasidic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0326,British Israelism,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0332,Chishti order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0334,Christian Church (Disciples of Christ),G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G0337,Church of God in Christ,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0344,Darqawa order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0348,Dhammakaya movement,G0508,Theravada,Part of tradition (by family),,Auto (tradition match)
-G0351,Divine Science,G0164,New Thought,Part of tradition (by family),,Auto (tradition match)
-G0352,Doukhobors,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0356,Fellowships of the Remnant,G0338,Church of Jesus Christ of Latter-day Saints,Part of tradition (by family),,Auto (tradition match)
-G0357,Fo Guang Shan,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0361,Gelug,G0523,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
-G0362,Ger (Gur),G0367,Hasidic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0364,Hanafi school,G0498,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
-G0365,Hanbali school,G0498,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
-G0372,Hòa Hảo,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0374,Iglesia de Dios Ministerial de Jesucristo Internacional,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0377,International Church of the Foursquare Gospel,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0379,International House of Prayer Kansas City,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0385,Jerrahi order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0386,Jewish Renewal,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0387,Jews for Jesus,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0388,Jonang,G0523,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
-G0391,Kagyu,G0523,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
-G0394,Khalwati (Halveti) order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0396,La Luz del Mundo,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0402,Local churches (Watchman Nee / Witness Lee),G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0405,Maliki school,G0498,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
-G0406,Mandaeism,G0669,Gnosticism,Part of tradition (by family),,Auto (tradition match)
-G0407,Mariavite Church,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0408,Maronite Church,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0411,Messianic Judaism,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0413,Mevlevi order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0415,Molokans,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0417,Mouride Brotherhood,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0419,Naqshbandi order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0423,Neocatechumenal Way,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0425,New Apostolic Church,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0426,New Apostolic Reformation,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0430,Nimatullahi order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0432,Nur movement (Nurcu),G0381,Islam,Part of tradition (by family),,Auto (tradition match)
-G0433,Nyingma,G0523,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
-G0434,Old Believers,G0354,Eastern Orthodox Church,Part of tradition (by family),,Auto (tradition match)
-G0444,Pushtimarg,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0445,Qadiriyya order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0448,Quranism,G0381,Islam,Part of tradition (by family),,Auto (tradition match)
-G0450,Ramakrishna Mission (Vedanta Society),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0455,Religious Science (Centers for Spiritual Living),G0164,New Thought,Part of tradition (by family),,Auto (tradition match)
-G0459,Rifa'i order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0461,Saiva Siddhanta Church,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0462,Sakya,G0523,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
-G0464,Salvation Army,G0412,Methodism,Part of tradition (by family),,Auto (tradition match)
-G0468,Santi Asoke,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0469,Satmar,G0367,Hasidic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0471,Schwarzenau Brethren (Dunkers),G0316,Baptists,Part of tradition (by family),,Auto (tradition match)
-G0472,Sedevacantism,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0473,Senussi order,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0476,Seventh Day Baptists,G0316,Baptists,Part of tradition (by family),,Auto (tradition match)
-G0478,Shadhiliyya,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0479,Shafi'i school,G0498,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
-G0480,Shaivism,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0481,Shakers,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0482,Shaktism,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0486,Shingon,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0490,Smartism,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0491,Snake-handling churches (Church of God with Signs Following),G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0493,Sri Vaishnavism,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0497,Suhrawardiyya,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0500,Swaminarayan Sampradaya (incl. BAPS),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0501,Tablighi Jamaat,G0498,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
-G0503,Tendai,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0509,Tijaniyya,G0496,Sufism,Part of tradition (by family),,Auto (tradition match)
-G0513,Tzu Chi,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0517,United House of Prayer for All People,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0518,United Pentecostal Church International,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0520,Universal Church of the Kingdom of God,G0440,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
-G0522,Vaishnavism,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0527,Won Buddhism,G0328,Buddhism,Part of tradition (by family),,Auto (tradition match)
-G0538,Benedictines (OSB),G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0539,Bharat Sevashram Sangha,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0540,Bihar School of Yoga (Satyananda Yoga),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0547,Carthusians,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0548,Catholic Charismatic Renewal,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0549,Chinmaya Mission,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0550,Christian Life Community (Sodality of Our Lady),G0618,Society of Jesus (Jesuits),Part of tradition (by family),,Auto (tradition match)
-G0555,Communion and Liberation,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0557,Community of Sant'Egidio,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0558,Community of St. John,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0559,Community of the Beatitudes,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0560,Community of the Resurrection,G0309,Anglican Communion,Part of tradition (by family),,Auto (tradition match)
-G0564,Congregation of Mary Immaculate Queen (CMRI),G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0566,Cursillo,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0567,Dashanami Sampradaya,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0572,Divine Life Society,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0575,Emmanuel Community,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0576,Focolare Movement,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0578,Heralds of the Gospel,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0580,Institute of Christ the King Sovereign Priest,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0584,Kwan Um School of Zen,G0532,Zen (Chan),Part of tradition (by family),,Auto (tradition match)
-G0586,Legion of Mary,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0591,Miles Jesu,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0595,Mount Athos monastic community,G0354,Eastern Orthodox Church,Part of tradition (by family),,Auto (tradition match)
-G0600,Paccanarists (Society of the Faith of Jesus),G0618,Society of Jesus (Jesuits),Part of tradition (by family),,Auto (tradition match)
-G0605,Plum Village (Order of Interbeing),G0532,Zen (Chan),Part of tradition (by family),,Auto (tradition match)
-G0609,Priestly Fraternity of St. Peter,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0611,Rinzai-ji,G0532,Zen (Chan),Part of tradition (by family),,Auto (tradition match)
-G0613,Schoenstatt Movement,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0617,Sivananda Yoga Vedanta Centres,G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0620,Society of Saint Francis (Anglican),G0309,Anglican Communion,Part of tradition (by family),,Auto (tradition match)
-G0621,Society of Saint John the Evangelist (Cowley Fathers),G0309,Anglican Communion,Part of tradition (by family),,Auto (tradition match)
-G0623,Society of St. Pius V,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0630,Thai Forest Tradition,G0508,Theravada,Part of tradition (by family),,Auto (tradition match)
-G0638,White Plum Asanga,G0532,Zen (Chan),Part of tradition (by family),,Auto (tradition match)
-G0660,Ebionites,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0673,Hussites,G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G0674,Jansenism,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0678,Khlysts,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0679,Lollards,G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G0681,Marcionism,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0685,Montanism,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0686,Mu'tazila,G0381,Islam,Part of tradition (by family),,Auto (tradition match)
-G0688,Murji'ah,G0381,Islam,Part of tradition (by family),,Auto (tradition match)
-G0698,Quietism,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0706,Sicarii,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0707,Skoptsy,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
-G0709,Therapeutae,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0711,Valentinianism,G0669,Gnosticism,Part of tradition (by family),,Auto (tradition match)
-G0780,Jewish temple at Elephantine,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G0853,1734 Tradition,G0870,Wicca,Part of tradition (by family),,Auto (tradition match)
-G0856,Clan of Tubal Cain,G0870,Wicca,Part of tradition (by family),,Auto (tradition match)
-G0857,Covenant of the Goddess,G0870,Wicca,Part of tradition (by family),,Auto (tradition match)
-G0860,Feri Tradition,G0870,Wicca,Part of tradition (by family),,Auto (tradition match)
-G0865,Reclaiming,G0870,Wicca,Part of tradition (by family),,Auto (tradition match)
-G0866,Reformed Druids of North America,G0994,Ancient Order of Druids,Part of tradition (by family),,Auto (tradition match)
-G0867,Seax-Wica,G0870,Wicca,Part of tradition (by family),,Auto (tradition match)
-G0871,Ár nDraíocht Féin,G0994,Ancient Order of Druids,Part of tradition (by family),,Auto (tradition match)
-G0874,Agni Yoga Society,G0958,Theosophical Society,Part of tradition (by family),,Auto (tradition match)
-G0885,Clan Invisible,G0880,A∴A∴,Part of tradition (by family),,Auto (tradition match)
-G0887,Cor Lucis,G0880,A∴A∴,Part of tradition (by family),,Auto (tradition match)
-G0888,Cultus Sabbati,G0870,Wicca,Part of tradition (by family),,Auto (tradition match)
-G0893,Eglise Gnostique Catholique Apostolique,G0669,Gnosticism,Part of tradition (by family),,Auto (tradition match)
-G0901,Grigorist Temple of Satanael (Satano-Grigorism),G0119,Church of Satan,Part of tradition (by family),,Auto (tradition match)
-G0919,Order of Napunsakas in the West (O.N.),G0369,Hinduism,Part of tradition (by family),,Auto (tradition match)
-G0920,Order of Phosphorus,G0870,Wicca,Part of tradition (by family),,Auto (tradition match)
-G0924,Order of Thelema,G0880,A∴A∴,Part of tradition (by family),,Auto (tradition match)
-G0927,Ordo Astri,G0880,A∴A∴,Part of tradition (by family),,Auto (tradition match)
-G0947,Solar Lodge (O.T.O.),G0880,A∴A∴,Part of tradition (by family),,Auto (tradition match)
-G0950,Temple of the Black Light (Misanthropic Luciferian Order),G0119,Church of Satan,Part of tradition (by family),,Auto (tradition match)
-G0957,Thelemistas,G0880,A∴A∴,Part of tradition (by family),,Auto (tradition match)
-G0965,Élus Coëns,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G0996,Ancient Order of Hibernians,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G0997,Apprentice Boys of Derry,G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G0998,B'nai B'rith,G0449,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
-G1002,DeMolay International,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1008,Grand Lodge of Ireland,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1009,Grand Lodge of Scotland,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1010,Grand Orient de France,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1012,Grotto (MOVPER),G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1016,International Order of the Rainbow for Girls,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1017,Job's Daughters International,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1019,Knights of Peter Claver,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1022,Le Droit Humain,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1023,Loyal Orange Institution (Orange Order),G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G1030,Order of the Amaranth,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1033,Order of the Secret Monitor,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1036,Prince Hall Shriners,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1038,Red Cross of Constantine,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1040,Royal Black Institution,G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G1042,Royal Order of Scotland,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1043,Scottish Rite (Northern Masonic Jurisdiction),G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1047,Tall Cedars of Lebanon,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1049,United Grand Lodge of England,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1050,White Shrine of Jerusalem,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1059,Gormogons,G1005,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
-G1124,Knights Templar (medieval),G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1138,Order of the Holy Sepulchre,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1142,Sovereign Military Order of Malta,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1143,Teutonic Order,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1162,Defenders,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1163,Diggers,G0443,Protestantism,Part of tradition (by family),,Auto (tradition match)
-G1167,Hizb ut-Tahrir,G0381,Islam,Part of tradition (by family),,Auto (tradition match)
-G1171,Jamaat-e-Islami,G0381,Islam,Part of tradition (by family),,Auto (tradition match)
-G1196,Ribbonism,G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1205,"Tradition, Family, Property",G0329,Catholic Church,Part of tradition (by family),,Auto (tradition match)
-G1241,Lord's Resistance Army,G0659,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0026,Dialog,G0036,PayPal Mafia,Co-founder in common (Thiel),2006,Researched
+G0017,Seasteading Institute,G0036,PayPal Mafia,Early funding (Thiel),2008,Researched
+G0013,Network State movement,G0017,Seasteading Institute,Successor idea,2022,Researched
+G0041,Trilateral Commission,G0024,Council on Foreign Relations,Same founder (David Rockefeller),1973,Researched
+G0041,Trilateral Commission,G0019,Bilderberg Meetings,Modeled on,1973,Researched
+G0845,Göbekli Tepe builders,G0852,Natufian burial cult,Successor culture,c. 9500 BCE,Researched
+G0848,Jericho plastered-skull cult,G0852,Natufian burial cult,Successor culture,c. 7000 BCE,Researched
+G0763,Cult of Enki / Ea (Eridu),G0868,"Sumerian temple economy (Eanna, Uruk)",Temple institution,,Researched
+G0768,Cult of Inanna / Ishtar,G0868,"Sumerian temple economy (Eanna, Uruk)",Temple institution (Eanna),,Researched
+G0738,Assinnu and Kurgarrû (cult of Inanna),G0768,Cult of Inanna / Ishtar,Cult personnel of,,Researched
+G0796,Gala / Kalû lamentation priests,G0768,Cult of Inanna / Ishtar,Cult personnel,,Researched
+G0754,Cult of Astarte (Ashtart),G0768,Cult of Inanna / Ishtar,Syncretic descendant,,Researched
+G0760,Cult of Dumuzi / Tammuz,G0768,Cult of Inanna / Ishtar,Consort cult,,Researched
+G0749,Cult of Adonis,G0760,Cult of Dumuzi / Tammuz,Derived from (dying-god cult),,Researched
+G0862,Edubba (Sumerian scribal schools),G0868,"Sumerian temple economy (Eanna, Uruk)",Trained scribes for,,Researched
+G0812,Naditu,G0784,Cult of Shamash,Cloistered women of Shamash (Sippar),,Researched
+G0772,Cult of Marduk (Esagila),G0763,Cult of Enki / Ea (Eridu),Son of Ea (theology),,Researched
+G0746,Chaldean astrologer-priests,G0744,Bārû (Mesopotamian diviners),Successor tradition,,Researched
+G0837,Yahwism (early Israelite religion),G0761,Cult of El,Emerged from Canaanite religion,,Researched
+G0837,Yahwism (early Israelite religion),G0752,Cult of Asherah,Asherah worshipped alongside Yahweh,,Researched
+G0804,Levites and the Aaronide priesthood,G0837,Yahwism (early Israelite religion),Priesthood of,,Researched
+G0813,Nazirites,G0837,Yahwism (early Israelite religion),Vow practice within,,Researched
+G0829,Sons of the prophets (prophetic guilds),G0837,Yahwism (early Israelite religion),Prophetic guilds within,,Researched
+G0721,Rechabites,G0837,Yahwism (early Israelite religion),Ascetic clan within,,Researched
+G0463,Rabbinic Judaism,G0716,Pharisees,Successor,c. 70 CE,Researched
+G0716,Pharisees,G0691,Hasideans,Successor,2nd c. BCE,Researched
+G0684,Essenes,G0691,Hasideans,Successor (likely),2nd c. BCE,Researched
+G0724,Sadducees,G0804,Levites and the Aaronide priesthood,Priestly party,2nd c. BCE,Researched
+G0479,Samaritans,G0837,Yahwism (early Israelite religion),Northern Israelite branch,,Researched
+G0680,Early Christianity,G0725,Second Temple Judaism,Emerged from,c. 30 CE,Researched
+G0725,Second Temple Judaism,G0837,Yahwism (early Israelite religion),Developed from,516 BCE,Researched
+G0716,Pharisees,G0725,Second Temple Judaism,Party within,2nd c. BCE,Researched
+G0733,Zealots,G0725,Second Temple Judaism,Party within,6 CE,Researched
+G0691,Hasideans,G0725,Second Temple Judaism,Party within,2nd c. BCE,Researched
+G0392,Islam,G0680,Early Christianity,Abrahamic tradition (shared prophets),610,Researched
+G0392,Islam,G0463,Rabbinic Judaism,Abrahamic tradition (shared prophets),610,Researched
+G0864,Marzeah (Levantine feasting brotherhoods),G0761,Cult of El,Rites honored El (Ugarit),,Researched
+G0739,Atenism,G0781,Cult of Ra (Heliopolis),Solar theology developed from,,Researched
+G0797,God's Wife of Amun,G0821,Priesthood of Amun (Karnak),Office within,,Researched
+G0803,Kushite cult of Amun (Napata and Meroë),G0821,Priesthood of Amun (Karnak),Adopted from,,Researched
+G0770,Cult of Isis,G0778,Cult of Osiris (Abydos mysteries),Consort cult,,Researched
+G0782,Cult of Serapis,G0736,Apis bull cult,Osiris-Apis fusion,3rd c. BCE,Researched
+G0971,Temple of Set,G0783,Cult of Set (ancient Egypt),Modern revival claims,,Researched
+G0884,Kemetic Orthodoxy,G0781,Cult of Ra (Heliopolis),Revival of Egyptian religion,1988,Researched
+G0833,Vedic priesthood (Śrauta tradition),G0809,Mitanni Indo-Aryan cult,Shared Indo-Aryan gods,,Researched
+G0380,Hinduism,G0833,Vedic priesthood (Śrauta tradition),Developed from,,Researched
+G0835,Vrātya brotherhoods,G0833,Vedic priesthood (Śrauta tradition),Fringe of,,Researched
+G0338,Buddhism,G0840,Śramaṇa movement,Arose from,5th c. BCE,Researched
+G0395,Jainism,G0840,Śramaṇa movement,Arose from,6th c. BCE,Researched
+G0661,Ajivika,G0840,Śramaṇa movement,Arose from,5th c. BCE,Researched
+G0838,Zhou Mandate of Heaven state cult,G0827,Shang royal divination (oracle bones),Successor state cult,c. 1046 BCE,Researched
+G0869,Confucianism,G0838,Zhou Mandate of Heaven state cult,Systematized ritual of,,Researched
+G0871,Legalism,G0869,Confucianism,Rival school,,Researched
+G0705,Mohists,G0869,Confucianism,Rival school,,Researched
+G0516,Taoism,G0793,Fangshi (masters of methods),Absorbed practices of,,Researched
+G0541,Way of the Celestial Masters (Zhengyi Daoism),G0516,Taoism,First organized Daoist church,142,Researched
+G1288,Yellow Turbans,G0516,Taoism,Daoist millenarian sect (Way of Great Peace),184,Researched
+G0508,State Shinto,G0501,Shinto,State form of,1868,Researched
+G0502,Shugendō (yamabushi),G0501,Shinto,Syncretic with Buddhism,,Researched
+G1208,Nippon Kaigi,G0190,Seicho-no-Ie,Founded partly by veterans of,1997,Researched
+G1199,Komeito,G0197,Soka Gakkai,Political party of,1964,Researched
+G0790,Eleusinian Mysteries,G0831,Thesmophoria,Shared Demeter cult,,Researched
+G0820,Orphism,G0788,Dionysian Mysteries,Reformed Dionysian theology,,Researched
+G0832,Thiasos (Dionysian associations),G0788,Dionysian Mysteries,Worshipper associations of,,Researched
+G0872,Platonic Academy,G0822,Pythagoreans,Influenced by,c. 387 BCE,Researched
+G0814,Neoplatonist theurgists,G0872,Platonic Academy,Successor,3rd c.,Researched
+G0873,Stoicism,G0870,Cynicism (Greek philosophy),Grew out of,c. 300 BCE,Researched
+G0861,Delphic Amphictyony,G0817,Oracle of Delphi (cult of Apollo),Protected sanctuary of,,Researched
+G0794,Fetial priests (Fetiales),G0748,College of Pontiffs,Roman priestly college,,Researched
+G0823,Quindecimviri sacris faciundis,G0748,College of Pontiffs,Roman priestly college,,Researched
+G0758,Cult of Cybele (Magna Mater),G0823,Quindecimviri sacris faciundis,Imported on their advice,204 BCE,Researched
+G0824,Roman imperial cult,G0748,College of Pontiffs,Emperor as pontifex maximus,27 BCE,Researched
+G0339,Catholic Church,G0748,College of Pontiffs,Borrowed title 'pontifex maximus',4th–5th c.,Researched
+G0742,Berserkers / Úlfheðnar,G0815,Old Norse religion,Warrior cult of Odin,,Researched
+G0889,Slavic Native Faith (Rodnovery),G0828,Slavic paganism (Arkona),Modern revival,,Researched
+G0890,The Troth,G0815,Old Norse religion,Modern revival,1987,Researched
+G0830,Teotihuacan state cult,G0816,Olmec religion,Mesoamerican successor,,Researched
+G0780,Cult of Quetzalcoatl,G0830,Teotihuacan state cult,Feathered Serpent cult from,,Researched
+G0807,Maya divine kingship (k'uhul ajaw),G0816,Olmec religion,Mesoamerican successor,,Researched
+G0800,Inca sun cult (Virgins of the Sun),G0747,Chavín cult,Andean successor,,Researched
+G0747,Chavín cult,G0854,Norte Chico (Caral) ceremonial centers,Andean successor,,Researched
+G0811,Moche priest-warrior cult,G0747,Chavín cult,Andean successor,,Researched
+G0281,Santería (Lucumí),G0278,Ifá divination priesthood (babalawo),Yoruba roots,,Researched
+G0276,Candomblé,G0278,Ifá divination priesthood (babalawo),Yoruba roots,,Researched
+G1085,Ogboni,G0278,Ifá divination priesthood (babalawo),Yoruba religious society,,Researched
+G1076,Brethren of Purity (Ikhwān al-Ṣafāʾ),G0393,Ismailism,Associated with,,Researched
+G1028,Futuwwa brotherhoods,G0510,Sufism,Sufi-linked chivalry,,Researched
+G1015,Akhi brotherhoods,G1028,Futuwwa brotherhoods,Anatolian form of,,Researched
+G1278,Janissaries,G0327,Bektashi order,Chaplaincy and patron order,,Researched
+G0474,Safavid order,G0510,Sufism,Sufi order,1301,Researched
+G1283,Qizilbash,G0474,Safavid order,Militant followers,15th c.,Researched
+G0526,Twelver Shia Islam,G0474,Safavid order,Imposed as Iran's state religion,1501,Researched
+G0693,Hurufism,G0510,Sufism,Sufi offshoot,1370s,Researched
+G0327,Bektashi order,G0693,Hurufism,Absorbed Hurufi ideas,,Researched
+G1273,Ikkō-ikki,G0401,Jōdo Shinshū (Shin Buddhism),Militant leagues of,15th c.,Researched
+G1285,Sōhei (warrior monks),G0416,Mahayana,Monastic armies,,Researched
+G0242,Beguines and Beghards,G0339,Catholic Church,Lay movement within,12th c.,Researched
+G0243,Brethren of the Common Life,G0339,Catholic Church,Devotio Moderna,1370s,Researched
+G0689,Fraticelli (Spiritual Franciscans),G0593,Franciscans (OFM),Radical wing,13th c.,Researched
+G0379,Hesychasm,G0364,Eastern Orthodox Church,Mystical tradition,,Researched
+G0662,Alumbrados,G0339,Catholic Church,Mystical dissent,1511,Researched
+G0676,Crypto-Jews (Conversos / Marranos),G0463,Rabbinic Judaism,Secret practice,1391,Researched
+G0696,Kakure Kirishitan (hidden Christians),G0339,Catholic Church,Jesuit-era converts went underground,1614,Researched
+G0731,Unitas Fratrum (Bohemian Brethren),G0694,Hussites,Offshoot,1457,Researched
+G0428,Moravian Church,G0731,Unitas Fratrum (Bohemian Brethren),Renewed,1722,Researched
+G1087,Order of Mustard Seed,G0428,Moravian Church,Founded by its leader (Zinzendorf),1715,Researched
+G0014,Pietism,G0415,Lutheranism,Movement within,1670s,Researched
+G0424,Methodism,G0014,Pietism,Influenced by (Moravians),1738,Researched
+G0675,Convulsionnaires of Saint-Médard,G0695,Jansenism,Offshoot,1731,Researched
+G0284,Antonian movement (Kongo),G0339,Catholic Church,Kongolese Catholic offshoot,1704,Researched
+G1280,Mahdist state (Mahdiyya),G0512,Sunni Islam,Millenarian movement,1881,Researched
+G0488,Senussi order (Sanusiyya),G0510,Sufism,Sufi order,1837,Researched
+G1284,Sokoto Caliphate (Qadiriyya jihad),G0459,Qadiriyya order,Led by Qadiri scholar,1804,Researched
+G1274,Imamate of the Caucasus (Naqshbandi muridism),G0431,Naqshbandi order,Led by Naqshbandi imams,1828,Researched
+G0301,Ringatū,G0299,Pai Mārire (Hauhau),Successor,1868,Researched
+G0682,Eight Trigrams sect,G1095,White Lotus,Branch of,18th c.,Researched
+G1180,Boxers (Righteous and Harmonious Fists),G0682,Eight Trigrams sect,Drew on,1890s,Researched
+G1215,Rashtriya Swayamsevak Sangh (RSS),G0380,Hinduism,Hindu nationalist,1925,Researched
+G1286,Taiping Heavenly Kingdom,G0457,Protestantism,Founder read missionary tracts,1851,Researched
+G0996,"Lab Nine (Puharich, Ossining)",G1004,Round Table Foundation (Puharich's Glen Cove laboratory),Successor of founder,1970s,Researched
+G0994,Institute for the Study of Consciousness (Arthur M. Young),G1004,Round Table Foundation (Puharich's Glen Cove laboratory),Founder was core member,1972,Researched
+G1004,Round Table Foundation (Puharich's Glen Cove laboratory),G1001,Parapsychology Foundation,Shared medium (Eileen Garrett),1951,Researched
+G0989,American Society for Psychical Research,G1005,Society for Psychical Research,Modeled on,1885,Researched
+G0993,Institut Métapsychique International,G1005,Society for Psychical Research,Parallel (French metapsychics),1919,Researched
+G0990,Duke Parapsychology Laboratory,G0989,American Society for Psychical Research,Grew from psychical research,1930,Researched
+G1003,Rhine Research Center,G0990,Duke Parapsychology Laboratory,Successor,1962,Researched
+G1000,Parapsychological Association,G0990,Duke Parapsychology Laboratory,Founded on Rhine's proposal,1957,Researched
+G0997,Maimonides dream telepathy laboratory,G1001,Parapsychology Foundation,Funded in part by,,Researched
+G1010,SRI remote viewing program,G0123,Church of Scientology,"Researchers' Scientology background (Puthoff, Swann, Price)",1972,Researched
+G1011,Stargate Project,G1010,SRI remote viewing program,Military continuation,1978,Researched
+G1011,Stargate Project,G1009,Soviet psychotronics research (incl. Military Unit 10003),Created in response to,1970s,Researched
+G0991,Global Consciousness Project,G1002,Princeton Engineering Anomalies Research (PEAR),Spun out of,1998,Researched
+G1013,To The Stars Academy of Arts and Science,G1010,SRI remote viewing program,Co-founder Hal Puthoff led SRI program,2017,Researched
+G1013,To The Stars Academy of Arts and Science,G0999,National Institute for Discovery Science (NIDS),Shared personnel (Puthoff advised NIDS),2017,Researched
+G0995,Institute of Noetic Sciences,G1010,SRI remote viewing program,Founder helped arrange SRI tests of Uri Geller,1972,Researched
+G1173,Ahnenerbe,G0982,Thule Society,Völkisch esoteric milieu,1935,Researched
+G1007,Société de l'Harmonie (Mesmerists),G1027,Freemasonry (worldwide),Modeled on Masonic lodges,1783,Researched
+G0198,Spiritualism,G1007,Société de l'Harmonie (Mesmerists),Mesmerism led into Spiritualism,1848,Researched
+G1005,Society for Psychical Research,G0198,Spiritualism,Founded to test claims of,1882,Researched
+G1012,The Ghost Club,G0198,Spiritualism,Investigated séances,1862,Researched
+G0992,Institut Général Psychologique,G0198,Spiritualism,Tested mediums,1900,Researched
+G1083,Invisible College (Boyle circle),G0959,Rosicrucian Brotherhood (manifestos),Utopian 'invisible' brotherhood ideal (debated),,Researched
+G0448,Old Roman Catholic Church in Great Britain (Mathew line),G0447,Old Catholic Church (Union of Utrecht),"Schism (consecrated 1908, broke 1910)",1910,Researched
+G0411,Liberal Catholic Church,G0448,Old Roman Catholic Church in Great Britain (Mathew line),Succession via Willoughby and Wedgwood,1916,Researched
+G0448,Old Roman Catholic Church in Great Britain (Mathew line),G0365,Episcopi vagantes (independent sacramental movement),Main vagante line,,Researched
+G0314,American Catholic Church (Vilatte line),G0365,Episcopi vagantes (independent sacramental movement),Main vagante line,,Researched
+G0334,Brazilian Catholic Apostolic Church (Duarte Costa line),G0365,Episcopi vagantes (independent sacramental movement),Main vagante line,,Researched
+G0523,Thục line (sedevacantist consecrations),G0365,Episcopi vagantes (independent sacramental movement),Main vagante line,,Researched
+G0334,Brazilian Catholic Apostolic Church (Duarte Costa line),G0339,Catholic Church,Schism (excommunicated founder),1945,Researched
+G0523,Thục line (sedevacantist consecrations),G0339,Catholic Church,Schism (excommunicated founder),1981,Researched
+G0452,Palmarian Catholic Church,G0523,Thục line (sedevacantist consecrations),Bishops consecrated by Thục,1976,Researched
+G0922,Gnostic Church of Jules Doinel (Église Gnostique),G0365,Episcopi vagantes (independent sacramental movement),Independent sacramental church,,Researched
+G0912,Ecclesia Gnostica Catholica,G0922,Gnostic Church of Jules Doinel (Église Gnostique),Succession via Papus and Reuss,1908,Researched
+G0913,Ecclesia Gnostica Universalis,G0922,Gnostic Church of Jules Doinel (Église Gnostique),Successor church,,Researched
+G0922,Gnostic Church of Jules Doinel (Église Gnostique),G0935,Martinism,Shared bishops and members (Papus),1890s,Researched
+G0451,Orthodox Old Catholic Church of North America (David Ferrie),G0365,Episcopi vagantes (independent sacramental movement),Micro-church of the vagante milieu,,Researched
+G1279,Lord's Resistance Army,G1270,Holy Spirit Movement (Alice Lakwena),Successor (absorbed remnants),1987,Researched
+G1270,Holy Spirit Movement (Alice Lakwena),G0841,Ancestor veneration,Grew out of (Acholi spirit mediumship),1986,Researched
+G0178,Rastafari,G0279,Nyabingi spirit cult,Reported influence (Nyabinghi name),1935,Researched
+G0279,Nyabingi spirit cult,G0842,Animism,Part of tradition,18th c.,Researched
+G1281,Maji Maji movement,G0842,Animism,Grew out of (spirit-medium cult),1904,Researched
+G0230,Xhosa cattle-killing movement,G0841,Ancestor veneration,Grew out of,1856,Researched
+G0072,Movement for the Restoration of the Ten Commandments of God,G1270,Holy Spirit Movement (Alice Lakwena),Parallel Ugandan millenarian movement,1989,Researched
+G1266,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0477,Salafism,Salafi-jihadist,2002,Researched
+G1266,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0394,Izala Society,Founder had been in Izala circles,c. 2002,Researched
+G1266,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),G0069,Maitatsine (Yan Tatsine),Reported precursor (Kano millenarian revolt),1980,Researched
+G1276,Islamic State West Africa Province (ISWAP),G1266,Boko Haram (Jama'atu Ahlis Sunna Lidda'awati wal-Jihad),Schism,2016,Researched
+G1276,Islamic State West Africa Province (ISWAP),G1275,Islamic State (ISIS),Province (affiliate),2015,Researched
+G1259,Al-Shabaab (Somalia),G1193,Islamic Courts Union,Grew out of (militant youth wing),2006,Researched
+G1259,Al-Shabaab (Somalia),G1257,Al-Qaeda,Formal affiliate,2012,Researched
+G1258,Al-Qaeda in the Islamic Maghreb (AQIM),G1265,Armed Islamic Group of Algeria (GIA),Schism (as GSPC),1998,Researched
+G1258,Al-Qaeda in the Islamic Maghreb (AQIM),G1257,Al-Qaeda,Formal affiliate,2007,Researched
+G1265,Armed Islamic Group of Algeria (GIA),G0272,Islamic Salvation Front (FIS),Radical rival from the same base,1992,Researched
+G0272,Islamic Salvation Front (FIS),G1204,Muslim Brotherhood,Reported influence,1989,Researched
+G1277,Jama'at Nusrat al-Islam wal-Muslimin (JNIM),G1264,Ansar Dine,Successor (merger),2017,Researched
+G1277,Jama'at Nusrat al-Islam wal-Muslimin (JNIM),G1258,Al-Qaeda in the Islamic Maghreb (AQIM),Merged branch (Sahara emirate),2017,Researched
+G1264,Ansar Dine,G1258,Al-Qaeda in the Islamic Maghreb (AQIM),Allied with,2012,Researched
+G1263,Ansar al-Sunna (Mozambique),G1275,Islamic State (ISIS),Province (affiliate),2019,Researched
+G1263,Ansar al-Sunna (Mozambique),G1259,Al-Shabaab (Somalia),Reported influence (East African networks),2010s,Researched
+G1260,Allied Democratic Forces (ISCAP),G1275,Islamic State (ISIS),Province (affiliate),2019,Researched
+G0394,Izala Society,G0477,Salafism,Salafi reform movement,1978,Researched
+G0394,Izala Society,G0524,Tijaniyya,Rival,1978,Researched
+G0394,Izala Society,G0459,Qadiriyya order,Rival,1978,Researched
+G0069,Maitatsine (Yan Tatsine),G0462,Quranism,Reported affinity (rejected hadith),1970s,Researched
+G0594,Hamallism (Hamawiyya),G0524,Tijaniyya,Offshoot,c. 1910s,Researched
+G0616,Niassène Tijaniyya (Fayda),G0524,Tijaniyya,Branch,1929,Researched
+G0553,Baye Fall,G0429,Mouride Brotherhood,Sub-group,1880s,Researched
+G0604,Layène,G0510,Sufism,Sufi brotherhood,1883,Researched
+G0604,Layène,G0429,Mouride Brotherhood,Contemporary Senegalese brotherhood,1880s,Researched
+G0602,Khatmiyya,G0596,Idrisiyya (Ahmad ibn Idris tariqa),Founder was a pupil of Ahmad ibn Idris,c. 1817,Researched
+G0488,Senussi order (Sanusiyya),G0596,Idrisiyya (Ahmad ibn Idris tariqa),Founder was a pupil of Ahmad ibn Idris,1837,Researched
+G0596,Idrisiyya (Ahmad ibn Idris tariqa),G0510,Sufism,Sufi order,early 19th c.,Researched
+G0596,Idrisiyya (Ahmad ibn Idris tariqa),G0492,Shadhiliyya,Reported influence,early 19th c.,Researched
+G0487,Senussi order,G0488,Senussi order (Sanusiyya),Same order (duplicate entry in dataset),,Researched
+G0602,Khatmiyya,G1280,Mahdist state (Mahdiyya),Rival,1881,Researched
+G0318,Ansar (Sudan),G1280,Mahdist state (Mahdiyya),Successor,1910s,Researched
+G0318,Ansar (Sudan),G0602,Khatmiyya,Rival,1940s,Researched
+G0016,Republican Brotherhood (Sudan),G0510,Sufism,Reported influence,1945,Researched
+G0275,National Islamic Front (Sudan),G1204,Muslim Brotherhood,Sudanese branch (successor),1985,Researched
+G1262,Almoravid movement (al-Murabitun),G0417,Maliki school,Promoted,c. 1040s,Researched
+G1261,Almohad movement (al-Muwahhidun),G1262,Almoravid movement (al-Murabitun),Rival and successor,1147,Researched
+G1272,Ikhwan (Saudi Arabia),G0539,Wahhabism,Militia of,1912,Researched
+G1267,Egyptian Islamic Jihad,G1257,Al-Qaeda,Merged into,2001,Researched
+G1267,Egyptian Islamic Jihad,G1204,Muslim Brotherhood,Offshoot (radical splinter),1970s,Researched
+G1256,Al-Gama'a al-Islamiyya,G1204,Muslim Brotherhood,Reported influence,1970s,Researched
+G0084,Takfir wal-Hijra (Society of Muslims),G1204,Muslim Brotherhood,Founder had been a member,1971,Researched
+G1275,Islamic State (ISIS),G0084,Takfir wal-Hijra (Society of Muslims),Reported influence (takfir doctrine),2010s,Researched
+G0936,Martinist orders (incl. Traditional Martinist Order),G0935,Martinism,Orders of,,Researched
+G0894,Agape Lodge (O.T.O.),G0955,Ordo Templi Orientis (O.T.O.),Lodge of,1935,Researched
+G0480,San Francisco Zen Center,G0547,Zen (Chan),Sōtō Zen center,1962,Researched
+G0461,Quanzhen Daoism,G0516,Taoism,School,12th c.,Researched
+G0123,Church of Scientology,G0955,Ordo Templi Orientis (O.T.O.),Founder took part in Agape Lodge working,1946,Researched
+G0370,Gaudiya Math,G0371,Gaudiya Vaishnavism,Mission of,1920,Researched
+G0371,Gaudiya Vaishnavism,G0380,Hinduism,Tradition within,16th c.,Researched
+G0040,The Fellowship ('The Family'),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0043,Ant Hill Kids,G0491,Seventh-day Adventist Church,Part of tradition (by family),,Auto (tradition match)
+G0048,Christian Gospel Mission (JMS / Providence),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0049,Church of the Lamb of God (LeBaron),G0348,Church of Jesus Christ of Latter-day Saints,Part of tradition (by family),,Auto (tradition match)
+G0052,Community Chapel and Bible Training Center,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0053,Ecclesia Athletic Association,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0059,Good News International Church (Shakahola),G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G0060,Grace Road Church,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0061,Heaven's Gate,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0066,Lev Tahor,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0070,Manmin Central Church,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0077,Ogyen Kunzang Chöling,G0538,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
+G0081,Sodalitium Christianae Vitae,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0082,"Synagogue, Church of All Nations",G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0085,The Family (Anne Hamilton-Byrne),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0087,Tony Alamo Christian Ministries,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0090,Word of Faith Fellowship,G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G0091,"3HO (Healthy, Happy, Holy Organization)",G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0092,Adidam,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0093,Agonshu,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0098,Ananda Sangha,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0101,Apostles of Infinite Love,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0103,Art of Living Foundation,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0104,Arya Samaj,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0105,Asaram Bapu ashrams,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0112,Brahmo Samaj,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0113,Brotherhood of the Cross and Star,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0120,Church of Almighty God (Eastern Lightning),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0121,Church of Bible Understanding,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0128,Dianetics (Hubbard Dianetic Research Foundation),G0123,Church of Scientology,Part of tradition (by family),,Auto (tradition match)
+G0132,Emissaries of Divine Light,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0134,Fiat Lux,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0138,Grail Movement,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0141,Himalayan Institute,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0142,Holy Order of MANS,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0144,Integral Yoga,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0145,Isha Foundation,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0147,Jesus Army,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0148,Jesus Christians,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0150,Kailasa (Nithyananda),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0152,Kripalu Center,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0153,Living Word Fellowship,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0155,Maranatha Campus Ministries,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0156,Mata Amritanandamayi Math (Amma),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0157,Meher Baba movement,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0158,Mentuhui (Disciples Society),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0161,Moral Re-Armament (Initiatives of Change),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0166,New Kadampa Tradition,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0168,Olive Tree (Cheonbugyo),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0169,Oneness Movement (Kalki Bhagavan),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0171,Order of the Star in the East,G0980,Theosophical Society,Part of tradition (by family),,Auto (tradition match)
+G0179,Reiyūkai,G0416,Mahayana,Part of tradition (by family),,Auto (tradition match)
+G0180,Remnant Fellowship,G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G0182,Risshō Kōsei Kai,G0416,Mahayana,Part of tradition (by family),,Auto (tradition match)
+G0185,Sahaja Yoga,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0188,Sathya Sai Baba movement,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0189,Science of Identity Foundation,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0190,Seicho-no-Ie,G0167,New Thought,Part of tradition (by family),,Auto (tradition match)
+G0192,Shincheonji Church of Jesus,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0194,Shinnyo-en,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0195,Shri Ram Chandra Mission (Heartfulness),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0196,Siddha Yoga (SYDA),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0199,Sri Chinmoy Centre,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0203,Summum,G0690,Gnosticism,Part of tradition (by family),,Auto (tradition match)
+G0207,The Brethren (Jim Roberts group),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0209,The Satanic Temple,G0122,Church of Satan,Part of tradition (by family),,Auto (tradition match)
+G0213,Unification Church (Family Federation),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0214,Universal Life (Universelles Leben),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0215,Universal White Brotherhood,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0219,World Mission Society Church of God,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0223,Concerned Christians,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0225,Family Radio,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0231,Aetherius Society,G0980,Theosophical Society,Part of tradition (by family),,Auto (tradition match)
+G0241,Auroville,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0246,Bruderhof,G0325,Baptists,Part of tradition (by family),,Auto (tradition match)
+G0253,House of David,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0260,Oneida Community,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0265,Sri Aurobindo Ashram,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0277,Haitian Vodou,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0292,Indian Shaker Church,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0296,Lumpa Church,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0307,Ahl-i Hadith,G0512,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
+G0311,Alevism,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0321,Assemblies of God,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0323,Ba 'Alawi order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0324,Badawiyya order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0326,Barelvi movement,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0328,Beta Israel,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0330,Bishnoi,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0332,Bon,G0538,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
+G0333,Branhamism (Message believers),G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0335,Breslov,G0378,Hasidic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0336,British Israelism,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0342,Chishti order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0344,Christian Church (Disciples of Christ),G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G0347,Church of God in Christ,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0354,Darqawa order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0358,Dhammakaya movement,G0522,Theravada,Part of tradition (by family),,Auto (tradition match)
+G0361,Divine Science,G0167,New Thought,Part of tradition (by family),,Auto (tradition match)
+G0362,Doukhobors,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0365,Episcopi vagantes (independent sacramental movement),G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0367,Fellowships of the Remnant,G0348,Church of Jesus Christ of Latter-day Saints,Part of tradition (by family),,Auto (tradition match)
+G0368,Fo Guang Shan,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0372,Gelug,G0538,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
+G0373,Ger (Gur),G0378,Hasidic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0375,Hanafi school,G0512,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
+G0376,Hanbali school,G0512,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
+G0383,Hòa Hảo,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0385,Iglesia de Dios Ministerial de Jesucristo Internacional,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0388,International Church of the Foursquare Gospel,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0390,International House of Prayer Kansas City,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0397,Jerrahi order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0398,Jewish Renewal,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0399,Jews for Jesus,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0400,Jonang,G0538,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
+G0403,Kagyu,G0538,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
+G0406,Khalwati (Halveti) order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0408,La Luz del Mundo,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0414,Local churches (Watchman Nee / Witness Lee),G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0417,Maliki school,G0512,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
+G0418,Mandaeism,G0690,Gnosticism,Part of tradition (by family),,Auto (tradition match)
+G0419,Mariavite Church,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0420,Maronite Church,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0423,Messianic Judaism,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0425,Mevlevi order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0427,Molokans,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0429,Mouride Brotherhood,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0431,Naqshbandi order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0435,Neocatechumenal Way,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0437,New Apostolic Church,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0438,New Apostolic Reformation,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0442,Nimatullahi order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0444,Nur movement (Nurcu),G0392,Islam,Part of tradition (by family),,Auto (tradition match)
+G0445,Nyingma,G0538,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
+G0446,Old Believers,G0364,Eastern Orthodox Church,Part of tradition (by family),,Auto (tradition match)
+G0458,Pushtimarg,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0459,Qadiriyya order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0462,Quranism,G0392,Islam,Part of tradition (by family),,Auto (tradition match)
+G0464,Ramakrishna Mission (Vedanta Society),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0469,Religious Science (Centers for Spiritual Living),G0167,New Thought,Part of tradition (by family),,Auto (tradition match)
+G0473,Rifa'i order,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0475,Saiva Siddhanta Church,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0476,Sakya,G0538,Vajrayana (Tibetan Buddhism),Part of tradition (by family),,Auto (tradition match)
+G0478,Salvation Army,G0424,Methodism,Part of tradition (by family),,Auto (tradition match)
+G0482,Santi Asoke,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0483,Satmar,G0378,Hasidic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0485,Schwarzenau Brethren (Dunkers),G0325,Baptists,Part of tradition (by family),,Auto (tradition match)
+G0486,Sedevacantism,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0490,Seventh Day Baptists,G0325,Baptists,Part of tradition (by family),,Auto (tradition match)
+G0492,Shadhiliyya,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0493,Shafi'i school,G0512,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
+G0494,Shaivism,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0495,Shakers,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0496,Shaktism,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0500,Shingon,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0504,Smartism,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0505,Snake-handling churches (Church of God with Signs Following),G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0507,Sri Vaishnavism,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0511,Suhrawardiyya,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0514,Swaminarayan Sampradaya (incl. BAPS),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0515,Tablighi Jamaat,G0512,Sunni Islam,Part of tradition (by family),,Auto (tradition match)
+G0517,Tendai,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0524,Tijaniyya,G0510,Sufism,Part of tradition (by family),,Auto (tradition match)
+G0528,Tzu Chi,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0532,United House of Prayer for All People,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0533,United Pentecostal Church International,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0535,Universal Church of the Kingdom of God,G0454,Pentecostalism,Part of tradition (by family),,Auto (tradition match)
+G0537,Vaishnavism,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0542,Won Buddhism,G0338,Buddhism,Part of tradition (by family),,Auto (tradition match)
+G0554,Benedictines (OSB),G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0555,Bharat Sevashram Sangha,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0556,Bihar School of Yoga (Satyananda Yoga),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0563,Carthusians,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0564,Catholic Charismatic Renewal,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0565,Chinmaya Mission,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0566,Christian Life Community (Sodality of Our Lady),G0639,Society of Jesus (Jesuits),Part of tradition (by family),,Auto (tradition match)
+G0571,Communion and Liberation,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0573,Community of Sant'Egidio,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0574,Community of St. John,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0575,Community of the Beatitudes,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0576,Community of the Resurrection,G0317,Anglican Communion,Part of tradition (by family),,Auto (tradition match)
+G0580,Congregation of Mary Immaculate Queen (CMRI),G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0582,Cursillo,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0583,Dashanami Sampradaya,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0588,Divine Life Society,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0591,Emmanuel Community,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0592,Focolare Movement,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0595,Heralds of the Gospel,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0598,Institute of Christ the King Sovereign Priest,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0603,Kwan Um School of Zen,G0547,Zen (Chan),Part of tradition (by family),,Auto (tradition match)
+G0606,Legion of Mary,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0611,Miles Jesu,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0615,Mount Athos monastic community,G0364,Eastern Orthodox Church,Part of tradition (by family),,Auto (tradition match)
+G0621,Paccanarists (Society of the Faith of Jesus),G0639,Society of Jesus (Jesuits),Part of tradition (by family),,Auto (tradition match)
+G0626,Plum Village (Order of Interbeing),G0547,Zen (Chan),Part of tradition (by family),,Auto (tradition match)
+G0630,Priestly Fraternity of St. Peter,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0632,Rinzai-ji,G0547,Zen (Chan),Part of tradition (by family),,Auto (tradition match)
+G0634,Schoenstatt Movement,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0638,Sivananda Yoga Vedanta Centres,G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0641,Society of Saint Francis (Anglican),G0317,Anglican Communion,Part of tradition (by family),,Auto (tradition match)
+G0642,Society of Saint John the Evangelist (Cowley Fathers),G0317,Anglican Communion,Part of tradition (by family),,Auto (tradition match)
+G0644,Society of St. Pius V,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0651,Thai Forest Tradition,G0522,Theravada,Part of tradition (by family),,Auto (tradition match)
+G0659,White Plum Asanga,G0547,Zen (Chan),Part of tradition (by family),,Auto (tradition match)
+G0681,Ebionites,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0694,Hussites,G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G0695,Jansenism,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0699,Khlysts,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0700,Lollards,G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G0702,Marcionism,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0706,Montanism,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0707,Mu'tazila,G0392,Islam,Part of tradition (by family),,Auto (tradition match)
+G0709,Murji'ah,G0392,Islam,Part of tradition (by family),,Auto (tradition match)
+G0719,Quietism,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G0727,Sicarii,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0728,Skoptsy,G0680,Early Christianity,Part of tradition (by family),,Auto (tradition match)
+G0730,Therapeutae,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0732,Valentinianism,G0690,Gnosticism,Part of tradition (by family),,Auto (tradition match)
+G0801,Jewish temple at Elephantine,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G0874,1734 Tradition,G0891,Wicca,Part of tradition (by family),,Auto (tradition match)
+G0877,Clan of Tubal Cain,G0891,Wicca,Part of tradition (by family),,Auto (tradition match)
+G0878,Covenant of the Goddess,G0891,Wicca,Part of tradition (by family),,Auto (tradition match)
+G0881,Feri Tradition,G0891,Wicca,Part of tradition (by family),,Auto (tradition match)
+G0886,Reclaiming,G0891,Wicca,Part of tradition (by family),,Auto (tradition match)
+G0887,Reformed Druids of North America,G1016,Ancient Order of Druids,Part of tradition (by family),,Auto (tradition match)
+G0888,Seax-Wica,G0891,Wicca,Part of tradition (by family),,Auto (tradition match)
+G0892,Ár nDraíocht Féin,G1016,Ancient Order of Druids,Part of tradition (by family),,Auto (tradition match)
+G0895,Agni Yoga Society,G0980,Theosophical Society,Part of tradition (by family),,Auto (tradition match)
+G0906,Clan Invisible,G0901,A∴A∴,Part of tradition (by family),,Auto (tradition match)
+G0908,Cor Lucis,G0901,A∴A∴,Part of tradition (by family),,Auto (tradition match)
+G0909,Cultus Sabbati,G0891,Wicca,Part of tradition (by family),,Auto (tradition match)
+G0914,Eglise Gnostique Catholique Apostolique,G0690,Gnosticism,Part of tradition (by family),,Auto (tradition match)
+G0923,Grigorist Temple of Satanael (Satano-Grigorism),G0122,Church of Satan,Part of tradition (by family),,Auto (tradition match)
+G0941,Order of Napunsakas in the West (O.N.),G0380,Hinduism,Part of tradition (by family),,Auto (tradition match)
+G0942,Order of Phosphorus,G0891,Wicca,Part of tradition (by family),,Auto (tradition match)
+G0946,Order of Thelema,G0901,A∴A∴,Part of tradition (by family),,Auto (tradition match)
+G0949,Ordo Astri,G0901,A∴A∴,Part of tradition (by family),,Auto (tradition match)
+G0969,Solar Lodge (O.T.O.),G0901,A∴A∴,Part of tradition (by family),,Auto (tradition match)
+G0972,Temple of the Black Light (Misanthropic Luciferian Order),G0122,Church of Satan,Part of tradition (by family),,Auto (tradition match)
+G0979,Thelemistas,G0901,A∴A∴,Part of tradition (by family),,Auto (tradition match)
+G0987,Élus Coëns,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1018,Ancient Order of Hibernians,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1019,Apprentice Boys of Derry,G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G1020,B'nai B'rith,G0463,Rabbinic Judaism,Part of tradition (by family),,Auto (tradition match)
+G1024,DeMolay International,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1030,Grand Lodge of Ireland,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1031,Grand Lodge of Scotland,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1032,Grand Orient de France,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1034,Grotto (MOVPER),G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1038,International Order of the Rainbow for Girls,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1039,Job's Daughters International,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1041,Knights of Peter Claver,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1044,Le Droit Humain,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1045,Loyal Orange Institution (Orange Order),G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G1052,Order of the Amaranth,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1055,Order of the Secret Monitor,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1058,Prince Hall Shriners,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1060,Red Cross of Constantine,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1062,Royal Black Institution,G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G1064,Royal Order of Scotland,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1065,Scottish Rite (Northern Masonic Jurisdiction),G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1069,Tall Cedars of Lebanon,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1071,United Grand Lodge of England,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1072,White Shrine of Jerusalem,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1081,Gormogons,G1027,Freemasonry (worldwide),Part of tradition (by family),,Auto (tradition match)
+G1146,Knights Templar (medieval),G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1160,Order of the Holy Sepulchre,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1164,Sovereign Military Order of Malta,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1165,Teutonic Order,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1184,Defenders,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1185,Diggers,G0457,Protestantism,Part of tradition (by family),,Auto (tradition match)
+G1189,Hizb ut-Tahrir,G0392,Islam,Part of tradition (by family),,Auto (tradition match)
+G1193,Islamic Courts Union,G0392,Islam,Part of tradition (by family),,Auto (tradition match)
+G1194,Jamaat-e-Islami,G0392,Islam,Part of tradition (by family),,Auto (tradition match)
+G1219,Ribbonism,G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
+G1228,"Tradition, Family, Property",G0339,Catholic Church,Part of tradition (by family),,Auto (tradition match)
