@@ -8,8 +8,8 @@ const root = document.documentElement;
 const dark = () => root.getAttribute("data-theme") === "dark";
 const FAMC = { tech:["#257de0","#338ced"], nrm:["#f47230","#e76624"], rel:["#00b894","#00a888"], anc:["#f2a600","#d28e05"], eso:["#ee7fac","#e24d8b"], fra:["#008a17","#0aac23"], pol:["#6a4ce2","#9887ef"], hate:["#ec4647","#eb6263"] };
 function T(){ return dark()
-  ? { mode:"dark", bg:"#000000", ink:"#f2f1ed", ink2:"#a9a7a0", dim:"#262624", ev:"#6d6b65", theme:"#a9a7a0", agency:"#d9d7d0", lin:"#8a8880", auto:"#4a4945", conn:"#4a4945", person:"#d8b46a", ment:"#6f8aa8", ctx:"#3b3a37", hi:"#f2f1ed", hot:"#ffb347", cold:"#5aa9ff", warm:"#ff7a45" }
-  : { mode:"light", bg:"#ffffff", ink:"#111110", ink2:"#6b6b67", dim:"#e9e7e1", ev:"#b4b1a9", theme:"#6b6b67", agency:"#2b2a28", lin:"#7d7b75", auto:"#c9c7c0", conn:"#c9c7c0", person:"#a87a1e", ment:"#4f6d8f", ctx:"#d7d5cf", hi:"#111110", hot:"#d9480f", cold:"#1c6fd1", warm:"#e8590c" }; }
+  ? { mode:"dark", bg:"#000000", ink:"#f2f1ed", ink2:"#a9a7a0", dim:"#3a3936", ev:"#6d6b65", theme:"#a9a7a0", agency:"#d9d7d0", lin:"#8a8880", auto:"#4a4945", conn:"#4a4945", person:"#d8b46a", ment:"#6f8aa8", ctx:"#3b3a37", hi:"#f2f1ed", hot:"#ffb347", cold:"#5aa9ff", warm:"#ff7a45" }
+  : { mode:"light", bg:"#ffffff", ink:"#111110", ink2:"#6b6b67", dim:"#dedcd5", ev:"#b4b1a9", theme:"#6b6b67", agency:"#2b2a28", lin:"#7d7b75", auto:"#c9c7c0", conn:"#c9c7c0", person:"#a87a1e", ment:"#4f6d8f", ctx:"#d7d5cf", hi:"#111110", hot:"#d9480f", cold:"#1c6fd1", warm:"#e8590c" }; }
 let TH = T();
 const famColor = f => FAMC[f] ? FAMC[f][dark() ? 1 : 0] : TH.ink2;
 const TYPE_LABEL = { GOV:"Government / state", WAR:"War / conflict", LAW:"Policy / law", ECON:"Economy / investment", MKT:"Market swing / anomaly", TECH:"Technology / science", CULT:"Culture / society", SOC:"Society / social movements" };
@@ -405,7 +405,7 @@ function drawCones(){
   if (!S.sel || NODE[S.sel].kind !== "g") { renderModeCard(); refreshStyles(true); return; }
   CONE.past = causal(S.sel, "past"); CONE.future = causal(S.sel, "future");
   const n = NODE[S.sel]; const x0 = n.x;
-  const mk = (len, color, dirSign) => { const h = Math.max(30, len); const g = new THREE.ConeGeometry(h * 0.9, h, 48, 1, true); const m = new THREE.MeshBasicMaterial({ color, transparent:true, opacity: dark() ? 0.07 : 0.09, depthWrite:false, side:THREE.DoubleSide }); const c = new THREE.Mesh(g, m); c.rotation.z = dirSign > 0 ? Math.PI / 2 : -Math.PI / 2; c.position.set(x0 - dirSign * h / 2, n.y, n.z); EN.scene.add(c); CONE.cones.push(c); };
+  const mk = (len, color, dirSign) => { const h = Math.max(30, len); const g = new THREE.ConeGeometry(Math.min(380, h * 0.42), h, 48, 1, true); const m = new THREE.MeshBasicMaterial({ color, transparent:true, opacity: dark() ? 0.05 : 0.07, depthWrite:false, side:THREE.DoubleSide }); const c = new THREE.Mesh(g, m); c.rotation.z = dirSign > 0 ? Math.PI / 2 : -Math.PI / 2; c.position.set(x0 - dirSign * h / 2, n.y, n.z); EN.scene.add(c); CONE.cones.push(c); };
   mk(x0 - timeX(-100000) + 40, TH.cold, 1); mk(timeX(2026) + 40 - x0, TH.warm, -1);
   renderModeCard(); refreshStyles(true);
 }
