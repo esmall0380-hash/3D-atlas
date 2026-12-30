@@ -60,7 +60,7 @@ window.ATLAS_EXTRACT = function(){
   const refs = [], refKey = new Map();
   function addRef(url, title, pub, kind){
     if (!url) return -1; const k = url.replace(/[#?].*$/, "").replace(/\/$/, ""); if (refKey.has(k)) return refKey.get(k);
-    const i = refs.length; refs.push([url, (title || "").slice(0, 110), (pub || "").slice(0, 60), kind || KIND(url)]); refKey.set(k, i); return i;
+    const i = refs.length; refs.push([url, (title || "").slice(0, 110), (pub || "").slice(0, 60), kind || KIND(url)]); refKey.set(k, i); st.nrefs = refs.length; return i;
   }
   function parseRef(doc, li){
     if (!li) return -1;
