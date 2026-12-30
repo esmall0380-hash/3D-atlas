@@ -417,7 +417,7 @@ function makeGraph(){
   $("#graph").addEventListener("pointerenter", () => { overGraph = true; });
   $("#graph").addEventListener("pointerleave", () => { overGraph = false; S.hoverLink = null; hideTip(); if (S.hover) { S.hover = null; refreshStyles(false); } });
 }
-window.__atlas = { screenOf: id => { const n = NODE[id]; return FG && n && n.x !== undefined ? FG.graph2ScreenCoords(n.x, n.y, n.z) : null; }, mode: m => setMode(m), select: id => select(id, true, true) };
+window.__atlas = { fg: () => FG, nodes: () => NODES, fitCore: (d, p) => fitCore(d, p), screenOf: id => { const n = NODE[id]; return FG && n && n.x !== undefined ? FG.graph2ScreenCoords(n.x, n.y, n.z) : null; }, mode: m => setMode(m), select: id => select(id, true, true) };
 function fitCore(dur, pad){
   if (!FG) return; const ns = FG.graphData().nodes.filter(n => n.x !== undefined && !isNaN(n.x)); if (!ns.length) return;
   let cx = 0, cy = 0, cz = 0; for (const n of ns) { cx += n.x; cy += n.y; cz += n.z || 0; } cx /= ns.length; cy /= ns.length; cz /= ns.length;
