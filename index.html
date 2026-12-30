@@ -340,7 +340,7 @@ const ERAS = [["pre","Prehistoric","before 3000 BCE"],["anc","Ancient","3000 BCE
 const eraOf = y => y === null || y === undefined ? "und" : y < -3000 ? "pre" : y < 500 ? "anc" : y < 1500 ? "med" : y < 1800 ? "em" : y < 1945 ? "mod" : "con";
 const fmtYear = y => y === null || y === undefined ? "—" : y < 0 ? (Math.abs(y).toLocaleString() + " BCE") : String(y);
 const MODES = [
-  { id:"nbody", gl:"∴", t:"N-body field", d:"Spring–electrical n-body physics: every node repels like an electric charge (Coulomb's law, Barnes–Hut approximation) and every link pulls like a spring (Hooke's law). The network settles toward a low-energy state; Reheat raises the temperature, as in simulated annealing." },
+  { id:"nbody", gl:"∴", t:"N-body field", d:"Spring–electrical n-body physics: every node repels like an electric charge (Coulomb's law, Barnes–Hut approximation) and every link pulls like a spring (Hooke's law), inside a weak harmonic well that keeps unlinked nodes near the core. The network settles toward a low-energy state; Reheat raises the temperature, as in simulated annealing." },
   { id:"orbits", gl:"◎", t:"Kepler orbits", d:"Each family is a star system. Its groups orbit the family's center with angular speed proportional to r^−3/2 (Kepler's third law), so inner groups circle faster. Older groups orbit farther out; context hubs sit at the shared barycenter." },
   { id:"spacetime", gl:"⟿", t:"Spacetime worldlines", d:"A spacetime diagram: the long axis is time, log-compressed so 100,000 BCE to 2026 fits; each family holds a sector around it. Defunct groups draw a worldline from founding to end, like particles in a Minkowski diagram." },
   { id:"descent", gl:"⇣", t:"Lineage potential", d:"Height is fixed by generation in the lineage graph, as in a uniform gravitational field: root traditions on top, offshoots below. Charge and springs arrange each layer sideways. Groups without lineage are hidden here." },
@@ -383,14 +383,14 @@ function init(){
   makeGraph();
   recompute(true);
   setMode("nbody", true);
-  setTimeout(() => fitCore(1200, 30), 2600);
+  setTimeout(() => fitCore(1200, 80), 2600);
   wireUI();
   $("#loading").remove();
   const h = decodeURIComponent(location.hash.slice(1)); if (h && NODE[h]) setTimeout(() => select(h, true, true), 1200);
 }
 
 // ---------------- the 3D graph ----------------
-let labelRenderer, CHARGE, LINKF, CENTER, overGraph = false;
+let labelRenderer, CHARGE, LINKF, CENTER, GATHER, overGraph = false;
 function makeGraph(){
   labelRenderer = new CSS2DRenderer();
   FG = ForceGraph3D({ controlType:"orbit", extraRenderers:[labelRenderer], rendererConfig:{ antialias:true, powerPreference:"high-performance" } })($("#graph"));
@@ -407,6 +407,7 @@ function makeGraph(){
     .onBackgroundClick(() => { if (S.sel) { pin(null); S.sel = null; S.hist = []; closePanel(); refreshStyles(true); if (S.mode === "hyper") setMode("hyper"); } })
     .warmupTicks(0).cooldownTime(9000);
   CHARGE = FG.d3Force("charge"); LINKF = FG.d3Force("link"); CENTER = FG.d3Force("center");
+  GATHER = makeGather(); FG.d3Force("gather", GATHER);
   CHARGE.strength(n => n.kind === "h" ? -90 : n.kind === "e" ? -8 : -30).distanceMax(900);
   LINKF.distance(l => l.kind === "L" ? 26 : l.kind === "l" ? 40 : l.kind === "H" ? 30 : l.kind[0] === "X" ? 70 : 20).strength(l => l.kind === "L" ? 0.5 : l.kind === "l" ? 0.12 : l.kind[0] === "X" ? 0.03 : 0.25);
   applyFog();
@@ -424,6 +425,19 @@ function fitCore(dur, pad){
   const d = ns.map(n => Math.hypot(n.x - cx, n.y - cy, (n.z || 0) - cz)).sort((a, b) => a - b);
   const lim = d[Math.floor(d.length * 0.82)] || Infinity;
   FG.zoomToFit(dur, pad, n => Math.hypot(n.x - cx, n.y - cy, (n.z || 0) - cz) <= lim);
+}
+// A weak pull toward the origin. Nodes with no drawn links feel it more, so they form a halo near the core
+// instead of being pushed by charge into a distant shell that shrinks everything else on screen.
+function makeGather(){
+  let links = null, deg = new Set();
+  return alpha => {
+    const gd = FG.graphData();
+    if (gd.links !== links) { links = gd.links; deg = new Set(); for (const l of links) { deg.add(idOf(l.source)); deg.add(idOf(l.target)); } }
+    for (const n of gd.nodes) {
+      const k = (deg.has(n.id) ? 0.01 : 0.06) * alpha;
+      n.vx -= n.x * k; n.vy -= n.y * k; if (typeof n.z === "number") n.vz -= n.z * k;
+    }
+  };
 }
 function sizeGraph(){ if (!FG) return; const r = $("#stage").getBoundingClientRect(); FG.width(r.width).height(r.height); }
 const idOf = x => typeof x === "object" ? x.id : x;
@@ -565,7 +579,7 @@ function labelLoop(){ cullLabels(false); requestAnimationFrame(labelLoop); }
 let anim = null, orbitT0 = 0, orbitParams = null, extras = [], nbSnapshot = null;
 function clearExtras(){ for (const o of extras) { FG.scene().remove(o); if (o.geometry) o.geometry.dispose(); } extras = []; }
 function forcesOn(on){
-  FG.d3Force("charge", on ? CHARGE : null); FG.d3Force("link", on ? LINKF : null); FG.d3Force("center", on ? CENTER : null);
+  FG.d3Force("charge", on ? CHARGE : null); FG.d3Force("link", on ? LINKF : null); FG.d3Force("center", on ? CENTER : null); FG.d3Force("gather", on ? GATHER : null);
 }
 function release(){ for (const n of NODES) { n.fx = undefined; n.fy = undefined; n.fz = undefined; } pinned = null; if (S.sel && FG) setTimeout(() => pin(S.sel), 2500); }
 function snapshotNB(){ if (S.mode === "nbody") { nbSnapshot = {}; for (const n of NODES) nbSnapshot[n.id] = [n.x || 0, n.y || 0, n.z || 0]; } }
@@ -582,7 +596,7 @@ function setMode(m, quiet){
     if (m === "nbody") for (const n of NODES) { if (typeof n.z !== "number" || isNaN(n.z)) n.z = (hash(n.id + "z") - 0.5) * 80; if (typeof n.vz !== "number" || isNaN(n.vz)) n.vz = 0; }
     FG.numDimensions(m === "flat" ? 2 : 3);
     if (m === "flat") for (const n of NODES) n.z = 0;
-    FG.d3ReheatSimulation(); if (!quiet || prev !== m) setTimeout(() => fitCore(900, 40), m === "flat" ? 1600 : 900);
+    FG.d3ReheatSimulation(); if (!quiet || prev !== m) setTimeout(() => fitCore(900, 70), m === "flat" ? 1600 : 900);
     if (m === "flat") FG.cameraPosition({ x:0, y:0, z:1400 }, { x:0, y:0, z:0 }, 900);
     return;
   }
